@@ -11,7 +11,7 @@ export const SITE = {
   github: 'https://github.com/aisixteen',
   // The day the app pages and the home page last really changed. Used for their sitemap
   // <lastmod>; never the build date. Posts carry their own dates.
-  updated: '2026-11-24',
+  updated: '2026-11-28',
 }
 
 // schema.org operatingSystem, derived from the platforms line each app page shows.

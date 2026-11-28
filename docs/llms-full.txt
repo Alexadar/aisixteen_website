@@ -165,18 +165,26 @@ Privacy: On-device, no account, works offline.
 ### Overtone Lab
 
 URL: https://aisixteen.com/overtone-lab/ · App Store: https://apps.apple.com/app/id6787524729
-Category: Creative tools · Platforms: iPhone, iPad & Mac
+Category: Creative tools · Platforms: iPhone, iPad, Mac & Apple Watch
 
-Twenty exact audio tools in one app. A precision calculation studio for audio engineers, musicians, and instrument builders.
+Measure the room. Trust the number. Seven live audio meters and 26 exact calculators for audio engineers, musicians and instrument builders.
 
-A precision calculation studio for audio engineers, musicians, and instrument builders — twenty exact tools in one app. Compute tempo and timing, SMPTE, pitch and harmonics, string tension, room acoustics, filters and crossovers, LUFS loudness, and more. Every formula is reference-validated.
+Overtone Lab measures and calculates sound. Seven live meters run on the microphone: an SPL meter with A, C and Z weighting, Leq and L10 / L50 / L90; a spectrum analyzer with octave and 1/3-octave RTA, FFT and spectrogram; an RT60 meter that reads reverberation time per octave band from a clap or a sweep; a chromatic tuner and a drum tuner; frequency response with THD; and delay and polarity. The Bench shows level, spectrum, EBU R128 short-term loudness with true peak, and the tuner on one screen. Every reading says how far to trust it, and a meter shows no number when it cannot measure. Alongside them are 26 reference-validated calculators, from Sabine reverberation and room modes to crossovers, SMPTE timecode, string tension and Thiele-Small boxes, also on Apple Watch.
 
-- Tempo, SMPTE timecode, pitch & harmonics
-- Reverb, room modes, filters & crossovers
-- ITU-R BS.1770 LUFS loudness metering
-- Reference-validated · 100% offline & private
+- SPL meter, 1/3-octave RTA and spectrogram, RT60 per octave band
+- EBU R128 loudness (LUFS) with true peak to ITU-R BS.1770
+- Chromatic and drum tuners, frequency response with THD
+- 26 reference-validated calculators · also on Apple Watch
 
 Privacy: On-device, no account, works offline.
+
+**Which meters does Overtone Lab have?** Seven, all on the microphone: SPL Meter (A, C and Z weighting, Leq, L10 / L50 / L90), Spectrum Analyzer (octave and 1/3-octave RTA, FFT, spectrogram), RT60 Meter (clap or sweep, per octave band), Chromatic Tuner (strobe and needle, to 0.1 cent), Drum Tuner (pitch, overtones, lug evenness), Frequency Response with THD, and Delay & Polarity.
+
+**How accurate is the SPL meter on a phone?** Until you calibrate an input against a reference, levels are relative to digital full scale and the meter labels them Uncalibrated. A phone or laptop microphone is not a Class 1 sound level meter; calibrate for absolute dB SPL and cross-check critical work against a measurement system.
+
+**How does it measure loudness?** The Bench loudness tile reads EBU R128 short-term loudness (a 3 s window, K-weighted to ITU-R BS.1770) and true peak by 4x oversampling as BS.1770 Annex 2 specifies. The Benchmark calculator gives integrated loudness and common targets, EBU R128 −23 LUFS among them.
+
+**What runs on Apple Watch?** All 26 calculators. The live meters run on iPhone, iPad and Mac, where there is a microphone input to measure.
 
 **Does Overtone Lab work offline?** Yes. Overtone Lab runs entirely on your device, so it works with no internet connection.
 
@@ -184,7 +192,7 @@ Privacy: On-device, no account, works offline.
 
 **What data does Overtone Lab collect?** None. It collects, stores, and transmits zero personal data — nothing ever leaves your device.
 
-**Which devices are supported?** Overtone Lab is available for iPhone, iPad & Mac.
+**Which devices are supported?** Overtone Lab is available for iPhone, iPad, Mac & Apple Watch.
 
 ### Indox Text
 
@@ -738,9 +746,197 @@ About one degree of Ascendant on average, more for signs that rise quickly at yo
 - Jean Meeus, *Astronomical Algorithms*, 2nd edition (Willmann-Bell, 1998): sidereal time, the ecliptic and the horizon.
 - Ralph William Holden, *The Elements of House Division* (L. N. Fowler, 1977).
 
+### How do you read an SPL meter, from A-weighting to Leq and L90?
+
+URL: https://aisixteen.com/overtone-lab/blog/spl-meter-weighting-leq-calibration/ · App: Overtone Lab (https://aisixteen.com/overtone-lab/) · Published: 2026-11-28
+
+Short answer: dB SPL is sound pressure relative to 20 µPa. A-weighting discounts low frequencies the way the ear does at moderate levels, C-weighting barely does, Z is flat. Leq is the energy average over a period, so 10 minutes at 70 dB and 10 at 80 dB give 77.4 dB, not 75. L90 is the level exceeded 90% of the time, the usual measure of background noise.
+
+A sound level meter reports one number, but that number depends on three settings: the frequency weighting, the time weighting and the statistic. Two meters showing different readings in the same room are often both right, set differently.
+
+#### What does dB SPL mean?
+
+Sound pressure level is **Lp = 20 × log₁₀(p ÷ p₀)**, with p the RMS sound pressure and p₀ = 20 µPa, roughly the threshold of hearing at 1 kHz. Some anchors:
+
+| Pressure | Level |
+|---|---|
+| 20 µPa | 0 dB SPL |
+| 1 Pa | 94 dB SPL, the usual calibrator level |
+| 10 Pa | 114 dB SPL |
+| 20 Pa | 120 dB SPL |
+
+Doubling the pressure adds 6 dB. Doubling the power, for example two equal uncorrelated sources instead of one, adds 3 dB.
+
+#### What do A, C and Z weighting do?
+
+The ear is less sensitive to low and very high frequencies, and the shortfall depends on level. IEC 61672-1 defines filters that a meter applies before it computes the level:
+
+| Frequency | A | C | Z |
+|---|---|---|---|
+| 31.5 Hz | −39.4 dB | −3.0 dB | 0 |
+| 63 Hz | −26.2 dB | −0.8 dB | 0 |
+| 125 Hz | −16.1 dB | −0.2 dB | 0 |
+| 250 Hz | −8.6 dB | 0.0 dB | 0 |
+| 500 Hz | −3.2 dB | 0.0 dB | 0 |
+| 1 kHz | 0.0 dB | 0.0 dB | 0 |
+| 2 kHz | +1.2 dB | −0.2 dB | 0 |
+| 4 kHz | +1.0 dB | −0.8 dB | 0 |
+| 8 kHz | −1.1 dB | −3.0 dB | 0 |
+
+**A-weighting (dBA)** is the standard for noise exposure and environmental noise. It discounts bass heavily, so a room with a strong 50 Hz hum can read quietly in dBA. **C-weighting (dBC)** is nearly flat and is used for peak levels and for loud music, where low frequencies carry much of the energy. **Z-weighting** is no weighting at all within the meter's range.
+
+A large gap between dBC and dBA readings of the same sound means it has a lot of low-frequency energy. That is a quick way to tell whether a noise problem needs bass treatment.
+
+#### What are Fast and Slow?
+
+Time weighting sets how quickly the reading follows the sound. **Fast** uses a 125 ms time constant and follows speech and music. **Slow** uses 1 s and steadies a fluctuating reading so it can be read by eye. Neither is an average over the whole measurement; for that you need Leq.
+
+#### What is Leq, and why isn't it the arithmetic mean?
+
+Leq, the equivalent continuous level, is the steady level that would carry the same sound energy over the period. Because decibels are logarithmic, the levels are converted to energy, averaged, and converted back:
+
+**Leq = 10 × log₁₀( (1 ÷ T) × Σ tᵢ × 10^(Lᵢ ÷ 10) )**
+
+Worked example: 10 minutes at 70 dBA and 10 minutes at 80 dBA.
+
+- Energies: 10^7.0 = 10,000,000 and 10^8.0 = 100,000,000.
+- Average: (10,000,000 + 100,000,000) ÷ 2 = 55,000,000.
+- Leq = 10 × log₁₀(55,000,000) = **77.4 dBA**.
+
+The loud half dominates. The arithmetic mean, 75 dBA, understates the exposure. That is why occupational limits are written as Leq over a working day, and why a short loud event raises an Leq so much.
+
+#### What do L10, L50 and L90 mean?
+
+Statistical levels describe how often a level is exceeded during the measurement:
+
+- **L10** is exceeded 10% of the time. It tracks intermittent loud events such as passing traffic.
+- **L50** is the median level.
+- **L90** is exceeded 90% of the time. It is the usual measure of **background noise**: the floor the sound sits on when the events stop.
+
+The gap between L10 and L90 shows how much a noise varies. A steady fan has L10 close to L90; a street has them far apart.
+
+![Overtone Lab's SPL Meter on iPhone: 69.0 dBA Fast, with a level-over-time trace and its Leq, L10, L50 and L90 markers](https://aisixteen.com/overtonelab/ios/screenshot_01.webp "The SPL Meter: A-weighted level, Fast, with Leq and the L-statistics on the trace")
+
+#### How do you calibrate a phone microphone?
+
+A phone measures in dB relative to digital full scale (dBFS), not in dB SPL. The step between the two is a fixed offset for a given microphone and input path, and calibration finds it:
+
+1. Put a known level at the microphone: an acoustic calibrator (94 dB at 1 kHz is common), or a steady sound measured by a reference meter held beside the phone.
+2. Read the phone's level in dBFS and enter the reference level.
+3. The difference is the offset, stored for that input. Every later reading on that input is shifted by it.
+
+Calibrate each input separately: the built-in microphone, a headset and a USB measurement microphone each need their own offset. Phone microphones also limit what calibration can fix. Their frequency response is shaped for speech, they may roll off below 100 Hz, and they overload at high levels. A phone is not a Class 1 or Class 2 meter under IEC 61672, which specifies tolerances across frequency, level and temperature that phones are not tested against.
+
+#### Where does Overtone Lab fit?
+
+[Overtone Lab](https://aisixteen.com/overtone-lab/)'s SPL Meter measures A, C or Z weighted level, Fast or Slow, with Leq and L10 / L50 / L90 from a 0.1 dB histogram. Calibration is stored per input and shared with the Spectrum Analyzer. Until an input is calibrated the meter labels its level **Uncalibrated**, because it is still relative to full scale. When a reading cannot be trusted, for example while the input is clipping, it shows no number rather than a wrong one.
+
+The app also has an SPL calculator for the inverse-square law and for summing sources. It runs offline on iPhone, iPad and Mac.
+
+#### Frequently asked questions
+
+##### Why does my phone read differently from a dedicated meter?
+
+Usually a different weighting or time constant, an uncalibrated input, or the microphone's frequency response. Match the settings, calibrate against the meter, and compare a steady sound rather than a fluctuating one.
+
+##### Is dBA or dBC right for measuring a concert?
+
+Both are used. Noise-exposure limits are written in dBA (Leq); venue and event limits often add a dBC limit as well, to control bass.
+
+##### How much does distance change the level?
+
+From a small source in open space, each doubling of distance lowers the level by about 6 dB. Indoors, the level stops falling once the reverberant field dominates.
+
+#### Sources
+
+- IEC 61672-1:2013, *Electroacoustics: Sound level meters, Part 1: Specifications*: frequency weightings A, C and Z, time weightings F and S, performance classes.
+- ISO 1996-1:2016, *Acoustics: Description, measurement and assessment of environmental noise, Part 1*: equivalent continuous level and percentile levels.
+- Leo L. Beranek and Tim Mellow, *Acoustics: Sound Fields, Transducers and Vibration*, 2nd edition (Academic Press, 2019).
+
+### What are LUFS and true peak, and what do the EBU R128 targets mean?
+
+URL: https://aisixteen.com/overtone-lab/blog/lufs-true-peak-ebu-r128/ · App: Overtone Lab (https://aisixteen.com/overtone-lab/) · Published: 2026-11-28
+
+Short answer: LUFS is loudness measured to ITU-R BS.1770, which K-weights the signal, averages its energy and gates out silence. EBU R128 sets broadcast programme loudness at −23 LUFS integrated, with true peak no higher than −1 dBTP. True peak is the level between the samples, found by oversampling, and it can sit up to about 3 dB above the highest sample.
+
+A peak meter tells you whether a signal will clip. It says little about how loud the signal sounds: a snare hit and a sustained pad can share a peak level and differ by 10 dB in loudness. Loudness metering measures what listeners hear, so programmes can be matched without anyone reaching for the volume knob.
+
+#### What does a LUFS reading measure?
+
+LUFS (Loudness Units relative to Full Scale) is the loudness defined by ITU-R Recommendation BS.1770. LKFS, the name used in North American documents, is the same unit. One LU is one decibel of loudness.
+
+The measurement has four steps:
+
+1. **K-weighting.** Each channel passes through two filters: a high shelf of about +4 dB above roughly 1.5 kHz, which models the acoustic effect of the head, and a high-pass near 38 Hz (the "RLB" curve), which discounts deep bass.
+2. **Mean square.** The filtered signal is squared and averaged over a block.
+3. **Channel weighting.** The channels are summed with weights: 1.0 for left, right and centre, about 1.41 (+1.5 dB) for the surround channels. The LFE channel is left out.
+4. **Logarithm.** Loudness = −0.691 + 10 × log₁₀(weighted sum). The −0.691 offset cancels the K-filter's gain at 1 kHz, so a 1 kHz tone reads the same on the loudness scale as its RMS level would suggest.
+
+A worked check: a 1 kHz sine at −23 dBFS on both channels of a stereo file measures −23.0 LUFS. This is the first test signal in EBU Tech 3341, the conformance document for meters. The same sine on one channel only measures 3 dB lower, −26.0 LUFS, because half the energy is missing.
+
+#### Why do momentary, short-term and integrated readings differ?
+
+The same calculation runs over three time windows (EBU Tech 3341):
+
+| Reading | Window | Used for |
+|---|---|---|
+| Momentary (M) | 400 ms, sliding | Following phrases and transients |
+| Short-term (S) | 3 s, sliding | Mixing by ear; level over a bar or two |
+| Integrated (I) | Whole programme, gated | The figure a delivery spec states |
+
+Integrated loudness is gated, which keeps silence and quiet passages from dragging the average down. Audio is cut into 400 ms blocks overlapping by 75%. Blocks below −70 LUFS are discarded (the absolute gate). The average of the rest is computed, and blocks more than 10 LU below that average are discarded too (the relative gate). The average of what remains is the integrated loudness.
+
+A separate measure, loudness range (LRA, EBU Tech 3342), describes how much the short-term loudness varies across a programme. It is a statistic of the short-term readings, not another window.
+
+#### What is true peak, and why is it higher than sample peak?
+
+A digital signal is a set of samples. The analogue waveform a converter rebuilds passes smoothly through them and can rise above every one of them between samples. A sample-peak meter cannot see that overshoot. The worst simple case is a sine at a quarter of the sample rate, sampled at 45° into its cycle. Every sample lands at 0.707 of the real peak, so the meter reads 3 dB low.
+
+BS.1770 Annex 2 measures **true peak** instead: oversample the signal by four times at 48 kHz (more at lower rates) with an interpolation filter, then take the highest absolute value. The result is quoted in dBTP. Inter-sample peaks matter because a lossy encoder or a cheap converter can clip on them even when no sample reaches 0 dBFS.
+
+#### What do the EBU R128 targets mean?
+
+EBU Recommendation R 128 sets the broadcast target for European television and radio:
+
+- **Programme loudness: −23.0 LUFS integrated.** A tolerance of ±0.5 LU applies to most programmes, and ±1 LU where an exact target is impractical, such as live shows.
+- **Maximum true peak: −1 dBTP.** The EBU production guidelines (Tech 3343) advise a lower ceiling for programmes that will go through lossy coding.
+
+Other specifications apply the same measurement with different numbers. ATSC A/85, used in North America, targets −24 LKFS with true peak no higher than −2 dBTP. Many streaming services normalize playback to an integrated loudness, typically between −14 and −16 LUFS. Each service publishes its own figure, and the figures change, so check the current specification before a delivery.
+
+None of these targets says how loud a master should be. They say how loud it will be played back. A master louder than the target is simply turned down, and it keeps whatever dynamic range it lost on the way up.
+
+![Overtone Lab's Bench on iPhone with the live Loudness tile reading −19.4 LUFS short-term and a true peak of −5.4 dBTP](https://aisixteen.com/overtonelab/ios/screenshot_04.webp "The Bench's live loudness tile: short-term LUFS and true peak over the last 3 s")
+
+#### Where does Overtone Lab fit?
+
+[Overtone Lab](https://aisixteen.com/overtone-lab/) has a live loudness tile on its Bench. It reads EBU R128 short-term loudness, a 3 s window K-weighted to BS.1770, and true peak by 4× oversampling as BS.1770 Annex 2 specifies, from the microphone or input you choose. It shows nothing until it has a full 3 s of signal, because Tech 3341 defines no short-term value for a partial window. Its LUFS loudness calculator (Benchmark) computes the BS.1770 integrated loudness of a test tone and sets it against common targets, EBU R128's −23 LUFS among them.
+
+The app does not measure loudness range or a long-term integrated reading of a live programme. For a delivery that must meet a specification, measure the final file in a conformant meter.
+
+#### Frequently asked questions
+
+##### Are LUFS and LKFS the same?
+
+Yes. Both name the loudness of ITU-R BS.1770; LKFS is the term in ITU and ATSC documents, LUFS in EBU documents. One LU equals one dB.
+
+##### Why does my master measure louder in LUFS than its RMS level?
+
+K-weighting raises everything above about 1.5 kHz by up to 4 dB, so a bright mix measures louder than its unweighted RMS. Deep bass below about 60 Hz counts for less.
+
+##### Is −1 dBTP enough headroom for lossy encoding?
+
+Often not. Encoders can add overshoot of their own, which is why EBU Tech 3343 and many distributors ask for a lower true-peak ceiling for coded delivery.
+
+#### Sources
+
+- ITU-R Recommendation BS.1770, *Algorithms to measure audio programme loudness and true-peak audio level*: [itu.int](https://www.itu.int/rec/R-REC-BS.1770)
+- EBU R 128, *Loudness normalisation and permitted maximum level of audio signals*, and EBU Tech 3341, *Loudness Metering: "EBU Mode" metering to supplement EBU R 128 loudness normalisation*: [tech.ebu.ch](https://tech.ebu.ch/publications/r128)
+- EBU Tech 3342, *Loudness Range: A measure to supplement EBU R 128 loudness normalisation*, and EBU Tech 3343, *Guidelines for Production of Programmes in accordance with EBU R 128*.
+- ATSC A/85, *Techniques for Establishing and Maintaining Audio Loudness for Digital Television*.
+
 ### How do you calculate RT60 and room modes for a small room?
 
-URL: https://aisixteen.com/overtone-lab/blog/rt60-and-room-modes/ · App: Overtone Lab (https://aisixteen.com/overtone-lab/) · Published: 2026-11-24
+URL: https://aisixteen.com/overtone-lab/blog/rt60-and-room-modes/ · App: Overtone Lab (https://aisixteen.com/overtone-lab/) · Published: 2026-11-24 · Updated: 2026-11-28
 
 Short answer: RT60 by the Sabine equation is 0.161 × V ÷ A, with V the room volume in m³ and A the total absorption in m² sabins. Axial room modes fall at n × c ÷ (2 × L) for each dimension L. A 5 × 4 × 2.7 m room has first modes near 34, 43 and 64 Hz.
 
@@ -819,11 +1015,26 @@ Above the Schroeder frequency the modes overlap so densely that the room behaves
 
 For the example: 2000 × √(0.65 ÷ 54) = **about 220 Hz**. Below that, treat the room mode by mode, with placement and bass trapping. Above it, treat it with absorption and diffusion.
 
+#### How do you measure RT60 instead of calculating it?
+
+A calculation is only as good as the coefficients you typed in. Measuring the finished room settles it. ISO 3382-2 describes the method for ordinary rooms:
+
+1. **Excite the room** with an impulse (a clap, a balloon, a starter pistol), with interrupted noise (switch off a loudspeaker playing broadband noise), or with a sine sweep that is later turned into an impulse response.
+2. **Filter the recording into octave bands** and square it to get energy.
+3. **Integrate backwards** from the end of the decay (Schroeder's method). That turns a noisy decay into a smooth curve.
+4. **Fit a straight line** to part of that curve and extend it to 60 dB. **T20** fits the range from −5 to −25 dB, **T30** from −5 to −35 dB. **EDT**, the early decay time, fits 0 to −10 dB and tracks how reverberant a room sounds.
+
+A decay has to clear the background noise by a margin for the fit to mean anything. T30 needs about 45 dB of range, so a quiet room and a loud source matter more than the microphone.
+
+ISO 3382-2 also grades a measurement by how many source and microphone positions it averages. The survey grade asks for at least two combinations and covers 250 Hz to 2 kHz. The engineering grade asks for six and the precision grade for twelve, both from 125 Hz to 4 kHz. One clap at one spot is below survey grade: useful for a quick check, not for a report.
+
+![Overtone Lab's RT60 Meter on iPhone: T30 of 0.60 s per octave band, with EDT, T20 and T30 for each band](https://aisixteen.com/overtonelab/ios/screenshot_05.webp "The RT60 Meter running its demo room, whose answer is known: T30 0.60 s")
+
 #### Where does Overtone Lab fit?
 
-[Overtone Lab](https://aisixteen.com/overtone-lab/) is an offline audio calculator for engineers, musicians and instrument builders. It includes room reverberation by the Sabine equation and room modes, alongside tempo and delay times, SMPTE timecode, pitch and harmonics, string tension, filters and crossovers, and LUFS loudness to ITU-R BS.1770. Its formulas are validated against reference values. It runs on iPhone, iPad and Mac with no account.
+[Overtone Lab](https://aisixteen.com/overtone-lab/) does both halves. Its RT60 Meter measures reverberation per octave band from a clap, a sweep or interrupted noise. It reports EDT, T20, T30 and the decay margin, and grades the measurement against ISO 3382-2 by the number of positions you have measured. The Sabine and Room Modes calculators predict the same room from its dimensions and materials, so you can compare the two.
 
-It calculates from the dimensions and coefficients you enter. A calculated RT60 is an estimate; a measurement in the finished room is the check.
+The app runs offline on iPhone, iPad and Mac, with the calculators also on Apple Watch. A calculated RT60 is an estimate. A measurement through a phone microphone is a good check, but it is not a substitute for a calibrated measurement system on critical work.
 
 #### Frequently asked questions
 
@@ -842,8 +1053,8 @@ Yes. Sofas, bookshelves, curtains and people all add absorption, mostly at mid a
 #### Sources
 
 - Heinrich Kuttruff, *Room Acoustics*, 6th edition (CRC Press, 2016): Sabine and Eyring equations, room modes, the Schroeder frequency.
-- ISO 3382-2:2008, *Acoustics: Measurement of room acoustic parameters, Part 2: Reverberation time in ordinary rooms*.
-- ITU-R Recommendation BS.1770, *Algorithms to measure audio programme loudness and true-peak audio level*: [itu.int](https://www.itu.int/rec/R-REC-BS.1770)
+- ISO 3382-2:2008, *Acoustics: Measurement of room acoustic parameters, Part 2: Reverberation time in ordinary rooms*: T20, T30, EDT, measurement grades.
+- M. R. Schroeder, "New method of measuring reverberation time", *Journal of the Acoustical Society of America* 37 (1965), 409–412.
 
 ### Can you summarize documents without uploading them?
 

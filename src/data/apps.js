@@ -30,17 +30,18 @@ export const apps = [
     group: 'tools',
     accent: '#8b7cff',
     device: 'mac',
+    platforms: 'iPhone, iPad, Mac & Apple Watch',
     appStoreId: '6787524729',
     icon: 'overtonelab/icon.png',
     screenshot: 'overtonelab/screenshot.png',
-    tagline: 'Twenty exact audio tools in one app.',
-    short: 'A precision calculation studio for audio engineers, musicians, and instrument builders.',
-    blurb: 'A precision calculation studio for audio engineers, musicians, and instrument builders — twenty exact tools in one app. Compute tempo and timing, SMPTE, pitch and harmonics, string tension, room acoustics, filters and crossovers, LUFS loudness, and more. Every formula is reference-validated.',
+    tagline: 'Measure the room. Trust the number.',
+    short: 'Seven live audio meters and 26 exact calculators for audio engineers, musicians and instrument builders.',
+    blurb: 'Overtone Lab measures and calculates sound. Seven live meters run on the microphone: an SPL meter with A, C and Z weighting, Leq and L10 / L50 / L90; a spectrum analyzer with octave and 1/3-octave RTA, FFT and spectrogram; an RT60 meter that reads reverberation time per octave band from a clap or a sweep; a chromatic tuner and a drum tuner; frequency response with THD; and delay and polarity. The Bench shows level, spectrum, EBU R128 short-term loudness with true peak, and the tuner on one screen. Every reading says how far to trust it, and a meter shows no number when it cannot measure. Alongside them are 26 reference-validated calculators, from Sabine reverberation and room modes to crossovers, SMPTE timecode, string tension and Thiele-Small boxes, also on Apple Watch.',
     features: [
-      'Tempo, SMPTE timecode, pitch & harmonics',
-      'Reverb, room modes, filters & crossovers',
-      'ITU-R BS.1770 LUFS loudness metering',
-      'Reference-validated · 100% offline & private'
+      'SPL meter, 1/3-octave RTA and spectrogram, RT60 per octave band',
+      'EBU R128 loudness (LUFS) with true peak to ITU-R BS.1770',
+      'Chromatic and drum tuners, frequency response with THD',
+      '26 reference-validated calculators · also on Apple Watch'
     ]
   },
   {
@@ -371,6 +372,12 @@ const QA = {
     { q: 'Which calculators are in Par?', a: 'Ten: time value of money, amortization, bonds, cash flow, day count, depreciation, percent, rate conversion, real estate and statistics.' },
     { q: 'What does “cites its sources” mean?', a: 'Each displayed result names the authority its method follows, such as the US Treasury, CFPB Regulation Z and Regulation DD, the IRS or NIST, so a number can be checked rather than taken on trust.' },
   ],
+  'overtone-lab': [
+    { q: 'Which meters does Overtone Lab have?', a: 'Seven, all on the microphone: SPL Meter (A, C and Z weighting, Leq, L10 / L50 / L90), Spectrum Analyzer (octave and 1/3-octave RTA, FFT, spectrogram), RT60 Meter (clap or sweep, per octave band), Chromatic Tuner (strobe and needle, to 0.1 cent), Drum Tuner (pitch, overtones, lug evenness), Frequency Response with THD, and Delay & Polarity.' },
+    { q: 'How accurate is the SPL meter on a phone?', a: 'Until you calibrate an input against a reference, levels are relative to digital full scale and the meter labels them Uncalibrated. A phone or laptop microphone is not a Class 1 sound level meter; calibrate for absolute dB SPL and cross-check critical work against a measurement system.' },
+    { q: 'How does it measure loudness?', a: 'The Bench loudness tile reads EBU R128 short-term loudness (a 3 s window, K-weighted to ITU-R BS.1770) and true peak by 4x oversampling as BS.1770 Annex 2 specifies. The Benchmark calculator gives integrated loudness and common targets, EBU R128 −23 LUFS among them.' },
+    { q: 'What runs on Apple Watch?', a: 'All 26 calculators. The live meters run on iPhone, iPad and Mac, where there is a microphone input to measure.' },
+  ],
   'golden-ratio-calculator': [
     { q: 'How are the three values related?', a: 'The whole is the greater part plus the lesser part. The greater part is the whole × 0.618, the lesser part is the whole × 0.382, and the whole is the greater part × 1.618. Enter any one and the other two follow.' },
   ],
@@ -388,7 +395,7 @@ const BLOG_INTRO = {
   par: 'Loan and yield arithmetic worked by hand: payments, amortization, APR, APY and day-count conventions.',
   storypole: 'Layout on the job site: on-center spacing, equal spacing, and the real sizes of lumber.',
   aircore: 'Air-side HVAC math: where the rule-of-thumb factors come from and how elevation changes them.',
-  'overtone-lab': 'Audio and room-acoustics calculations worked through: reverberation time, room modes and where each formula stops being valid.',
+  'overtone-lab': 'Audio measurement and acoustics worked through: RT60 and room modes, SPL weighting and Leq, LUFS loudness and true peak.',
   'golden-ratio-calculator': 'The golden ratio as arithmetic: the constants, the three multiplications, and honest notes on where it is and is not found.',
   'indox-text': 'On-device text summarization: how it works, what it is good for and how to verify that nothing is uploaded.',
 }

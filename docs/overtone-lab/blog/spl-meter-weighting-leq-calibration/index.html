@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How do you read an SPL meter, from A-weighting to Leq and L90?</title>
+<meta name="description" content="What dB SPL, A, C and Z weighting, Fast and Slow, Leq and L10 / L50 / L90 mean, worked with numbers, and how to calibrate a phone microphone.">
+<link rel="canonical" href="https://aisixteen.com/overtone-lab/blog/spl-meter-weighting-leq-calibration/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0b1020">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How do you read an SPL meter, from A-weighting to Leq and L90?">
+<meta property="og:description" content="What dB SPL, A, C and Z weighting, Fast and Slow, Leq and L10 / L50 / L90 mean, worked with numbers, and how to calibrate a phone microphone.">
+<meta property="og:url" content="https://aisixteen.com/overtone-lab/blog/spl-meter-weighting-leq-calibration/">
+<meta property="og:site_name" content="AISixteen">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How do you read an SPL meter, from A-weighting to Leq and L90?">
+<meta name="twitter:description" content="What dB SPL, A, C and Z weighting, Fast and Slow, Leq and L10 / L50 / L90 mean, worked with numbers, and how to calibrate a phone microphone.">
+<meta property="og:image" content="https://aisixteen.com/overtonelab/screenshot.png">
+<meta property="og:image:alt" content="Overtone Lab screenshot">
+<meta name="twitter:image" content="https://aisixteen.com/overtonelab/screenshot.png">
+<meta name="apple-itunes-app" content="app-id=6787524729">
+<meta property="article:published_time" content="2026-11-28">
+<meta property="article:modified_time" content="2026-11-28">
+<meta name="author" content="AISixteen">
+<link rel="icon" type="image/png" href="/logo.png">
+<link rel="apple-touch-icon" href="/logo.png">
+<link rel="preload" href="/assets/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=0e7f320f3e">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://aisixteen.com/#organization","name":"AISixteen","url":"https://aisixteen.com/","logo":{"@type":"ImageObject","url":"https://aisixteen.com/logo.png","width":304,"height":348},"description":"Independent developer of Aisixteen Fantastic, an open-source kernel of agents, and of small, fast, private apps for iPhone, iPad, Mac and Apple Watch.","email":"info@aisixteen.com","sameAs":["https://apps.apple.com/us/developer/koreniuk-oleksandr/id1563057206","https://github.com/aisixteen"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://aisixteen.com/overtone-lab/blog/spl-meter-weighting-leq-calibration/#post","mainEntityOfPage":{"@type":"WebPage","@id":"https://aisixteen.com/overtone-lab/blog/spl-meter-weighting-leq-calibration/"},"headline":"How do you read an SPL meter, from A-weighting to Leq and L90?","description":"What dB SPL, A, C and Z weighting, Fast and Slow, Leq and L10 / L50 / L90 mean, worked with numbers, and how to calibrate a phone microphone.","datePublished":"2026-11-28","dateModified":"2026-11-28","inLanguage":"en","wordCount":1145,"image":["https://aisixteen.com/overtonelab/screenshot.png","https://aisixteen.com/overtonelab/ios/screenshot_01.webp"],"author":{"@type":"Organization","@id":"https://aisixteen.com/#organization","name":"AISixteen","url":"https://aisixteen.com/"},"publisher":{"@type":"Organization","@id":"https://aisixteen.com/#organization","name":"AISixteen","url":"https://aisixteen.com/","logo":{"@type":"ImageObject","url":"https://aisixteen.com/logo.png","width":304,"height":348}},"isPartOf":{"@type":"Blog","@id":"https://aisixteen.com/overtone-lab/blog/#blog","name":"Overtone Lab guides"},"about":{"@type":"SoftwareApplication","@id":"https://aisixteen.com/overtone-lab/#app","name":"Overtone Lab","description":"Overtone Lab measures and calculates sound. Seven live meters run on the microphone: an SPL meter with A, C and Z weighting, Leq and L10 / L50 / L90; a spectrum analyzer with octave and 1/3-octave RTA, FFT and spectrogram; an RT60 meter that reads reverberation time per octave band from a clap or a sweep; a chromatic tuner and a drum tuner; frequency response with THD; and delay and polarity. The Bench shows level, spectrum, EBU R128 short-term loudness with true peak, and the tuner on one screen. Every reading says how far to trust it, and a meter shows no number when it cannot measure. Alongside them are 26 reference-validated calculators, from Sabine reverberation and room modes to crossovers, SMPTE timecode, string tension and Thiele-Small boxes, also on Apple Watch.","applicationCategory":"UtilitiesApplication","operatingSystem":"iOS, iPadOS, macOS, watchOS","url":"https://aisixteen.com/overtone-lab/","installUrl":"https://apps.apple.com/app/id6787524729","image":"https://aisixteen.com/overtonelab/screenshot.png","publisher":{"@type":"Organization","@id":"https://aisixteen.com/#organization","name":"AISixteen","url":"https://aisixteen.com/"}}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://aisixteen.com/"},{"@type":"ListItem","position":2,"name":"Overtone Lab","item":"https://aisixteen.com/overtone-lab/"},{"@type":"ListItem","position":3,"name":"Guides","item":"https://aisixteen.com/overtone-lab/blog/"},{"@type":"ListItem","position":4,"name":"How do you read an SPL meter, from A-weighting to Leq and L90?","item":"https://aisixteen.com/overtone-lab/blog/spl-meter-weighting-leq-calibration/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why does my phone read differently from a dedicated meter?","acceptedAnswer":{"@type":"Answer","text":"Usually a different weighting or time constant, an uncalibrated input, or the microphone's frequency response. Match the settings, calibrate against the meter, and compare a steady sound rather than a fluctuating one."}},{"@type":"Question","name":"Is dBA or dBC right for measuring a concert?","acceptedAnswer":{"@type":"Answer","text":"Both are used. Noise-exposure limits are written in dBA (Leq); venue and event limits often add a dBC limit as well, to control bass."}},{"@type":"Question","name":"How much does distance change the level?","acceptedAnswer":{"@type":"Answer","text":"From a small source in open space, each doubling of distance lowers the level by about 6 dB. Indoors, the level stops falling once the reverberant field dominates."}}]}</script>
+</head>
+<body>
+<div class="page acc" style="--accent:#8b7cff"><a class="skip" href="#main">Skip to content</a><header class="site-header"><div class="site-header__inner"><a class="brand" href="/" aria-label="AISixteen home"><img src="/logo-96.webp" alt="" width="28" height="32"/><span class="brand__name">AISixteen</span></a><nav class="nav" aria-label="Main"><a class="nav__link" href="/#apps">Apps</a><a class="nav__link" href="/#guides">Guides</a><a class="nav__link" href="/fantastic/">Fantastic</a><a class="btn btn--primary btn--sm nav__cta" href="mailto:info@aisixteen.com">Get in touch</a></nav></div></header><main id="main"><nav class="crumbs wrap" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/overtone-lab/">Overtone Lab</a></li><li><a href="/overtone-lab/blog/">Guides</a></li><li><span aria-current="page">How do you read an SPL meter, from A-weighting to Leq and L90?</span></li></ol></nav><div class="wrap"><article class="article"><header class="article__head"><a class="byapp" href="/overtone-lab/"><img src="/overtonelab/icon-160.webp" alt="" width="28" height="28"/>Overtone Lab</a><h1 class="article__title">How do you read an SPL meter, from A-weighting to Leq and L90?</h1><p class="article__meta"><span>By AISixteen</span><span>Published <time dateTime="2026-11-28">November 28, 2026</time></span><span>5 min read</span></p><p class="answer"><b>Short answer</b>dB SPL is sound pressure relative to 20 µPa. A-weighting discounts low frequencies the way the ear does at moderate levels, C-weighting barely does, Z is flat. Leq is the energy average over a period, so 10 minutes at 70 dB and 10 at 80 dB give 77.4 dB, not 75. L90 is the level exceeded 90% of the time, the usual measure of background noise.</p></header><nav class="toc" aria-labelledby="toc-title"><h2 id="toc-title">In this guide</h2><ol><li><a href="#what-does-db-spl-mean">What does dB SPL mean?</a></li><li><a href="#what-do-a-c-and-z-weighting-do">What do A, C and Z weighting do?</a></li><li><a href="#what-are-fast-and-slow">What are Fast and Slow?</a></li><li><a href="#what-is-leq-and-why-isn-39-t-it-the-arithmetic-mean">What is Leq, and why isn&#x27;t it the arithmetic mean?</a></li><li><a href="#what-do-l10-l50-and-l90-mean">What do L10, L50 and L90 mean?</a></li><li><a href="#how-do-you-calibrate-a-phone-microphone">How do you calibrate a phone microphone?</a></li><li><a href="#where-does-overtone-lab-fit">Where does Overtone Lab fit?</a></li><li><a href="#frequently-asked-questions">Frequently asked questions</a></li><li><a href="#sources">Sources</a></li></ol></nav><div class="prose"><p>A sound level meter reports one number, but that number depends on three settings: the frequency weighting, the time weighting and the statistic. Two meters showing different readings in the same room are often both right, set differently.</p>
+<h2 id="what-does-db-spl-mean">What does dB SPL mean?</h2>
+<p>Sound pressure level is <strong>Lp = 20 × log₁₀(p ÷ p₀)</strong>, with p the RMS sound pressure and p₀ = 20 µPa, roughly the threshold of hearing at 1 kHz. Some anchors:</p>
+<div class="table-wrap" tabindex="0" role="group" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Pressure</th>
+<th>Level</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>20 µPa</td>
+<td>0 dB SPL</td>
+</tr>
+<tr>
+<td>1 Pa</td>
+<td>94 dB SPL, the usual calibrator level</td>
+</tr>
+<tr>
+<td>10 Pa</td>
+<td>114 dB SPL</td>
+</tr>
+<tr>
+<td>20 Pa</td>
+<td>120 dB SPL</td>
+</tr>
+</tbody></table></div>
+<p>Doubling the pressure adds 6 dB. Doubling the power, for example two equal uncorrelated sources instead of one, adds 3 dB.</p>
+<h2 id="what-do-a-c-and-z-weighting-do">What do A, C and Z weighting do?</h2>
+<p>The ear is less sensitive to low and very high frequencies, and the shortfall depends on level. IEC 61672-1 defines filters that a meter applies before it computes the level:</p>
+<div class="table-wrap" tabindex="0" role="group" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Frequency</th>
+<th>A</th>
+<th>C</th>
+<th>Z</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>31.5 Hz</td>
+<td>−39.4 dB</td>
+<td>−3.0 dB</td>
+<td>0</td>
+</tr>
+<tr>
+<td>63 Hz</td>
+<td>−26.2 dB</td>
+<td>−0.8 dB</td>
+<td>0</td>
+</tr>
+<tr>
+<td>125 Hz</td>
+<td>−16.1 dB</td>
+<td>−0.2 dB</td>
+<td>0</td>
+</tr>
+<tr>
+<td>250 Hz</td>
+<td>−8.6 dB</td>
+<td>0.0 dB</td>
+<td>0</td>
+</tr>
+<tr>
+<td>500 Hz</td>
+<td>−3.2 dB</td>
+<td>0.0 dB</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1 kHz</td>
+<td>0.0 dB</td>
+<td>0.0 dB</td>
+<td>0</td>
+</tr>
+<tr>
+<td>2 kHz</td>
+<td>+1.2 dB</td>
+<td>−0.2 dB</td>
+<td>0</td>
+</tr>
+<tr>
+<td>4 kHz</td>
+<td>+1.0 dB</td>
+<td>−0.8 dB</td>
+<td>0</td>
+</tr>
+<tr>
+<td>8 kHz</td>
+<td>−1.1 dB</td>
+<td>−3.0 dB</td>
+<td>0</td>
+</tr>
+</tbody></table></div>
+<p><strong>A-weighting (dBA)</strong> is the standard for noise exposure and environmental noise. It discounts bass heavily, so a room with a strong 50 Hz hum can read quietly in dBA. <strong>C-weighting (dBC)</strong> is nearly flat and is used for peak levels and for loud music, where low frequencies carry much of the energy. <strong>Z-weighting</strong> is no weighting at all within the meter&#39;s range.</p>
+<p>A large gap between dBC and dBA readings of the same sound means it has a lot of low-frequency energy. That is a quick way to tell whether a noise problem needs bass treatment.</p>
+<h2 id="what-are-fast-and-slow">What are Fast and Slow?</h2>
+<p>Time weighting sets how quickly the reading follows the sound. <strong>Fast</strong> uses a 125 ms time constant and follows speech and music. <strong>Slow</strong> uses 1 s and steadies a fluctuating reading so it can be read by eye. Neither is an average over the whole measurement; for that you need Leq.</p>
+<h2 id="what-is-leq-and-why-isn-39-t-it-the-arithmetic-mean">What is Leq, and why isn&#39;t it the arithmetic mean?</h2>
+<p>Leq, the equivalent continuous level, is the steady level that would carry the same sound energy over the period. Because decibels are logarithmic, the levels are converted to energy, averaged, and converted back:</p>
+<p><strong>Leq = 10 × log₁₀( (1 ÷ T) × Σ tᵢ × 10^(Lᵢ ÷ 10) )</strong></p>
+<p>Worked example: 10 minutes at 70 dBA and 10 minutes at 80 dBA.</p>
+<ul>
+<li>Energies: 10^7.0 = 10,000,000 and 10^8.0 = 100,000,000.</li>
+<li>Average: (10,000,000 + 100,000,000) ÷ 2 = 55,000,000.</li>
+<li>Leq = 10 × log₁₀(55,000,000) = <strong>77.4 dBA</strong>.</li>
+</ul>
+<p>The loud half dominates. The arithmetic mean, 75 dBA, understates the exposure. That is why occupational limits are written as Leq over a working day, and why a short loud event raises an Leq so much.</p>
+<h2 id="what-do-l10-l50-and-l90-mean">What do L10, L50 and L90 mean?</h2>
+<p>Statistical levels describe how often a level is exceeded during the measurement:</p>
+<ul>
+<li><strong>L10</strong> is exceeded 10% of the time. It tracks intermittent loud events such as passing traffic.</li>
+<li><strong>L50</strong> is the median level.</li>
+<li><strong>L90</strong> is exceeded 90% of the time. It is the usual measure of <strong>background noise</strong>: the floor the sound sits on when the events stop.</li>
+</ul>
+<p>The gap between L10 and L90 shows how much a noise varies. A steady fan has L10 close to L90; a street has them far apart.</p>
+<figure class="figure"><img src="/overtonelab/ios/screenshot_01.webp" alt="Overtone Lab&#39;s SPL Meter on iPhone: 69.0 dBA Fast, with a level-over-time trace and its Leq, L10, L50 and L90 markers" width="736" height="1600" loading="lazy" decoding="async"><figcaption>The SPL Meter: A-weighted level, Fast, with Leq and the L-statistics on the trace</figcaption></figure>
+<h2 id="how-do-you-calibrate-a-phone-microphone">How do you calibrate a phone microphone?</h2>
+<p>A phone measures in dB relative to digital full scale (dBFS), not in dB SPL. The step between the two is a fixed offset for a given microphone and input path, and calibration finds it:</p>
+<ol>
+<li>Put a known level at the microphone: an acoustic calibrator (94 dB at 1 kHz is common), or a steady sound measured by a reference meter held beside the phone.</li>
+<li>Read the phone&#39;s level in dBFS and enter the reference level.</li>
+<li>The difference is the offset, stored for that input. Every later reading on that input is shifted by it.</li>
+</ol>
+<p>Calibrate each input separately: the built-in microphone, a headset and a USB measurement microphone each need their own offset. Phone microphones also limit what calibration can fix. Their frequency response is shaped for speech, they may roll off below 100 Hz, and they overload at high levels. A phone is not a Class 1 or Class 2 meter under IEC 61672, which specifies tolerances across frequency, level and temperature that phones are not tested against.</p>
+<h2 id="where-does-overtone-lab-fit">Where does Overtone Lab fit?</h2>
+<p><a href="/overtone-lab/">Overtone Lab</a>&#39;s SPL Meter measures A, C or Z weighted level, Fast or Slow, with Leq and L10 / L50 / L90 from a 0.1 dB histogram. Calibration is stored per input and shared with the Spectrum Analyzer. Until an input is calibrated the meter labels its level <strong>Uncalibrated</strong>, because it is still relative to full scale. When a reading cannot be trusted, for example while the input is clipping, it shows no number rather than a wrong one.</p>
+<p>The app also has an SPL calculator for the inverse-square law and for summing sources. It runs offline on iPhone, iPad and Mac.</p>
+<h2 id="frequently-asked-questions">Frequently asked questions</h2>
+<h3 id="why-does-my-phone-read-differently-from-a-dedicated-meter">Why does my phone read differently from a dedicated meter?</h3>
+<p>Usually a different weighting or time constant, an uncalibrated input, or the microphone&#39;s frequency response. Match the settings, calibrate against the meter, and compare a steady sound rather than a fluctuating one.</p>
+<h3 id="is-dba-or-dbc-right-for-measuring-a-concert">Is dBA or dBC right for measuring a concert?</h3>
+<p>Both are used. Noise-exposure limits are written in dBA (Leq); venue and event limits often add a dBC limit as well, to control bass.</p>
+<h3 id="how-much-does-distance-change-the-level">How much does distance change the level?</h3>
+<p>From a small source in open space, each doubling of distance lowers the level by about 6 dB. Indoors, the level stops falling once the reverberant field dominates.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li>IEC 61672-1:2013, <em>Electroacoustics: Sound level meters, Part 1: Specifications</em>: frequency weightings A, C and Z, time weightings F and S, performance classes.</li>
+<li>ISO 1996-1:2016, <em>Acoustics: Description, measurement and assessment of environmental noise, Part 1</em>: equivalent continuous level and percentile levels.</li>
+<li>Leo L. Beranek and Tim Mellow, <em>Acoustics: Sound Fields, Transducers and Vibration</em>, 2nd edition (Academic Press, 2019).</li>
+</ul>
+</div><aside class="app-cta acc" style="--accent:#8b7cff" aria-label="About Overtone Lab"><img class="app-cta__icon" src="/overtonelab/icon-160.webp" alt="" width="72" height="72" loading="lazy" decoding="async"/><div><h2 class="app-cta__name">Overtone Lab</h2><p class="app-cta__text">Measure the room. Trust the number. On-device, no account, works offline.</p></div><div class="app-cta__actions"><a class="btn btn--appstore" href="https://apps.apple.com/app/id6787524729" target="_blank" rel="noreferrer" aria-label="Download Overtone Lab on the App Store"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M16.365 1.43c0 1.14-.42 2.2-1.12 2.98-.85.94-2.24 1.66-3.4 1.57-.13-1.1.44-2.28 1.1-3.02.75-.85 2.06-1.5 3.42-1.53zM20.44 17.1c-.55 1.27-.82 1.84-1.53 2.97-.99 1.57-2.38 3.53-4.1 3.54-1.53.02-1.92-1-4-1-2.07 0-2.5.98-4.03 1.02-1.72.03-3.03-1.7-4.02-3.27-2.77-4.4-3.06-9.55-1.35-12.3 1.21-1.94 3.13-3.08 4.93-3.08 1.84 0 2.99 1.01 4.5 1.01 1.47 0 2.36-1.01 4.5-1.01 1.6 0 3.3.87 4.5 2.38-3.96 2.17-3.31 7.82.6 9.62z"></path></svg><span class="as-lines"><span class="as-top">Download on the</span><span class="as-big">App Store</span></span></a><a class="tlink" href="/overtone-lab/">What Overtone Lab does</a></div></aside><section class="related" aria-labelledby="related-title"><h2 class="h2" id="related-title">More Overtone Lab guides</h2><ul class="posts posts--rows"><li><a class="post-card acc" href="/overtone-lab/blog/lufs-true-peak-ebu-r128/" style="--accent:#8b7cff"><h3 class="post-card__title">What are LUFS and true peak, and what do the EBU R128 targets mean?</h3><p class="post-card__desc">How ITU-R BS.1770 measures loudness in LUFS, why momentary, short-term and integrated readings differ, and why true peak sits above sample peak.</p><span class="post-card__meta"><time dateTime="2026-11-28">November 28, 2026</time> · 5 min read</span></a></li><li><a class="post-card acc" href="/overtone-lab/blog/rt60-and-room-modes/" style="--accent:#8b7cff"><h3 class="post-card__title">How do you calculate RT60 and room modes for a small room?</h3><p class="post-card__desc">The Sabine equation for reverberation time, axial room-mode frequencies and the Schroeder frequency, worked for one 5 × 4 × 2.7 m room, with the limits of each.</p><span class="post-card__meta"><time dateTime="2026-11-24">November 24, 2026</time> · 6 min read</span></a></li></ul></section></article></div></main><footer class="site-footer"><div class="wrap"><div class="footer"><div><div class="footer__brand-row"><img src="/logo-96.webp" alt="" width="28" height="32"/><span>AISixteen</span></div><p>Small, fast, private apps for iPhone, iPad, Mac and Apple Watch, and Fantastic, an open-source kernel of agents.</p><a class="btn btn--ghost btn--sm" href="mailto:info@aisixteen.com">info@aisixteen.com</a></div><nav aria-label="Apps"><h2>Apps</h2><ul class="footer__apps"><li><a href="/ephemeris-sky/">Ephemeris Sky</a></li><li><a href="/overtone-lab/">Overtone Lab</a></li><li><a href="/indox-text/">Indox Text</a></li><li><a href="/typing-mill/">Typing Mill</a></li><li><a href="/golden-ratio-calculator/">Golden Ratio Calculator</a></li><li><a href="/golden-ratio-calculator-lite/">Golden Ratio Calculator Lite</a></li><li><a href="/big-pink-cat/">Big Pink Cat</a></li><li><a href="/skyscraper-frog/">Skyscraper Frog</a></li><li><a href="/monstro-shooter/">Monstro Shooter</a></li><li><a href="/kerf-calc/">Kerf Calc</a></li><li><a href="/truecourse-e6b/">TrueCourse E6B</a></li><li><a href="/earth-around/">Earth Around</a></li><li><a href="/marine-nav/">Marine Nav</a></li><li><a href="/par/">Par</a></li><li><a href="/storypole/">Storypole</a></li><li><a href="/aircore/">AirCore</a></li></ul></nav><nav aria-label="More"><h2>Guides</h2><ul><li><a href="/ephemeris-sky/blog/">Ephemeris Sky guides</a></li><li><a href="/overtone-lab/blog/">Overtone Lab guides</a></li><li><a href="/indox-text/blog/">Indox Text guides</a></li><li><a href="/typing-mill/blog/">Typing Mill guides</a></li><li><a href="/golden-ratio-calculator/blog/">Golden Ratio Calculator guides</a></li><li><a href="/kerf-calc/blog/">Kerf Calc guides</a></li><li><a href="/truecourse-e6b/blog/">TrueCourse E6B guides</a></li><li><a href="/earth-around/blog/">Earth Around guides</a></li><li><a href="/marine-nav/blog/">Marine Nav guides</a></li><li><a href="/par/blog/">Par guides</a></li><li><a href="/storypole/blog/">Storypole guides</a></li><li><a href="/aircore/blog/">AirCore guides</a></li></ul><h2 style="margin-top:22px">AISixteen</h2><ul><li><a href="/fantastic/">Fantastic</a></li><li><a href="/#privacy">Privacy</a></li><li><a href="https://apps.apple.com/us/developer/koreniuk-oleksandr/id1563057206" target="_blank" rel="noreferrer">App Store developer page</a></li><li><a href="https://github.com/aisixteen" target="_blank" rel="noreferrer">GitHub</a></li></ul></nav></div><div class="footer__bottom"><span>© 2026 AISixteen</span><span>No accounts. No tracking.</span></div></div></footer></div>
+<script src="/assets/site.js?v=0e7f320f3e" defer></script>
+</body>
+</html>
