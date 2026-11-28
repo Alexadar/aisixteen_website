@@ -2,12 +2,13 @@
 title: What do the Kp index and the NOAA G, R and S scales mean?
 description: Kp runs from 0 to 9 and measures geomagnetic disturbance; NOAA's G1 to G5 storm levels map onto it. The R and S scales, Hp30 and what each level does.
 date: 2026-11-24
+updated: 2026-11-28
 answer: Kp is a 0 to 9 index of how disturbed the Earth's magnetic field is over three hours. NOAA's G scale names the storm level from it: Kp 5 is G1 (minor), 6 is G2, 7 is G3, 8 is G4 and 9 is G5 (extreme). R rates radio blackouts from flares; S rates radiation storms.
 ---
 
 Space weather reports use a handful of numbers that look alike and measure different things. This guide separates them: what each one measures, where it comes from, and what a given level means in practice.
 
-![Earth Around dashboard with the NOAA space weather scales, planetary Kp chart and solar wind readings](/eartharound/screenshot-960.webp "Earth Around: the NOAA scales first, then the numbers behind them.")
+![Earth Around on Mac: the Earth in 3D with its magnetic field lines and aurora ovals, and a glass panel reading Kp 5.3, G1 Minor, with Hp30 at 4.7](/eartharound/screenshot-960.webp "Earth Around: the storm level in plain words first, then the numbers behind it.")
 
 ## What is the Kp index?
 
@@ -18,6 +19,12 @@ Three things follow from how it is built:
 - **It is quasi-logarithmic.** Each step up means a much larger disturbance, not an equal one.
 - **It covers three hours.** A short, violent disturbance and a long, moderate one can give the same Kp.
 - **The official value comes later.** The definitive Kp is produced by GFZ, the German Research Centre for Geosciences in Potsdam. NOAA publishes its own estimated Kp in near real time, which is what most live displays show.
+
+## How is a Kp value written?
+
+Kp is reported in thirds, which gives 28 levels: 0o, 0+, 1−, 1o, 1+, 2−, and so on up to 9−, 9o. Displays that show a decimal convert the thirds: 5− is 4.67, 5o is 5.00 and 5+ is 5.33, so "Kp 5.3" means 5+. NOAA's G1 starts at 5o; a 5− is an active field, not yet a storm.
+
+Each Kp level also has a linear equivalent, ap, in units of about 2 nT: 4o is 27, 5o is 48, 6o is 80, 7o is 132, 8o is 207 and 9o is 400. Averaging the eight 3-hour ap values of a UT day gives the daily Ap, the usual single number for how disturbed a whole day was. Because ap is linear, it is the one to average; averaging Kp itself understates a storm day.
 
 ## How does Kp map to the NOAA G scale?
 
@@ -73,7 +80,11 @@ How to use these for one specific question is covered in [how to tell whether th
 
 ## Where does Earth Around fit?
 
-[Earth Around](/earth-around/) shows the current NOAA G, R and S levels in plain words, then the numbers behind them: Kp, Hp30 at 30-minute resolution, solar wind speed and Bz, and GOES X-ray flux. It runs on iPhone, iPad, Mac and Apple Watch. It needs a connection, because the data are live feeds from NOAA and GFZ. It has no account and no tracking. It displays measurements and the official scales; operational decisions for power grids, aviation or satellites belong with the official NOAA products.
+[Earth Around](/earth-around/) puts these numbers behind a plain answer. Its header shows the current NOAA G, R and S levels. The panel on the Earth gives the storm level in words, for example "No geomagnetic storm right now: the field is quiet", and the panel on the Sun gives the class of the latest flare and what it does to radio on the sunlit side. Pulled up to its third size, the panel shows Hp30 at 30-minute resolution, planetary Kp with NOAA's 3-day forecast drawn as faded bars, the daily Ap, GOES X-ray flux, and the solar wind's speed, density and Bz. Each classification is computed on the device by a function tested against the published NOAA or GFZ definition, and the age of every reading is shown.
+
+It runs on iPhone, iPad, Mac and Apple Watch and needs a connection, because the data are live feeds from NOAA, GFZ and NASA. It has no account and no tracking. It displays measurements and the official scales; operational decisions for power grids, aviation or satellites belong with the official NOAA products.
+
+How the 30-minute index and Kp differ in practice is covered in [Hp30 vs Kp](/earth-around/blog/hp30-vs-kp/).
 
 ## Frequently asked questions
 
@@ -94,3 +105,4 @@ Not directly. A flare's X-rays cause radio blackouts within minutes. Geomagnetic
 - NOAA Space Weather Prediction Center, NOAA Space Weather Scales: [swpc.noaa.gov/noaa-scales-explanation](https://www.swpc.noaa.gov/noaa-scales-explanation)
 - GFZ Helmholtz Centre for Geosciences, the Kp index and the Hpo indices (Hp30, Hp60): [kp.gfz.de](https://kp.gfz.de/en/)
 - Yamazaki et al., "Geomagnetic Activity Index Hpo", *Geophysical Research Letters*, 2022: [doi.org/10.1029/2022GL098860](https://doi.org/10.1029/2022GL098860)
+- Matzka et al., "The Geomagnetic Kp Index and Derived Indices of Geomagnetic Activity", *Space Weather*, 2021: [doi.org/10.1029/2020SW002641](https://doi.org/10.1029/2020SW002641)

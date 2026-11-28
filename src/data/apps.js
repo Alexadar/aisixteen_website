@@ -228,18 +228,18 @@ export const apps = [
     device: 'ios',
     platforms: 'iPhone, iPad, Mac & Apple Watch',
     live: true,           // shows live public data — never claim it works fully offline
-    liveSource: 'NOAA',
+    liveSource: 'NOAA, GFZ and NASA',
     appStoreId: '6794748918',
     icon: 'eartharound/icon.png',
     screenshot: 'eartharound/screenshot.png',
-    tagline: 'Watch the Sun, from your wrist.',
-    short: 'Live solar storms, aurora chance, and the solar wind driving them.',
-    blurb: 'Earth Around watches the Sun for you. See whether a storm is happening right now on the NOAA G, R and S scales, what is driving it — solar wind speed and Bz — and live GOES X-ray flux for flares. Check tonight\'s aurora chance and view line, and read Hp30 for 30-minute storm resolution. On iPhone, iPad, Mac, and right on your Apple Watch.',
+    tagline: 'The Sun and the Earth, live in 3D.',
+    short: 'Is there a geomagnetic storm right now, and how far will the aurora reach? The answer in plain words, then every number behind it.',
+    blurb: 'Earth Around shows space weather as it happens. A full-screen 3D scene draws the Sun with its flares at their active regions, sunspots, corona and outgoing clouds of plasma (CMEs), and the Earth with the solar wind at its measured speed and density, the magnetic shield it presses on, the radiation belts and the aurora ovals in both hemispheres, sized for the current Kp. A glass panel answers first, in plain words: the storm level on the NOAA scales, a flare’s class and what it does to radio. Pull it up to its third size for the numbers: GFZ’s Hp30 at 30-minute resolution, planetary Kp with NOAA’s 3-day forecast, GOES X-ray flux, Bz and Bt, density and dynamic pressure. A timeline replays the past week and runs on into the forecast. On iPhone, iPad, Mac and Apple Watch, with widgets and watch complications.',
     features: [
-      'Storm right now — live NOAA G · R · S scales',
-      'Solar wind speed and Bz, plus GOES X-ray flare flux',
-      'Aurora chance tonight with the view line',
-      'Hp30 at 30-minute resolution · Apple Watch complications'
+      'Storm level now on the NOAA G · R · S scales, in plain words',
+      'A live 3D Sun and Earth: flares, CMEs, solar wind, aurora ovals',
+      'Hp30 every 30 minutes, Kp with the 3-day forecast, X-ray flux, Bz',
+      'Replay the past week · widgets, Lock Screen and Apple Watch'
     ]
   },
   {
@@ -345,9 +345,11 @@ const QA = {
     { q: 'Does Kerf Calc replace the building code or an engineer?', a: 'No. It is a field calculator. Each tool shows its formula and the code or standard it cites, and you still verify against the code adopted where you build.' },
   ],
   'earth-around': [
-    { q: 'Where does Earth Around get its data?', a: 'From public feeds: NOAA\'s Space Weather Prediction Center for the G, R and S scales, solar wind, Bz and GOES X-ray flux, and GFZ for the Hp30 index.' },
-    { q: 'What is Hp30, and how is it different from Kp?', a: 'Kp is the planetary geomagnetic index published for 3-hour intervals. Hp30 is a Kp-like index from GFZ with a 30-minute cadence, so a short, sharp disturbance shows up sooner than it does in Kp.' },
-    { q: 'Does a high aurora chance mean I will see the aurora?', a: 'Not by itself. Earth Around shows tonight\'s aurora chance and the view line; whether you see anything also depends on darkness and cloud where you stand.' },
+    { q: 'Where does Earth Around get its data?', a: 'From public feeds: NOAA\'s Space Weather Prediction Center for the G, R and S scales, planetary Kp and its 3-day forecast, the solar wind and its magnetic field (Bz, Bt), GOES X-ray flux and flares, sunspot regions and the aurora model; GFZ Potsdam for the Hp30 index; and NASA\'s DONKI catalogue for coronal mass ejections and their arrival estimates.' },
+    { q: 'Is the 3D Sun a photograph?', a: 'No. The Sun and the Earth are drawn by the app. Where a feed drives a part of the picture, it follows the data: flare positions and timing, sunspot regions, CMEs along their way, the solar wind\'s speed and density, the Kp that sizes the aurora ovals. Parts that no feed drives at that moment, such as granulation or the corona\'s streamers, are drawn from a general model and labelled as illustrative, and the scene says which distances and sizes are not to scale.' },
+    { q: 'What is Hp30, and how is it different from Kp?', a: 'Kp is the planetary geomagnetic index for 3-hour intervals. Hp30 is a Kp-like index from GFZ with a 30-minute cadence and no ceiling at 9, so a short, sharp disturbance shows up sooner. When Kp still shows a storm but Hp30 has dropped below storm level, Earth Around says the storm is easing.' },
+    { q: 'Does a high aurora chance mean I will see the aurora?', a: 'Not by itself. Earth Around shows the aurora for the whole Earth, not for one place: the chance from NOAA\'s aurora model and the magnetic latitude the aurora may be seen down to. Whether you see it also depends on darkness and cloud where you stand.' },
+    { q: 'What do the widgets and the Apple Watch app show?', a: 'Home Screen widgets in small, medium and large show the Sun and the Earth side by side; on medium and large, a tap on the Sun side or the Earth side opens that part of the app. Lock Screen widgets and watch complications show Kp now with the 24-hour peak, the latest flare class, or both side by side. The watch app has pages for the storm level, Hp30, X-ray flux and the solar wind.' },
   ],
   'marine-nav': [
     { q: 'How does Marine Nav predict tides with no signal?', a: 'It carries NOAA\'s published harmonic constants for its stations and runs the harmonic synthesis on the device. Times are shown in the station\'s own time zone, labelled.' },

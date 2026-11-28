@@ -420,24 +420,28 @@ Privacy: On-device, no account, works offline.
 URL: https://aisixteen.com/earth-around/ · App Store: https://apps.apple.com/app/id6794748918
 Category: Sky & science · Platforms: iPhone, iPad, Mac & Apple Watch
 
-Watch the Sun, from your wrist. Live solar storms, aurora chance, and the solar wind driving them.
+The Sun and the Earth, live in 3D. Is there a geomagnetic storm right now, and how far will the aurora reach? The answer in plain words, then every number behind it.
 
-Earth Around watches the Sun for you. See whether a storm is happening right now on the NOAA G, R and S scales, what is driving it — solar wind speed and Bz — and live GOES X-ray flux for flares. Check tonight's aurora chance and view line, and read Hp30 for 30-minute storm resolution. On iPhone, iPad, Mac, and right on your Apple Watch.
+Earth Around shows space weather as it happens. A full-screen 3D scene draws the Sun with its flares at their active regions, sunspots, corona and outgoing clouds of plasma (CMEs), and the Earth with the solar wind at its measured speed and density, the magnetic shield it presses on, the radiation belts and the aurora ovals in both hemispheres, sized for the current Kp. A glass panel answers first, in plain words: the storm level on the NOAA scales, a flare’s class and what it does to radio. Pull it up to its third size for the numbers: GFZ’s Hp30 at 30-minute resolution, planetary Kp with NOAA’s 3-day forecast, GOES X-ray flux, Bz and Bt, density and dynamic pressure. A timeline replays the past week and runs on into the forecast. On iPhone, iPad, Mac and Apple Watch, with widgets and watch complications.
 
-- Storm right now — live NOAA G · R · S scales
-- Solar wind speed and Bz, plus GOES X-ray flare flux
-- Aurora chance tonight with the view line
-- Hp30 at 30-minute resolution · Apple Watch complications
+- Storm level now on the NOAA G · R · S scales, in plain words
+- A live 3D Sun and Earth: flares, CMEs, solar wind, aurora ovals
+- Hp30 every 30 minutes, Kp with the 3-day forecast, X-ray flux, Bz
+- Replay the past week · widgets, Lock Screen and Apple Watch
 
-Privacy: No account, no tracking — live NOAA data.
+Privacy: No account, no tracking — live NOAA, GFZ and NASA data.
 
-**Where does Earth Around get its data?** From public feeds: NOAA's Space Weather Prediction Center for the G, R and S scales, solar wind, Bz and GOES X-ray flux, and GFZ for the Hp30 index.
+**Where does Earth Around get its data?** From public feeds: NOAA's Space Weather Prediction Center for the G, R and S scales, planetary Kp and its 3-day forecast, the solar wind and its magnetic field (Bz, Bt), GOES X-ray flux and flares, sunspot regions and the aurora model; GFZ Potsdam for the Hp30 index; and NASA's DONKI catalogue for coronal mass ejections and their arrival estimates.
 
-**What is Hp30, and how is it different from Kp?** Kp is the planetary geomagnetic index published for 3-hour intervals. Hp30 is a Kp-like index from GFZ with a 30-minute cadence, so a short, sharp disturbance shows up sooner than it does in Kp.
+**Is the 3D Sun a photograph?** No. The Sun and the Earth are drawn by the app. Where a feed drives a part of the picture, it follows the data: flare positions and timing, sunspot regions, CMEs along their way, the solar wind's speed and density, the Kp that sizes the aurora ovals. Parts that no feed drives at that moment, such as granulation or the corona's streamers, are drawn from a general model and labelled as illustrative, and the scene says which distances and sizes are not to scale.
 
-**Does a high aurora chance mean I will see the aurora?** Not by itself. Earth Around shows tonight's aurora chance and the view line; whether you see anything also depends on darkness and cloud where you stand.
+**What is Hp30, and how is it different from Kp?** Kp is the planetary geomagnetic index for 3-hour intervals. Hp30 is a Kp-like index from GFZ with a 30-minute cadence and no ceiling at 9, so a short, sharp disturbance shows up sooner. When Kp still shows a storm but Hp30 has dropped below storm level, Earth Around says the storm is easing.
 
-**Does Earth Around need an internet connection?** Yes, for live readings. Earth Around pulls public NOAA feeds to show current conditions; previously loaded values stay visible offline.
+**Does a high aurora chance mean I will see the aurora?** Not by itself. Earth Around shows the aurora for the whole Earth, not for one place: the chance from NOAA's aurora model and the magnetic latitude the aurora may be seen down to. Whether you see it also depends on darkness and cloud where you stand.
+
+**What do the widgets and the Apple Watch app show?** Home Screen widgets in small, medium and large show the Sun and the Earth side by side; on medium and large, a tap on the Sun side or the Earth side opens that part of the app. Lock Screen widgets and watch complications show Kp now with the 24-hour peak, the latest flare class, or both side by side. The watch app has pages for the storm level, Hp30, X-ray flux and the solar wind.
+
+**Does Earth Around need an internet connection?** Yes, for live readings. Earth Around pulls public NOAA, GFZ and NASA feeds to show current conditions; previously loaded values stay visible offline.
 
 **Is there an account or subscription?** No. There's no sign-up, no login, and no subscription — just download Earth Around from the App Store and open it.
 
@@ -1737,9 +1741,193 @@ Yes, slightly. Humid air is less dense than dry air at the same pressure and tem
 - FAA, *Pilot's Handbook of Aeronautical Knowledge* (FAA-H-8083-25), chapters on flight instruments, aircraft performance and navigation: [faa.gov](https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak)
 - ICAO Doc 7488, *Manual of the ICAO Standard Atmosphere*.
 
+### Hp30 vs Kp — how do you read the 30-minute index next to Kp?
+
+URL: https://aisixteen.com/earth-around/blog/hp30-vs-kp/ · App: Earth Around (https://aisixteen.com/earth-around/) · Published: 2026-11-28
+
+Short answer: Both come from the same observatories and use the same 0 to 9 scale in thirds. Kp rates the largest disturbance in a 3-hour block, so one sharp burst holds the whole block high. Hp30 rates each half hour and is open-ended above 9. Hp30 above Kp means activity is building now; Hp30 below a storm-level Kp means the burst is over and the storm is easing.
+
+Kp is the number every space weather report quotes, and NOAA's storm scale is defined on it. Its weakness is time: one value covers three hours. Hp30, published by GFZ Potsdam since 2022, measures the same thing every half hour. Read together, the two tell you not only how disturbed the field was, but whether it still is.
+
+#### How are Kp and Hp30 built?
+
+Both start from the same network of 13 subauroral magnetic observatories. At each one, the quiet-day variation of the horizontal field is removed, and what is left is the disturbance. The difference is the window over which that disturbance is measured.
+
+- **Kp** takes the range of the disturbance over each fixed 3-hour UT block (00–03, 03–06 and so on), converts it to a local K value on a quasi-logarithmic scale, and combines the stations into one planetary value. It is reported in thirds, from 0o to 9o: 28 levels, with 9o as the ceiling.
+- **Hp30** does the same over every 30-minute window, and **Hp60** over every hour. The scaling was chosen so that, over many years, Hp30 values are distributed like Kp values, so a 5 means about the same degree of disturbance on both. Above 9 the Hpo scale simply continues.
+
+| | Kp | Hp30 |
+|---|---|---|
+| Window | 3 hours | 30 minutes |
+| Values per day | 8 | 48 |
+| Scale | 0o to 9o in thirds, 28 levels | Same thirds, open-ended above 9 |
+| Linear equivalent | ap | ap30 |
+| Record begins | 1932 | 1995 |
+| Storm scale defined on it | NOAA G1 to G5 | None |
+
+#### Why do the two disagree during a storm?
+
+Because a range over three hours is set by its most disturbed moment. A 20-minute substorm burst inside a quiet block lifts that block's Kp as if the whole three hours had been disturbed. Hp30 shows the same burst in one or two half-hour values, and the quieter values around it.
+
+That gives three patterns worth recognising.
+
+**Hp30 above the current Kp.** Activity has started inside the current block or since the last Kp was issued. The next Kp is likely to come in higher. This is the earliest index-based sign that something is under way, and it is the moment to look at the solar wind's Bz.
+
+**Hp30 falling while Kp stays high.** The burst that set the 3-hour value is over. Kp will keep showing a storm until its block closes, while the field may already be back below storm level. Earth Around words this case as "the storm is easing", for example: *Kp 5.3 over the last 3 hours; the faster 30-minute index has dropped to 4.7 — the storm is easing.* It is a statement about now, not a forecast: a new burst can follow.
+
+**Both at 9.** Kp cannot go higher. Hp30 can, so it separates a 9o storm from a much stronger one and shows how long the peak lasted.
+
+On a quiet day the two tell the same story, a few tenths apart.
+
+![Earth Around on iPhone, panel at its third size: Kp 5.3, G1 Minor, Hp30 at 4.7 and the sentence that the storm is easing, above the solar wind readings and the Hp30 chart](https://aisixteen.com/eartharound/ios/screenshot_05.webp "Kp says the last three hours reached a G1 storm; Hp30 says the field has already dropped below it.")
+
+#### How are the values written?
+
+Both indices use thirds. Decimal displays convert them: 5− is 4.67, 5o is 5.00, 5+ is 5.33. So "Kp 5.3" is 5+ and "Hp30 4.7" is 5−, which is below the G1 threshold of 5o.
+
+The linear equivalents matter whenever you average. ap and ap30 are in units of about 2 nT: 4o is 27, 5o is 48, 6o is 80, 7o is 132, 8o is 207 and 9o is 400. The daily Ap is the mean of a day's eight ap values. Averaging Kp itself, a logarithmic number, understates a storm day.
+
+#### Can I use Hp30 with the NOAA G scale?
+
+Not officially. NOAA's G1 to G5 levels are defined on Kp only, and there is no published G scale for Hp30. Because Hp30 is scaled to Kp's distribution, an Hp30 of 5 or more marks storm-level disturbance in the same sense, and Earth Around draws a reference line at 5 on its Hp30 chart. The storm level it names, G1 and up, always comes from Kp.
+
+#### Which one should you watch?
+
+- **For "is a storm on now?"**: Hp30, then the solar wind. Kp tells you about the last block.
+- **For "how big was it?"**: Kp and its G level, which is how storms are reported and compared, and Hp30 above 9 for the extremes.
+- **For tonight's aurora**: NOAA's 3-day Kp forecast and view line in the afternoon, Hp30 and Bz after dark. See [how to tell whether the aurora will be visible tonight](https://aisixteen.com/earth-around/blog/will-the-aurora-be-visible-tonight/).
+
+#### Where does Earth Around fit?
+
+[Earth Around](https://aisixteen.com/earth-around/) keeps Kp as the headline, with its G level, and shows Hp30 next to it with an arrow for its trend. Pull the Earth panel up to its third size for the Hp30 chart over 1, 3 or 7 days and the Kp bar chart with NOAA's 3-day forecast as faded bars; tap either chart and the 3D scene moves to that moment. The data come live from GFZ and NOAA, and the age of each reading is shown. Background on the scales: [what Kp and the NOAA G, R and S scales mean](https://aisixteen.com/earth-around/blog/kp-index-and-noaa-g-scale/).
+
+#### Frequently asked questions
+
+##### Is Hp30 more accurate than Kp?
+
+No. It measures the same disturbance with a shorter window, so it has better time resolution, not better accuracy. Kp remains the standard for reporting storms.
+
+##### Can Hp30 be higher than 9?
+
+Yes. The Hpo indices are open-ended, so values above 9 occur in the most intense storms, where Kp stops at 9o.
+
+##### Why does Kp still show a storm when Hp30 is low?
+
+Kp covers three hours and is set by the most disturbed moment in them. If a burst early in the block has ended, Hp30 drops at once, while Kp keeps the storm level until the block closes.
+
+##### Is there a G scale for Hp30?
+
+No. NOAA's G scale is defined on Kp. Hp30 is scaled to resemble Kp, so 5 and above is storm-level disturbance in the same sense, but the official level comes from Kp.
+
+#### Sources
+
+- Yamazaki et al., "Geomagnetic Activity Index Hpo", *Geophysical Research Letters*, 2022: [doi.org/10.1029/2022GL098860](https://doi.org/10.1029/2022GL098860)
+- Matzka et al., "The Geomagnetic Kp Index and Derived Indices of Geomagnetic Activity", *Space Weather*, 2021: [doi.org/10.1029/2020SW002641](https://doi.org/10.1029/2020SW002641)
+- GFZ Helmholtz Centre for Geosciences, Kp and Hpo index data and documentation: [kp.gfz.de](https://kp.gfz.de/en/)
+- NOAA Space Weather Prediction Center, NOAA Space Weather Scales: [swpc.noaa.gov/noaa-scales-explanation](https://www.swpc.noaa.gov/noaa-scales-explanation)
+
+### What does Bz mean for the aurora?
+
+URL: https://aisixteen.com/earth-around/blog/bz-solar-wind-and-aurora/ · App: Earth Around (https://aisixteen.com/earth-around/) · Published: 2026-11-28
+
+Short answer: Bz is the north–south component of the magnetic field the solar wind carries, measured upstream of Earth. When it points south (negative), it connects with Earth's field and energy flows in; when it points north, little gets through, however fast the wind. Around −5 nT held for an hour drives aurora at high latitudes; −10 nT or lower for several hours, especially in a fast wind, drives storms.
+
+Every live space weather display shows Bz, usually as a jagged line that keeps crossing zero. It is the single number that best predicts the next hour of aurora, and it only makes sense together with the solar wind's speed. This guide explains what it is, why its sign matters so much, and how to read it with the numbers beside it.
+
+#### What is Bz?
+
+The Sun's outer atmosphere streams outward as the solar wind, and it drags the Sun's magnetic field with it: the interplanetary magnetic field, or IMF. Spacecraft at the L1 point, about 1.5 million km toward the Sun, measure that field before it reaches Earth.
+
+The field is split into three components in a frame tied to Earth's magnetic axis (GSM coordinates):
+
+- **Bz**: north–south. Negative means southward.
+- **By**: east–west.
+- **Bt**: the total strength. Bz can never be larger in size than Bt, so Bt is the ceiling on how southward Bz can get.
+
+At Earth's distance the field is typically about 5 nT. Inside the magnetic cloud of a coronal mass ejection it can reach 20 to 50 nT, often with Bz steadily south for many hours.
+
+#### Why does the sign matter so much?
+
+Earth's own field points north at the front of the magnetosphere, where the solar wind meets it. When the IMF points south, the two fields are antiparallel and can reconnect: field lines from the Sun join field lines from Earth. That is the door. The solar wind then drags the joined field lines over the poles into Earth's magnetic tail, loading it with energy, and when the tail releases it, electrons pour down the field lines into the upper atmosphere and light the aurora. This picture, first set out by Dungey in 1961, is the basis of every modern coupling model.
+
+When the IMF points north, reconnection at the front mostly stops. The wind slides past and little energy gets in, even if it is fast.
+
+#### How do speed and Bz work together?
+
+What drives the system is the rate at which southward field arrives, which is speed times southward Bz. Physicists write it as the dawn–dusk electric field, E = V × Bs, where Bs is the southward part of Bz. With V in km/s and Bz in nT, E in mV/m is V × |Bz| ÷ 1000:
+
+| Solar wind | Bz | E (mV/m) | What it usually means |
+|---|---|---|---|
+| 600 km/s | +5 nT (north) | 0 | Fast but closed: little happens |
+| 400 km/s | −5 nT | 2.0 | Aurora at high latitudes if it holds |
+| 500 km/s | −10 nT | 5.0 | Storm conditions if it holds for hours |
+| 700 km/s | −15 nT | 10.5 | Strong storm, aurora far from the poles |
+| 800 km/s | −30 nT | 24 | An extreme CME |
+
+Two benchmarks from the research literature anchor this table. Burton and colleagues (1975) found that energy is injected into the ring current, the storm-time current around Earth, once E rises above about 0.5 mV/m. Gonzalez and Tsurutani (1987) found that intense storms followed Bz of −10 nT or lower lasting at least three hours, with E above about 5 mV/m.
+
+Later work refined the picture: Newell and colleagues (2007) found that the coupling depends on Bt and on the field's angle, not just on Bz, so a strong field tilted partly south can still drive activity. Bz remains the quickest single indicator.
+
+#### Why does a promising Bz fade?
+
+Because Bz flips. The field in an ordinary solar wind rotates on timescales of minutes to hours, so a −8 nT reading can be +3 nT twenty minutes later, and the aurora follows with a short delay. What matters is how long Bz stays south and how far:
+
+- **Minutes of southward Bz**: a brightening, perhaps a short substorm.
+- **An hour or more around −5 nT**: an active night at high latitudes.
+- **Several hours at −10 nT or lower**: a storm, with the oval pushed toward the equator.
+
+Watch the trend over the last half hour, not one reading. A long stretch of steady southward Bz, with Bt high, usually means a CME's magnetic cloud has arrived.
+
+#### What do density and pressure add?
+
+Density and speed together give the solar wind's dynamic pressure, P = 1.67 × 10⁻⁶ × n × V² nPa, with n in particles per cm³ and V in km/s. A typical wind of 5 cm⁻³ at 400 km/s presses at about 1.3 nPa; a CME sheath of 20 cm⁻³ at 700 km/s at about 16 nPa.
+
+Pressure sets where Earth's shield stands. The Shue et al. (1998) model puts the nose of the magnetopause at about 10 Earth radii for 2 nPa and northward-to-zero Bz, and at about 7 Earth radii for 10 nPa with Bz at −10 nT: close to the orbit of geostationary satellites at 6.6 Earth radii. A sudden pressure jump, the shock in front of a CME, squeezes the field at once and is often the first sign on the ground that the cloud has arrived. Pressure alone does not make a storm; southward Bz does.
+
+#### Rules of thumb
+
+1. Bz south and staying south is the switch. North means wait.
+2. Multiply by speed: the same Bz in a 700 km/s wind does far more than in a 350 km/s wind.
+3. Look at Bt: a high Bt means Bz has room to swing far south.
+4. Time it: L1 measurements reach Earth about 30 to 60 minutes later, less in a fast wind.
+5. Confirm with the ground: Hp30 rising after a spell of southward Bz means the energy got in. See [Hp30 vs Kp](https://aisixteen.com/earth-around/blog/hp30-vs-kp/).
+
+#### Where does Earth Around fit?
+
+[Earth Around](https://aisixteen.com/earth-around/) shows Bz with its direction ("nT south" or "nT north"), Bt, speed, density, dynamic pressure and the southward electric field from NOAA's real-time solar wind feeds, with three flags: Southward Bz, Fast stream (500 km/s and up) and Geoeffective (southward Bz while the wind is elevated). Its 3D Earth draws the solar wind at the measured speed and density and places the nose of the magnetic shield with the Shue 1998 model, so you can watch the shield move in as the pressure rises; its short guide calls Bz "the door". It needs a connection for live readings and has no account and no tracking.
+
+![Earth Around on iPad, Earth panel at its third size: solar wind 620 km/s, Bz −8.5 nT south, Bt 12.0 nT, dynamic pressure 2.7 nPa, E-field 5.3 mV/m, and the Southward Bz, Fast stream and Geoeffective flags lit](https://aisixteen.com/eartharound/ipad/screenshot_05.webp "More numbers: the solar wind's speed, Bz and Bt, pressure and the southward electric field.")
+
+#### Frequently asked questions
+
+##### Is negative Bz good for the aurora?
+
+Yes. Negative Bz means the field points south, which lets it connect with Earth's field and feed energy into the aurora. The more negative and the longer it lasts, the better.
+
+##### What Bz do you need for a geomagnetic storm?
+
+Typically −10 nT or lower held for about three hours or more, especially with a solar wind above 500 km/s. Around −5 nT for an hour usually gives aurora at high latitudes but not a storm.
+
+##### Why is the solar wind fast but nothing is happening?
+
+Probably because Bz points north. Speed multiplies the effect of southward Bz; with northward Bz most of the energy stays out.
+
+##### How far ahead does Bz warn you?
+
+About 30 to 60 minutes. It is measured at L1, about 1.5 million km upstream, and the solar wind takes that long to reach Earth.
+
+#### Sources
+
+- Dungey, "Interplanetary Magnetic Field and the Auroral Zones", *Physical Review Letters*, 1961: [doi.org/10.1103/PhysRevLett.6.47](https://doi.org/10.1103/PhysRevLett.6.47)
+- Burton, McPherron and Russell, "An empirical relationship between interplanetary conditions and Dst", *Journal of Geophysical Research*, 1975: [doi.org/10.1029/JA080i031p04204](https://doi.org/10.1029/JA080i031p04204)
+- Gonzalez and Tsurutani, "Criteria of interplanetary parameters causing intense magnetic storms (Dst < −100 nT)", *Planetary and Space Science*, 1987: [doi.org/10.1016/0032-0633(87)90015-8](https://doi.org/10.1016/0032-0633(87)90015-8)
+- Newell et al., "A nearly universal solar wind–magnetosphere coupling function inferred from 10 magnetospheric state variables", *Journal of Geophysical Research*, 2007: [doi.org/10.1029/2006JA012015](https://doi.org/10.1029/2006JA012015)
+- Shue et al., "Magnetopause location under extreme solar wind conditions", *Journal of Geophysical Research*, 1998: [doi.org/10.1029/98JA01103](https://doi.org/10.1029/98JA01103)
+- NOAA Space Weather Prediction Center, Real Time Solar Wind: [swpc.noaa.gov/products/real-time-solar-wind](https://www.swpc.noaa.gov/products/real-time-solar-wind)
+
 ### How can you tell whether the aurora will be visible tonight?
 
-URL: https://aisixteen.com/earth-around/blog/will-the-aurora-be-visible-tonight/ · App: Earth Around (https://aisixteen.com/earth-around/) · Published: 2026-11-24
+URL: https://aisixteen.com/earth-around/blog/will-the-aurora-be-visible-tonight/ · App: Earth Around (https://aisixteen.com/earth-around/) · Published: 2026-11-24 · Updated: 2026-11-28
 
 Short answer: Check three things in order: the forecast Kp and view line for tonight, then, on the night, whether the solar wind's Bz is pointing south and staying there, then your own sky: darkness, cloud and a clear view toward the pole. Solar wind readings give roughly 30 to 60 minutes of warning.
 
@@ -1809,9 +1997,13 @@ No. Kp is a planet-wide, three-hour average. It tells you how far the oval reach
 
 #### Where does Earth Around fit?
 
-[Earth Around](https://aisixteen.com/earth-around/) puts the inputs for this routine in one place: tonight's aurora chance with the view line, solar wind speed and Bz, Kp, and Hp30 at 30-minute resolution, from NOAA and GFZ feeds. It is on iPhone, iPad, Mac and Apple Watch, including watch complications. It needs a connection for live readings, and it has no account and no tracking. It does not know your cloud cover or how dark your sky is; that part is yours.
+[Earth Around](https://aisixteen.com/earth-around/) puts the inputs for this routine in one place. Its Earth panel gives the aurora chance from NOAA's OVATION model and the magnetic latitude the aurora may be seen down to, next to Kp, Hp30 at 30-minute resolution and the solar wind's speed and Bz; NOAA's 3-day Kp forecast sits on the same timeline, ahead of now. The 3D Earth draws the auroral ovals in both hemispheres at the current Kp and the solar wind streaming past at its measured speed, so you can see the oval widen as a storm builds.
 
-Background: [what Kp and the NOAA G, R and S scales mean](https://aisixteen.com/earth-around/blog/kp-index-and-noaa-g-scale/).
+![Earth Around on iPhone: a glass panel with Kp 5.3, G1 Minor, aurora chance 45 % and a view line of 56° magnetic latitude, over the Earth with its aurora ovals](https://aisixteen.com/eartharound/ios/screenshot_01.webp "The Earth panel: storm level, aurora chance and view line, then the solar wind.")
+
+It is on iPhone, iPad, Mac and Apple Watch, with widgets and watch complications, and can notify you when the aurora chance passes a level you set. It needs a connection for live readings, and it has no account and no tracking. Its picture is for the whole Earth, not for one place: it does not know your cloud cover or how dark your sky is. That part is yours.
+
+Background: [what Kp and the NOAA G, R and S scales mean](https://aisixteen.com/earth-around/blog/kp-index-and-noaa-g-scale/), and [what Bz means for the aurora](https://aisixteen.com/earth-around/blog/bz-solar-wind-and-aurora/).
 
 #### Frequently asked questions
 
@@ -1836,13 +2028,13 @@ It depends on your magnetic latitude. Near the Arctic Circle, Kp 1 to 3 is often
 
 ### What do the Kp index and the NOAA G, R and S scales mean?
 
-URL: https://aisixteen.com/earth-around/blog/kp-index-and-noaa-g-scale/ · App: Earth Around (https://aisixteen.com/earth-around/) · Published: 2026-11-24
+URL: https://aisixteen.com/earth-around/blog/kp-index-and-noaa-g-scale/ · App: Earth Around (https://aisixteen.com/earth-around/) · Published: 2026-11-24 · Updated: 2026-11-28
 
 Short answer: Kp is a 0 to 9 index of how disturbed the Earth's magnetic field is over three hours. NOAA's G scale names the storm level from it: Kp 5 is G1 (minor), 6 is G2, 7 is G3, 8 is G4 and 9 is G5 (extreme). R rates radio blackouts from flares; S rates radiation storms.
 
 Space weather reports use a handful of numbers that look alike and measure different things. This guide separates them: what each one measures, where it comes from, and what a given level means in practice.
 
-![Earth Around dashboard with the NOAA space weather scales, planetary Kp chart and solar wind readings](https://aisixteen.com/eartharound/screenshot-960.webp "Earth Around: the NOAA scales first, then the numbers behind them.")
+![Earth Around on Mac: the Earth in 3D with its magnetic field lines and aurora ovals, and a glass panel reading Kp 5.3, G1 Minor, with Hp30 at 4.7](https://aisixteen.com/eartharound/screenshot-960.webp "Earth Around: the storm level in plain words first, then the numbers behind it.")
 
 #### What is the Kp index?
 
@@ -1853,6 +2045,12 @@ Three things follow from how it is built:
 - **It is quasi-logarithmic.** Each step up means a much larger disturbance, not an equal one.
 - **It covers three hours.** A short, violent disturbance and a long, moderate one can give the same Kp.
 - **The official value comes later.** The definitive Kp is produced by GFZ, the German Research Centre for Geosciences in Potsdam. NOAA publishes its own estimated Kp in near real time, which is what most live displays show.
+
+#### How is a Kp value written?
+
+Kp is reported in thirds, which gives 28 levels: 0o, 0+, 1−, 1o, 1+, 2−, and so on up to 9−, 9o. Displays that show a decimal convert the thirds: 5− is 4.67, 5o is 5.00 and 5+ is 5.33, so "Kp 5.3" means 5+. NOAA's G1 starts at 5o; a 5− is an active field, not yet a storm.
+
+Each Kp level also has a linear equivalent, ap, in units of about 2 nT: 4o is 27, 5o is 48, 6o is 80, 7o is 132, 8o is 207 and 9o is 400. Averaging the eight 3-hour ap values of a UT day gives the daily Ap, the usual single number for how disturbed a whole day was. Because ap is linear, it is the one to average; averaging Kp itself understates a storm day.
 
 #### How does Kp map to the NOAA G scale?
 
@@ -1908,7 +2106,11 @@ How to use these for one specific question is covered in [how to tell whether th
 
 #### Where does Earth Around fit?
 
-[Earth Around](https://aisixteen.com/earth-around/) shows the current NOAA G, R and S levels in plain words, then the numbers behind them: Kp, Hp30 at 30-minute resolution, solar wind speed and Bz, and GOES X-ray flux. It runs on iPhone, iPad, Mac and Apple Watch. It needs a connection, because the data are live feeds from NOAA and GFZ. It has no account and no tracking. It displays measurements and the official scales; operational decisions for power grids, aviation or satellites belong with the official NOAA products.
+[Earth Around](https://aisixteen.com/earth-around/) puts these numbers behind a plain answer. Its header shows the current NOAA G, R and S levels. The panel on the Earth gives the storm level in words, for example "No geomagnetic storm right now: the field is quiet", and the panel on the Sun gives the class of the latest flare and what it does to radio on the sunlit side. Pulled up to its third size, the panel shows Hp30 at 30-minute resolution, planetary Kp with NOAA's 3-day forecast drawn as faded bars, the daily Ap, GOES X-ray flux, and the solar wind's speed, density and Bz. Each classification is computed on the device by a function tested against the published NOAA or GFZ definition, and the age of every reading is shown.
+
+It runs on iPhone, iPad, Mac and Apple Watch and needs a connection, because the data are live feeds from NOAA, GFZ and NASA. It has no account and no tracking. It displays measurements and the official scales; operational decisions for power grids, aviation or satellites belong with the official NOAA products.
+
+How the 30-minute index and Kp differ in practice is covered in [Hp30 vs Kp](https://aisixteen.com/earth-around/blog/hp30-vs-kp/).
 
 #### Frequently asked questions
 
@@ -1929,6 +2131,7 @@ Not directly. A flare's X-rays cause radio blackouts within minutes. Geomagnetic
 - NOAA Space Weather Prediction Center, NOAA Space Weather Scales: [swpc.noaa.gov/noaa-scales-explanation](https://www.swpc.noaa.gov/noaa-scales-explanation)
 - GFZ Helmholtz Centre for Geosciences, the Kp index and the Hpo indices (Hp30, Hp60): [kp.gfz.de](https://kp.gfz.de/en/)
 - Yamazaki et al., "Geomagnetic Activity Index Hpo", *Geophysical Research Letters*, 2022: [doi.org/10.1029/2022GL098860](https://doi.org/10.1029/2022GL098860)
+- Matzka et al., "The Geomagnetic Kp Index and Derived Indices of Geomagnetic Activity", *Space Weather*, 2021: [doi.org/10.1029/2020SW002641](https://doi.org/10.1029/2020SW002641)
 
 ### How do tide predictions work, and can they be computed offline?
 
