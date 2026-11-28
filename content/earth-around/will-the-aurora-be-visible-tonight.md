@@ -2,6 +2,7 @@
 title: How can you tell whether the aurora will be visible tonight?
 description: What to check before an aurora watch: Bz, solar wind speed, Kp and the view line, how far ahead each one can see, and why darkness and cloud still decide.
 date: 2026-11-24
+updated: 2026-11-28
 answer: Check three things in order: the forecast Kp and view line for tonight, then, on the night, whether the solar wind's Bz is pointing south and staying there, then your own sky: darkness, cloud and a clear view toward the pole. Solar wind readings give roughly 30 to 60 minutes of warning.
 ---
 
@@ -71,9 +72,13 @@ No. Kp is a planet-wide, three-hour average. It tells you how far the oval reach
 
 ## Where does Earth Around fit?
 
-[Earth Around](/earth-around/) puts the inputs for this routine in one place: tonight's aurora chance with the view line, solar wind speed and Bz, Kp, and Hp30 at 30-minute resolution, from NOAA and GFZ feeds. It is on iPhone, iPad, Mac and Apple Watch, including watch complications. It needs a connection for live readings, and it has no account and no tracking. It does not know your cloud cover or how dark your sky is; that part is yours.
+[Earth Around](/earth-around/) puts the inputs for this routine in one place. Its Earth panel gives the aurora chance from NOAA's OVATION model and the magnetic latitude the aurora may be seen down to, next to Kp, Hp30 at 30-minute resolution and the solar wind's speed and Bz; NOAA's 3-day Kp forecast sits on the same timeline, ahead of now. The 3D Earth draws the auroral ovals in both hemispheres at the current Kp and the solar wind streaming past at its measured speed, so you can see the oval widen as a storm builds.
 
-Background: [what Kp and the NOAA G, R and S scales mean](/earth-around/blog/kp-index-and-noaa-g-scale/).
+![Earth Around on iPhone: a glass panel with Kp 5.3, G1 Minor, aurora chance 45 % and a view line of 56° magnetic latitude, over the Earth with its aurora ovals](/eartharound/ios/screenshot_01.webp "The Earth panel: storm level, aurora chance and view line, then the solar wind.")
+
+It is on iPhone, iPad, Mac and Apple Watch, with widgets and watch complications, and can notify you when the aurora chance passes a level you set. It needs a connection for live readings, and it has no account and no tracking. Its picture is for the whole Earth, not for one place: it does not know your cloud cover or how dark your sky is. That part is yours.
+
+Background: [what Kp and the NOAA G, R and S scales mean](/earth-around/blog/kp-index-and-noaa-g-scale/), and [what Bz means for the aurora](/earth-around/blog/bz-solar-wind-and-aurora/).
 
 ## Frequently asked questions
 

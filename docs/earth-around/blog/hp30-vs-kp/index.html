@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hp30 vs Kp — how do you read the 30-minute index next to Kp?</title>
+<meta name="description" content="Kp sums up three hours; Hp30 the last thirty minutes, with no ceiling at 9. How they are built, why they disagree during a storm, and what each disagreement means.">
+<link rel="canonical" href="https://aisixteen.com/earth-around/blog/hp30-vs-kp/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0b1020">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Hp30 vs Kp — how do you read the 30-minute index next to Kp?">
+<meta property="og:description" content="Kp sums up three hours; Hp30 the last thirty minutes, with no ceiling at 9. How they are built, why they disagree during a storm, and what each disagreement means.">
+<meta property="og:url" content="https://aisixteen.com/earth-around/blog/hp30-vs-kp/">
+<meta property="og:site_name" content="AISixteen">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Hp30 vs Kp — how do you read the 30-minute index next to Kp?">
+<meta name="twitter:description" content="Kp sums up three hours; Hp30 the last thirty minutes, with no ceiling at 9. How they are built, why they disagree during a storm, and what each disagreement means.">
+<meta property="og:image" content="https://aisixteen.com/eartharound/screenshot.png">
+<meta property="og:image:alt" content="Earth Around screenshot">
+<meta name="twitter:image" content="https://aisixteen.com/eartharound/screenshot.png">
+<meta name="apple-itunes-app" content="app-id=6794748918">
+<meta property="article:published_time" content="2026-11-28">
+<meta property="article:modified_time" content="2026-11-28">
+<meta name="author" content="AISixteen">
+<link rel="icon" type="image/png" href="/logo.png">
+<link rel="apple-touch-icon" href="/logo.png">
+<link rel="preload" href="/assets/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=0e7f320f3e">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://aisixteen.com/#organization","name":"AISixteen","url":"https://aisixteen.com/","logo":{"@type":"ImageObject","url":"https://aisixteen.com/logo.png","width":304,"height":348},"description":"Independent developer of Aisixteen Fantastic, an open-source kernel of agents, and of small, fast, private apps for iPhone, iPad, Mac and Apple Watch.","email":"info@aisixteen.com","sameAs":["https://apps.apple.com/us/developer/koreniuk-oleksandr/id1563057206","https://github.com/aisixteen"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://aisixteen.com/earth-around/blog/hp30-vs-kp/#post","mainEntityOfPage":{"@type":"WebPage","@id":"https://aisixteen.com/earth-around/blog/hp30-vs-kp/"},"headline":"Hp30 vs Kp — how do you read the 30-minute index next to Kp?","description":"Kp sums up three hours; Hp30 the last thirty minutes, with no ceiling at 9. How they are built, why they disagree during a storm, and what each disagreement means.","datePublished":"2026-11-28","dateModified":"2026-11-28","inLanguage":"en","wordCount":1102,"image":["https://aisixteen.com/eartharound/screenshot.png","https://aisixteen.com/eartharound/ios/screenshot_05.webp"],"author":{"@type":"Organization","@id":"https://aisixteen.com/#organization","name":"AISixteen","url":"https://aisixteen.com/"},"publisher":{"@type":"Organization","@id":"https://aisixteen.com/#organization","name":"AISixteen","url":"https://aisixteen.com/","logo":{"@type":"ImageObject","url":"https://aisixteen.com/logo.png","width":304,"height":348}},"isPartOf":{"@type":"Blog","@id":"https://aisixteen.com/earth-around/blog/#blog","name":"Earth Around guides"},"about":{"@type":"SoftwareApplication","@id":"https://aisixteen.com/earth-around/#app","name":"Earth Around","description":"Earth Around shows space weather as it happens. A full-screen 3D scene draws the Sun with its flares at their active regions, sunspots, corona and outgoing clouds of plasma (CMEs), and the Earth with the solar wind at its measured speed and density, the magnetic shield it presses on, the radiation belts and the aurora ovals in both hemispheres, sized for the current Kp. A glass panel answers first, in plain words: the storm level on the NOAA scales, a flare’s class and what it does to radio. Pull it up to its third size for the numbers: GFZ’s Hp30 at 30-minute resolution, planetary Kp with NOAA’s 3-day forecast, GOES X-ray flux, Bz and Bt, density and dynamic pressure. A timeline replays the past week and runs on into the forecast. On iPhone, iPad, Mac and Apple Watch, with widgets and watch complications.","applicationCategory":"UtilitiesApplication","operatingSystem":"iOS, iPadOS, macOS, watchOS","url":"https://aisixteen.com/earth-around/","installUrl":"https://apps.apple.com/app/id6794748918","image":"https://aisixteen.com/eartharound/screenshot.png","publisher":{"@type":"Organization","@id":"https://aisixteen.com/#organization","name":"AISixteen","url":"https://aisixteen.com/"}}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://aisixteen.com/"},{"@type":"ListItem","position":2,"name":"Earth Around","item":"https://aisixteen.com/earth-around/"},{"@type":"ListItem","position":3,"name":"Guides","item":"https://aisixteen.com/earth-around/blog/"},{"@type":"ListItem","position":4,"name":"Hp30 vs Kp — how do you read the 30-minute index next to Kp?","item":"https://aisixteen.com/earth-around/blog/hp30-vs-kp/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is Hp30 more accurate than Kp?","acceptedAnswer":{"@type":"Answer","text":"No. It measures the same disturbance with a shorter window, so it has better time resolution, not better accuracy. Kp remains the standard for reporting storms."}},{"@type":"Question","name":"Can Hp30 be higher than 9?","acceptedAnswer":{"@type":"Answer","text":"Yes. The Hpo indices are open-ended, so values above 9 occur in the most intense storms, where Kp stops at 9o."}},{"@type":"Question","name":"Why does Kp still show a storm when Hp30 is low?","acceptedAnswer":{"@type":"Answer","text":"Kp covers three hours and is set by the most disturbed moment in them. If a burst early in the block has ended, Hp30 drops at once, while Kp keeps the storm level until the block closes."}},{"@type":"Question","name":"Is there a G scale for Hp30?","acceptedAnswer":{"@type":"Answer","text":"No. NOAA's G scale is defined on Kp. Hp30 is scaled to resemble Kp, so 5 and above is storm-level disturbance in the same sense, but the official level comes from Kp."}}]}</script>
+</head>
+<body>
+<div class="page acc" style="--accent:#4df0a0"><a class="skip" href="#main">Skip to content</a><header class="site-header"><div class="site-header__inner"><a class="brand" href="/" aria-label="AISixteen home"><img src="/logo-96.webp" alt="" width="28" height="32"/><span class="brand__name">AISixteen</span></a><nav class="nav" aria-label="Main"><a class="nav__link" href="/#apps">Apps</a><a class="nav__link" href="/#guides">Guides</a><a class="nav__link" href="/fantastic/">Fantastic</a><a class="btn btn--primary btn--sm nav__cta" href="mailto:info@aisixteen.com">Get in touch</a></nav></div></header><main id="main"><nav class="crumbs wrap" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/earth-around/">Earth Around</a></li><li><a href="/earth-around/blog/">Guides</a></li><li><span aria-current="page">Hp30 vs Kp — how do you read the 30-minute index next to Kp?</span></li></ol></nav><div class="wrap"><article class="article"><header class="article__head"><a class="byapp" href="/earth-around/"><img src="/eartharound/icon-160.webp" alt="" width="28" height="28"/>Earth Around</a><h1 class="article__title">Hp30 vs Kp — how do you read the 30-minute index next to Kp?</h1><p class="article__meta"><span>By AISixteen</span><span>Published <time dateTime="2026-11-28">November 28, 2026</time></span><span>5 min read</span></p><p class="answer"><b>Short answer</b>Both come from the same observatories and use the same 0 to 9 scale in thirds. Kp rates the largest disturbance in a 3-hour block, so one sharp burst holds the whole block high. Hp30 rates each half hour and is open-ended above 9. Hp30 above Kp means activity is building now; Hp30 below a storm-level Kp means the burst is over and the storm is easing.</p></header><nav class="toc" aria-labelledby="toc-title"><h2 id="toc-title">In this guide</h2><ol><li><a href="#how-are-kp-and-hp30-built">How are Kp and Hp30 built?</a></li><li><a href="#why-do-the-two-disagree-during-a-storm">Why do the two disagree during a storm?</a></li><li><a href="#how-are-the-values-written">How are the values written?</a></li><li><a href="#can-i-use-hp30-with-the-noaa-g-scale">Can I use Hp30 with the NOAA G scale?</a></li><li><a href="#which-one-should-you-watch">Which one should you watch?</a></li><li><a href="#where-does-earth-around-fit">Where does Earth Around fit?</a></li><li><a href="#frequently-asked-questions">Frequently asked questions</a></li><li><a href="#sources">Sources</a></li></ol></nav><div class="prose"><p>Kp is the number every space weather report quotes, and NOAA&#39;s storm scale is defined on it. Its weakness is time: one value covers three hours. Hp30, published by GFZ Potsdam since 2022, measures the same thing every half hour. Read together, the two tell you not only how disturbed the field was, but whether it still is.</p>
+<h2 id="how-are-kp-and-hp30-built">How are Kp and Hp30 built?</h2>
+<p>Both start from the same network of 13 subauroral magnetic observatories. At each one, the quiet-day variation of the horizontal field is removed, and what is left is the disturbance. The difference is the window over which that disturbance is measured.</p>
+<ul>
+<li><strong>Kp</strong> takes the range of the disturbance over each fixed 3-hour UT block (00–03, 03–06 and so on), converts it to a local K value on a quasi-logarithmic scale, and combines the stations into one planetary value. It is reported in thirds, from 0o to 9o: 28 levels, with 9o as the ceiling.</li>
+<li><strong>Hp30</strong> does the same over every 30-minute window, and <strong>Hp60</strong> over every hour. The scaling was chosen so that, over many years, Hp30 values are distributed like Kp values, so a 5 means about the same degree of disturbance on both. Above 9 the Hpo scale simply continues.</li>
+</ul>
+<div class="table-wrap" tabindex="0" role="group" aria-label="Table"><table>
+<thead>
+<tr>
+<th></th>
+<th>Kp</th>
+<th>Hp30</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Window</td>
+<td>3 hours</td>
+<td>30 minutes</td>
+</tr>
+<tr>
+<td>Values per day</td>
+<td>8</td>
+<td>48</td>
+</tr>
+<tr>
+<td>Scale</td>
+<td>0o to 9o in thirds, 28 levels</td>
+<td>Same thirds, open-ended above 9</td>
+</tr>
+<tr>
+<td>Linear equivalent</td>
+<td>ap</td>
+<td>ap30</td>
+</tr>
+<tr>
+<td>Record begins</td>
+<td>1932</td>
+<td>1995</td>
+</tr>
+<tr>
+<td>Storm scale defined on it</td>
+<td>NOAA G1 to G5</td>
+<td>None</td>
+</tr>
+</tbody></table></div>
+<h2 id="why-do-the-two-disagree-during-a-storm">Why do the two disagree during a storm?</h2>
+<p>Because a range over three hours is set by its most disturbed moment. A 20-minute substorm burst inside a quiet block lifts that block&#39;s Kp as if the whole three hours had been disturbed. Hp30 shows the same burst in one or two half-hour values, and the quieter values around it.</p>
+<p>That gives three patterns worth recognising.</p>
+<p><strong>Hp30 above the current Kp.</strong> Activity has started inside the current block or since the last Kp was issued. The next Kp is likely to come in higher. This is the earliest index-based sign that something is under way, and it is the moment to look at the solar wind&#39;s Bz.</p>
+<p><strong>Hp30 falling while Kp stays high.</strong> The burst that set the 3-hour value is over. Kp will keep showing a storm until its block closes, while the field may already be back below storm level. Earth Around words this case as &quot;the storm is easing&quot;, for example: <em>Kp 5.3 over the last 3 hours; the faster 30-minute index has dropped to 4.7 — the storm is easing.</em> It is a statement about now, not a forecast: a new burst can follow.</p>
+<p><strong>Both at 9.</strong> Kp cannot go higher. Hp30 can, so it separates a 9o storm from a much stronger one and shows how long the peak lasted.</p>
+<p>On a quiet day the two tell the same story, a few tenths apart.</p>
+<figure class="figure"><img src="/eartharound/ios/screenshot_05.webp" alt="Earth Around on iPhone, panel at its third size: Kp 5.3, G1 Minor, Hp30 at 4.7 and the sentence that the storm is easing, above the solar wind readings and the Hp30 chart" width="736" height="1600" loading="lazy" decoding="async"><figcaption>Kp says the last three hours reached a G1 storm; Hp30 says the field has already dropped below it.</figcaption></figure>
+<h2 id="how-are-the-values-written">How are the values written?</h2>
+<p>Both indices use thirds. Decimal displays convert them: 5− is 4.67, 5o is 5.00, 5+ is 5.33. So &quot;Kp 5.3&quot; is 5+ and &quot;Hp30 4.7&quot; is 5−, which is below the G1 threshold of 5o.</p>
+<p>The linear equivalents matter whenever you average. ap and ap30 are in units of about 2 nT: 4o is 27, 5o is 48, 6o is 80, 7o is 132, 8o is 207 and 9o is 400. The daily Ap is the mean of a day&#39;s eight ap values. Averaging Kp itself, a logarithmic number, understates a storm day.</p>
+<h2 id="can-i-use-hp30-with-the-noaa-g-scale">Can I use Hp30 with the NOAA G scale?</h2>
+<p>Not officially. NOAA&#39;s G1 to G5 levels are defined on Kp only, and there is no published G scale for Hp30. Because Hp30 is scaled to Kp&#39;s distribution, an Hp30 of 5 or more marks storm-level disturbance in the same sense, and Earth Around draws a reference line at 5 on its Hp30 chart. The storm level it names, G1 and up, always comes from Kp.</p>
+<h2 id="which-one-should-you-watch">Which one should you watch?</h2>
+<ul>
+<li><strong>For &quot;is a storm on now?&quot;</strong>: Hp30, then the solar wind. Kp tells you about the last block.</li>
+<li><strong>For &quot;how big was it?&quot;</strong>: Kp and its G level, which is how storms are reported and compared, and Hp30 above 9 for the extremes.</li>
+<li><strong>For tonight&#39;s aurora</strong>: NOAA&#39;s 3-day Kp forecast and view line in the afternoon, Hp30 and Bz after dark. See <a href="/earth-around/blog/will-the-aurora-be-visible-tonight/">how to tell whether the aurora will be visible tonight</a>.</li>
+</ul>
+<h2 id="where-does-earth-around-fit">Where does Earth Around fit?</h2>
+<p><a href="/earth-around/">Earth Around</a> keeps Kp as the headline, with its G level, and shows Hp30 next to it with an arrow for its trend. Pull the Earth panel up to its third size for the Hp30 chart over 1, 3 or 7 days and the Kp bar chart with NOAA&#39;s 3-day forecast as faded bars; tap either chart and the 3D scene moves to that moment. The data come live from GFZ and NOAA, and the age of each reading is shown. Background on the scales: <a href="/earth-around/blog/kp-index-and-noaa-g-scale/">what Kp and the NOAA G, R and S scales mean</a>.</p>
+<h2 id="frequently-asked-questions">Frequently asked questions</h2>
+<h3 id="is-hp30-more-accurate-than-kp">Is Hp30 more accurate than Kp?</h3>
+<p>No. It measures the same disturbance with a shorter window, so it has better time resolution, not better accuracy. Kp remains the standard for reporting storms.</p>
+<h3 id="can-hp30-be-higher-than-9">Can Hp30 be higher than 9?</h3>
+<p>Yes. The Hpo indices are open-ended, so values above 9 occur in the most intense storms, where Kp stops at 9o.</p>
+<h3 id="why-does-kp-still-show-a-storm-when-hp30-is-low">Why does Kp still show a storm when Hp30 is low?</h3>
+<p>Kp covers three hours and is set by the most disturbed moment in them. If a burst early in the block has ended, Hp30 drops at once, while Kp keeps the storm level until the block closes.</p>
+<h3 id="is-there-a-g-scale-for-hp30">Is there a G scale for Hp30?</h3>
+<p>No. NOAA&#39;s G scale is defined on Kp. Hp30 is scaled to resemble Kp, so 5 and above is storm-level disturbance in the same sense, but the official level comes from Kp.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li>Yamazaki et al., &quot;Geomagnetic Activity Index Hpo&quot;, <em>Geophysical Research Letters</em>, 2022: <a href="https://doi.org/10.1029/2022GL098860" target="_blank" rel="noopener">doi.org/10.1029/2022GL098860</a></li>
+<li>Matzka et al., &quot;The Geomagnetic Kp Index and Derived Indices of Geomagnetic Activity&quot;, <em>Space Weather</em>, 2021: <a href="https://doi.org/10.1029/2020SW002641" target="_blank" rel="noopener">doi.org/10.1029/2020SW002641</a></li>
+<li>GFZ Helmholtz Centre for Geosciences, Kp and Hpo index data and documentation: <a href="https://kp.gfz.de/en/" target="_blank" rel="noopener">kp.gfz.de</a></li>
+<li>NOAA Space Weather Prediction Center, NOAA Space Weather Scales: <a href="https://www.swpc.noaa.gov/noaa-scales-explanation" target="_blank" rel="noopener">swpc.noaa.gov/noaa-scales-explanation</a></li>
+</ul>
+</div><aside class="app-cta acc" style="--accent:#4df0a0" aria-label="About Earth Around"><img class="app-cta__icon" src="/eartharound/icon-160.webp" alt="" width="72" height="72" loading="lazy" decoding="async"/><div><h2 class="app-cta__name">Earth Around</h2><p class="app-cta__text">The Sun and the Earth, live in 3D. No account, no tracking — live NOAA, GFZ and NASA data.</p></div><div class="app-cta__actions"><a class="btn btn--appstore" href="https://apps.apple.com/app/id6794748918" target="_blank" rel="noreferrer" aria-label="Download Earth Around on the App Store"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M16.365 1.43c0 1.14-.42 2.2-1.12 2.98-.85.94-2.24 1.66-3.4 1.57-.13-1.1.44-2.28 1.1-3.02.75-.85 2.06-1.5 3.42-1.53zM20.44 17.1c-.55 1.27-.82 1.84-1.53 2.97-.99 1.57-2.38 3.53-4.1 3.54-1.53.02-1.92-1-4-1-2.07 0-2.5.98-4.03 1.02-1.72.03-3.03-1.7-4.02-3.27-2.77-4.4-3.06-9.55-1.35-12.3 1.21-1.94 3.13-3.08 4.93-3.08 1.84 0 2.99 1.01 4.5 1.01 1.47 0 2.36-1.01 4.5-1.01 1.6 0 3.3.87 4.5 2.38-3.96 2.17-3.31 7.82.6 9.62z"></path></svg><span class="as-lines"><span class="as-top">Download on the</span><span class="as-big">App Store</span></span></a><a class="tlink" href="/earth-around/">What Earth Around does</a></div></aside><section class="related" aria-labelledby="related-title"><h2 class="h2" id="related-title">More Earth Around guides</h2><ul class="posts posts--rows"><li><a class="post-card acc" href="/earth-around/blog/bz-solar-wind-and-aurora/" style="--accent:#4df0a0"><h3 class="post-card__title">What does Bz mean for the aurora?</h3><p class="post-card__desc">Bz is the north–south part of the solar wind&#x27;s magnetic field. Why southward Bz opens Earth&#x27;s shield, how speed multiplies it, and the numbers that mean a storm.</p><span class="post-card__meta"><time dateTime="2026-11-28">November 28, 2026</time> · 6 min read</span></a></li><li><a class="post-card acc" href="/earth-around/blog/will-the-aurora-be-visible-tonight/" style="--accent:#4df0a0"><h3 class="post-card__title">How can you tell whether the aurora will be visible tonight?</h3><p class="post-card__desc">What to check before an aurora watch: Bz, solar wind speed, Kp and the view line, how far ahead each one can see, and why darkness and cloud still decide.</p><span class="post-card__meta"><time dateTime="2026-11-24">November 24, 2026</time> · 6 min read</span></a></li><li><a class="post-card acc" href="/earth-around/blog/kp-index-and-noaa-g-scale/" style="--accent:#4df0a0"><h3 class="post-card__title">What do the Kp index and the NOAA G, R and S scales mean?</h3><p class="post-card__desc">Kp runs from 0 to 9 and measures geomagnetic disturbance; NOAA&#x27;s G1 to G5 storm levels map onto it. The R and S scales, Hp30 and what each level does.</p><span class="post-card__meta"><time dateTime="2026-11-24">November 24, 2026</time> · 6 min read</span></a></li></ul></section></article></div></main><footer class="site-footer"><div class="wrap"><div class="footer"><div><div class="footer__brand-row"><img src="/logo-96.webp" alt="" width="28" height="32"/><span>AISixteen</span></div><p>Small, fast, private apps for iPhone, iPad, Mac and Apple Watch, and Fantastic, an open-source kernel of agents.</p><a class="btn btn--ghost btn--sm" href="mailto:info@aisixteen.com">info@aisixteen.com</a></div><nav aria-label="Apps"><h2>Apps</h2><ul class="footer__apps"><li><a href="/ephemeris-sky/">Ephemeris Sky</a></li><li><a href="/overtone-lab/">Overtone Lab</a></li><li><a href="/indox-text/">Indox Text</a></li><li><a href="/typing-mill/">Typing Mill</a></li><li><a href="/golden-ratio-calculator/">Golden Ratio Calculator</a></li><li><a href="/golden-ratio-calculator-lite/">Golden Ratio Calculator Lite</a></li><li><a href="/big-pink-cat/">Big Pink Cat</a></li><li><a href="/skyscraper-frog/">Skyscraper Frog</a></li><li><a href="/monstro-shooter/">Monstro Shooter</a></li><li><a href="/kerf-calc/">Kerf Calc</a></li><li><a href="/truecourse-e6b/">TrueCourse E6B</a></li><li><a href="/earth-around/">Earth Around</a></li><li><a href="/marine-nav/">Marine Nav</a></li><li><a href="/par/">Par</a></li><li><a href="/storypole/">Storypole</a></li><li><a href="/aircore/">AirCore</a></li></ul></nav><nav aria-label="More"><h2>Guides</h2><ul><li><a href="/ephemeris-sky/blog/">Ephemeris Sky guides</a></li><li><a href="/overtone-lab/blog/">Overtone Lab guides</a></li><li><a href="/indox-text/blog/">Indox Text guides</a></li><li><a href="/typing-mill/blog/">Typing Mill guides</a></li><li><a href="/golden-ratio-calculator/blog/">Golden Ratio Calculator guides</a></li><li><a href="/kerf-calc/blog/">Kerf Calc guides</a></li><li><a href="/truecourse-e6b/blog/">TrueCourse E6B guides</a></li><li><a href="/earth-around/blog/">Earth Around guides</a></li><li><a href="/marine-nav/blog/">Marine Nav guides</a></li><li><a href="/par/blog/">Par guides</a></li><li><a href="/storypole/blog/">Storypole guides</a></li><li><a href="/aircore/blog/">AirCore guides</a></li></ul><h2 style="margin-top:22px">AISixteen</h2><ul><li><a href="/fantastic/">Fantastic</a></li><li><a href="/#privacy">Privacy</a></li><li><a href="https://apps.apple.com/us/developer/koreniuk-oleksandr/id1563057206" target="_blank" rel="noreferrer">App Store developer page</a></li><li><a href="https://github.com/aisixteen" target="_blank" rel="noreferrer">GitHub</a></li></ul></nav></div><div class="footer__bottom"><span>© 2026 AISixteen</span><span>No accounts. No tracking.</span></div></div></footer></div>
+<script src="/assets/site.js?v=0e7f320f3e" defer></script>
+</body>
+</html>
