@@ -2,6 +2,7 @@
 title: How do you calculate RT60 and room modes for a small room?
 description: The Sabine equation for reverberation time, axial room-mode frequencies and the Schroeder frequency, worked for one 5 × 4 × 2.7 m room, with the limits of each.
 date: 2026-11-24
+updated: 2026-11-28
 answer: RT60 by the Sabine equation is 0.161 × V ÷ A, with V the room volume in m³ and A the total absorption in m² sabins. Axial room modes fall at n × c ÷ (2 × L) for each dimension L. A 5 × 4 × 2.7 m room has first modes near 34, 43 and 64 Hz.
 ---
 
@@ -80,11 +81,26 @@ Above the Schroeder frequency the modes overlap so densely that the room behaves
 
 For the example: 2000 × √(0.65 ÷ 54) = **about 220 Hz**. Below that, treat the room mode by mode, with placement and bass trapping. Above it, treat it with absorption and diffusion.
 
+## How do you measure RT60 instead of calculating it?
+
+A calculation is only as good as the coefficients you typed in. Measuring the finished room settles it. ISO 3382-2 describes the method for ordinary rooms:
+
+1. **Excite the room** with an impulse (a clap, a balloon, a starter pistol), with interrupted noise (switch off a loudspeaker playing broadband noise), or with a sine sweep that is later turned into an impulse response.
+2. **Filter the recording into octave bands** and square it to get energy.
+3. **Integrate backwards** from the end of the decay (Schroeder's method). That turns a noisy decay into a smooth curve.
+4. **Fit a straight line** to part of that curve and extend it to 60 dB. **T20** fits the range from −5 to −25 dB, **T30** from −5 to −35 dB. **EDT**, the early decay time, fits 0 to −10 dB and tracks how reverberant a room sounds.
+
+A decay has to clear the background noise by a margin for the fit to mean anything. T30 needs about 45 dB of range, so a quiet room and a loud source matter more than the microphone.
+
+ISO 3382-2 also grades a measurement by how many source and microphone positions it averages. The survey grade asks for at least two combinations and covers 250 Hz to 2 kHz. The engineering grade asks for six and the precision grade for twelve, both from 125 Hz to 4 kHz. One clap at one spot is below survey grade: useful for a quick check, not for a report.
+
+![Overtone Lab's RT60 Meter on iPhone: T30 of 0.60 s per octave band, with EDT, T20 and T30 for each band](/overtonelab/ios/screenshot_05.webp "The RT60 Meter running its demo room, whose answer is known: T30 0.60 s")
+
 ## Where does Overtone Lab fit?
 
-[Overtone Lab](/overtone-lab/) is an offline audio calculator for engineers, musicians and instrument builders. It includes room reverberation by the Sabine equation and room modes, alongside tempo and delay times, SMPTE timecode, pitch and harmonics, string tension, filters and crossovers, and LUFS loudness to ITU-R BS.1770. Its formulas are validated against reference values. It runs on iPhone, iPad and Mac with no account.
+[Overtone Lab](/overtone-lab/) does both halves. Its RT60 Meter measures reverberation per octave band from a clap, a sweep or interrupted noise. It reports EDT, T20, T30 and the decay margin, and grades the measurement against ISO 3382-2 by the number of positions you have measured. The Sabine and Room Modes calculators predict the same room from its dimensions and materials, so you can compare the two.
 
-It calculates from the dimensions and coefficients you enter. A calculated RT60 is an estimate; a measurement in the finished room is the check.
+The app runs offline on iPhone, iPad and Mac, with the calculators also on Apple Watch. A calculated RT60 is an estimate. A measurement through a phone microphone is a good check, but it is not a substitute for a calibrated measurement system on critical work.
 
 ## Frequently asked questions
 
@@ -103,5 +119,5 @@ Yes. Sofas, bookshelves, curtains and people all add absorption, mostly at mid a
 ## Sources
 
 - Heinrich Kuttruff, *Room Acoustics*, 6th edition (CRC Press, 2016): Sabine and Eyring equations, room modes, the Schroeder frequency.
-- ISO 3382-2:2008, *Acoustics: Measurement of room acoustic parameters, Part 2: Reverberation time in ordinary rooms*.
-- ITU-R Recommendation BS.1770, *Algorithms to measure audio programme loudness and true-peak audio level*: [itu.int](https://www.itu.int/rec/R-REC-BS.1770)
+- ISO 3382-2:2008, *Acoustics: Measurement of room acoustic parameters, Part 2: Reverberation time in ordinary rooms*: T20, T30, EDT, measurement grades.
+- M. R. Schroeder, "New method of measuring reverberation time", *Journal of the Acoustical Society of America* 37 (1965), 409–412.
