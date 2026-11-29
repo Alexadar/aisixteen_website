@@ -274,7 +274,7 @@ export const Home = ({ apps, featured, fantastic: f, posts, year }) => {
             <div className="privacy__icon"><ShieldIcon stroke="currentColor" /></div>
             <div>
               <h2 className="h2" id="privacy-title">Privacy by default</h2>
-              <p>Our apps do not collect, store, or transmit any personal data: no identifiers, no usage analytics, no device information. Nothing about you leaves your device. There's no account to create and nothing to opt out of, because there was never anything to collect.</p>
+              <p>Our apps do not collect, store, or transmit any personal data: no identifiers, no usage analytics, no device information. Nothing about you is sent to us. Apps that sync, such as your saved charts or game progress, do it through your own private iCloud, which only your Apple Account can read. There's no account to create and nothing to opt out of, because there was never anything to collect.</p>
             </div>
           </div>
         </section>
