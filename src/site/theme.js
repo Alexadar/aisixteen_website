@@ -8,9 +8,12 @@ export const SITE = {
   tagline: 'Apps that keep to themselves.', // hero headline; edit here to change
   // The App Store developer page and the public GitHub organisation (Organization.sameAs).
   developerUrl: 'https://apps.apple.com/us/developer/koreniuk-oleksandr/id1563057206',
+  // The App Store seller name (surname first, as Apple lists it) and the same name in the usual order.
+  sellerName: 'Koreniuk Oleksandr',
+  founderName: 'Oleksandr Koreniuk',
   github: 'https://github.com/aisixteen',
-  // The day the app pages and the home page last really changed. Used for their sitemap
-  // <lastmod>; never the build date. Posts carry their own dates.
+  // The day the home page, /about/ and /fantastic/ last really changed. Used for their sitemap
+  // <lastmod>; never the build date. App pages carry `updated` in apps.js, posts their own dates.
   updated: '2026-11-29',
 }
 
@@ -26,6 +29,7 @@ export const FILTERS = [
   { key: 'all', label: 'All' },
   { key: 'games', label: 'Games' },
   { key: 'tools', label: 'Creative tools' },
+  { key: 'work', label: 'Trade & finance' },
   { key: 'ai', label: 'AI & utilities' },
   { key: 'science', label: 'Sky & science' },
 ]
@@ -62,19 +66,6 @@ export const privacyLineOf = (app) => app.privacy?.line || (app.live
     ? `No account, no tracking, no data collection. ${app.name} computes everything on your device, and anything you save syncs through your own iCloud — never our servers.`
     : `No account, no tracking, no data collection. ${app.name} works fully offline.`)
 
-// Honest, generated FAQ — one source for both the visible accordion and FAQPage schema.
-export const faqsOf = (app) => app.faqs || [
-  ...(app.qa || []),
-  app.live
-    ? { q: `Does ${app.name} need an internet connection?`, a: `Yes, for live readings. ${app.name} pulls public ${app.liveSource || 'data'} feeds to show current conditions; previously loaded values stay visible offline.` }
-    : app.icloud
-      ? { q: `Does ${app.name} work offline?`, a: app.privacy?.offline || `Yes. Every calculation runs on your device, so it works with no internet connection. Anything you save syncs through your own iCloud whenever a connection is available.` }
-      : { q: `Does ${app.name} work offline?`, a: `Yes. ${app.name} runs entirely on your device, so it works with no internet connection.` },
-  { q: 'Is there an account or subscription?', a: `No. There's no sign-up, no login, and no subscription — just download ${app.name} from the App Store and open it.` },
-  { q: `What data does ${app.name} collect?`, a: app.privacy?.data || (app.live
-    ? 'None. It collects no personal data and has no analytics or tracking — the only network requests are to the public data feeds it displays.'
-    : app.icloud
-      ? 'None. There are no accounts, no analytics and no tracking, and we receive nothing. Anything you save is stored in your own private iCloud container, not on our servers.'
-      : 'None. It collects, stores, and transmits zero personal data — nothing ever leaves your device.') },
-  { q: 'Which devices are supported?', a: `${app.name} is available for ${platformsOf(app)}.` },
-]
+// The FAQ of an app page: buyer questions first (purchase, offline, which app to pick), then the
+// app's own questions. One source for the visible accordion, FAQPage schema and llms-full.txt.
+export const faqsOf = (app) => app.faqs || [...(app.buyer || []), ...(app.qa || [])]

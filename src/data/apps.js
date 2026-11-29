@@ -9,6 +9,7 @@ export const apps = [
     group: 'science',
     accent: '#a78bfa',
     device: 'mac',
+    platforms: 'iPhone, iPad, Mac & Apple Watch',
     icloud: true,        // saved charts sync via the user's own iCloud — keep privacy copy precise
     appStoreId: '6782659268',
     icon: 'ephemeris_sky/icon.png',
@@ -127,7 +128,7 @@ export const apps = [
     features: [
       'Enter a value, instantly see every part',
       'Streamlined and accessible',
-      'Free and quick'
+      'Quick and lightweight'
     ]
   },
   {
@@ -191,10 +192,11 @@ export const apps = [
   {
     slug: 'kerf-calc',
     name: 'Kerf Calc',
-    category: 'Creative tools',
-    group: 'tools',
+    category: 'Construction',
+    group: 'work',
     accent: '#c9e34a',
     device: 'ios',
+    platforms: 'iPhone, iPad, Mac & Apple Watch',
     appStoreId: '6788179502',
     icon: 'kerfcalc/icon.png',
     screenshot: 'kerfcalc/screenshot.png',
@@ -215,6 +217,7 @@ export const apps = [
     group: 'science',
     accent: '#2fd4e8',
     device: 'ios',
+    platforms: 'iPhone, iPad, Mac & Apple Watch',
     appStoreId: '6788926819',
     icon: 'truecourse/icon.png',
     screenshot: 'truecourse/screenshot.png',
@@ -258,6 +261,7 @@ export const apps = [
     group: 'science',
     accent: '#2e9fe0',
     device: 'ios',
+    platforms: 'iPhone, iPad, Mac & Apple Watch',
     appStoreId: '6795571481',
     icon: 'marinenav/icon.png',
     screenshot: 'marinenav/screenshot.png',
@@ -274,8 +278,8 @@ export const apps = [
   {
     slug: 'par',
     name: 'Par',
-    category: 'Creative tools',
-    group: 'tools',
+    category: 'Finance',
+    group: 'work',
     accent: '#ffa01e',
     device: 'ios',
     appStoreId: '6795570043',
@@ -294,8 +298,8 @@ export const apps = [
   {
     slug: 'storypole',
     name: 'Storypole',
-    category: 'Creative tools',
-    group: 'tools',
+    category: 'Construction',
+    group: 'work',
     accent: '#d9431c',
     device: 'ios',
     platforms: 'iPhone, iPad, Mac & Apple Watch',
@@ -315,9 +319,8 @@ export const apps = [
   {
     slug: 'aircore',
     name: 'AirCore',
-    storeName: 'AirCore: HVAC Calculator',
-    category: 'Creative tools',
-    group: 'tools',
+    category: 'HVAC',
+    group: 'work',
     accent: '#1e90d6',
     device: 'ios',
     platforms: 'iPhone, iPad, Mac & Apple Watch',
@@ -339,7 +342,110 @@ export const apps = [
 // The app spotlighted in the home hero's "Featured" card.
 export const featuredSlug = 'ephemeris-sky'
 
-// App-specific questions, shown first in each app page's FAQ (and mirrored in FAQPage JSON-LD).
+// Per-app page facts, checked against each app's own App Store listing (iTunes lookup, 2026-11-29):
+//   storeName   — the exact App Store name, so a search for it finds this page (<title>, H1, schema).
+//   title       — the page <title>, phrased the way people search; it starts with the store name.
+//   appCategory — schema.org applicationCategory, from the listing's primary category.
+//   updated     — the day this app's page last really changed: its sitemap <lastmod>.
+//   related     — the apps shown under "Related apps", most related first.
+const META = {
+  'ephemeris-sky': { storeName: 'Ephemeris Sky: Astrology Chart', title: 'Ephemeris Sky: Astrology Chart – natal chart, transits and synastry calculator', appCategory: 'LifestyleApplication', updated: '2026-11-29', related: ['earth-around', 'marine-nav', 'golden-ratio-calculator'] },
+  'overtone-lab': { storeName: 'Overtone Lab: Acoustics & RT60', title: 'Overtone Lab: Acoustics & RT60 – SPL meter, RTA and RT60 app for iPhone & Mac', appCategory: 'MultimediaApplication', updated: '2026-11-29', related: ['golden-ratio-calculator', 'aircore', 'kerf-calc'] },
+  'indox-text': { storeName: 'Indox Text', title: 'Indox Text – summarize articles and PDFs on-device, offline, on iPhone, iPad & Mac', appCategory: 'UtilitiesApplication', updated: '2026-11-29', related: ['typing-mill', 'par'] },
+  'typing-mill': { storeName: 'Typing Mill: Type Tutor', title: 'Typing Mill: Type Tutor – touch typing game for Mac, iPad and iPhone', appCategory: 'EducationalApplication', updated: '2026-11-29', related: ['indox-text', 'skyscraper-frog', 'monstro-shooter'] },
+  'golden-ratio-calculator': { storeName: 'Golden Ratio Tech Calculator', title: 'Golden Ratio Tech Calculator – golden ratio calculator for designers, iPhone, iPad & Mac', appCategory: 'EducationalApplication', updated: '2026-11-29', related: ['golden-ratio-calculator-lite', 'kerf-calc', 'overtone-lab'] },
+  'golden-ratio-calculator-lite': { storeName: 'Golden Ratio Calculator Lite', title: 'Golden Ratio Calculator Lite – quick golden ratio calculator for iPhone, iPad & Mac', appCategory: 'EducationalApplication', updated: '2026-11-29', related: ['golden-ratio-calculator', 'kerf-calc'] },
+  'big-pink-cat': { storeName: 'Big Pink Cat', title: 'Big Pink Cat – interactive choose-your-path space story for iPhone and iPad', appCategory: 'GameApplication', updated: '2026-11-29', related: ['skyscraper-frog', 'monstro-shooter', 'typing-mill'] },
+  'skyscraper-frog': { storeName: 'Skyscraper Frog', title: 'Skyscraper Frog – 8-bit rooftop jumping game for iPhone, iPad and Mac', appCategory: 'GameApplication', updated: '2026-11-29', related: ['monstro-shooter', 'big-pink-cat', 'typing-mill'] },
+  'monstro-shooter': { storeName: 'Monstro Shooter', title: 'Monstro Shooter – top-down alien invasion shooter for iPhone, iPad and Mac', appCategory: 'GameApplication', updated: '2026-11-29', related: ['skyscraper-frog', 'big-pink-cat', 'typing-mill'] },
+  'kerf-calc': { storeName: 'Kerf Construction Calculator', title: 'Kerf Construction Calculator – offline feet-inch-fraction calculator, iPhone, iPad & Mac', appCategory: 'UtilitiesApplication', updated: '2026-11-29', related: ['storypole', 'aircore', 'par'] },
+  'truecourse-e6b': { storeName: 'TrueCourse E6B Flight Computer', title: 'TrueCourse E6B Flight Computer – wind triangle, density altitude and W&B app', appCategory: 'UtilitiesApplication', updated: '2026-11-29', related: ['marine-nav', 'earth-around', 'aircore'] },
+  'earth-around': { storeName: 'Earth Around: Space Weather', title: 'Earth Around: Space Weather – Kp index, aurora oval, solar wind and flares, live', appCategory: 'ReferenceApplication', updated: '2026-11-29', related: ['ephemeris-sky', 'marine-nav', 'truecourse-e6b'] },
+  'marine-nav': { storeName: 'Marine Nav: Tides & Currents', title: 'Marine Nav: Tides & Currents – offline tide and current predictions app', appCategory: 'UtilitiesApplication', updated: '2026-11-29', related: ['truecourse-e6b', 'earth-around', 'ephemeris-sky'] },
+  par: { storeName: 'Par: Loan Financial Calculator', title: 'Par: Loan Financial Calculator – offline TVM, amortization and bond calculator', appCategory: 'FinanceApplication', updated: '2026-11-29', related: ['kerf-calc', 'aircore', 'storypole'] },
+  storypole: { storeName: 'Storypole Feet Inch Calculator', title: 'Storypole Feet Inch Calculator – tape math, stud layout and board feet, offline', appCategory: 'UtilitiesApplication', updated: '2026-11-29', related: ['kerf-calc', 'aircore', 'par'] },
+  aircore: { storeName: 'AirCore: HVAC Calculator', title: 'AirCore: HVAC Calculator – psychrometric chart, duct, fan and pipe sizing, offline', appCategory: 'UtilitiesApplication', updated: '2026-11-29', related: ['kerf-calc', 'storypole', 'overtone-lab'] },
+}
+apps.forEach((a) => Object.assign(a, META[a.slug]))
+
+// Buyer questions, shown first in each app page's FAQ. Every answer restates the app's App Store
+// listing (2026-11-29) or its source: no app on the site has a subscription, an in-app purchase or ads.
+const once = (name, also = '') => ({ q: `Is ${name} a one-time purchase?`, a: `Yes. You buy ${name} once on the App Store and keep it: there is no subscription, no in-app purchase and no advertising${also}.` })
+const KERF_VS_STORYPOLE = 'Both are offline feet-inch-fraction calculators for iPhone, iPad, Mac and Apple Watch, and they overlap on tape math, roof pitch, board feet and concrete. Kerf Construction Calculator (Kerf Calc) is the wider field calculator: rafters including hip, valley and jack, stairs checked against IRC/IBC limits, concrete in yards, bags and trucks, rebar, pipe offsets and drainage grade, roofing, drywall and masonry, each showing its formula and the code it cites. Storypole Feet Inch Calculator is built around a tape blade you can drag, with exact-fraction math and layout: the full list of marks for equal spacing and 16", 19.2" or 24" on center, plus dressed lumber sizes and wire gauge. Framing to code and estimating materials: Kerf. Pulling marks and doing tape math at the wall: Storypole.'
+const BUYER = {
+  'ephemeris-sky': [
+    once('Ephemeris Sky', '. One purchase covers iPhone, iPad, Mac and Apple Watch'),
+    { q: 'Does Ephemeris Sky work offline, and where are my charts kept?', a: 'Yes, it works offline: every position, aspect and house is computed on your device. Charts you save sync through your own private iCloud; nothing is sent to us, and there is no account.' },
+  ],
+  'overtone-lab': [
+    once('Overtone Lab', '. One purchase covers iPhone, iPad, Mac and Apple Watch'),
+    { q: 'Can Overtone Lab measure RT60 without a loudspeaker?', a: 'Yes. The RT60 Meter measures reverberation per octave band from a hand clap as well as from a sweep or interrupted noise played through a speaker, and reports EDT, T20 and T30. One clap at one spot is a quick check; ISO 3382-2 grades need several source and microphone positions.' },
+    { q: 'Does Overtone Lab need an internet connection?', a: 'No. The meters read the microphone and the calculators compute on the device, with no account and no network.' },
+  ],
+  'indox-text': [
+    once('Indox Text', '. One purchase covers iPhone, iPad and Mac'),
+    { q: 'Does Indox Text upload what I summarize?', a: 'No. Summaries are computed on your device\'s CPU and Neural Engine, so it works offline and the text never goes to a server. There is no account.' },
+    { q: 'What can Indox Text summarize?', a: 'Text you paste or type, a text or PDF file, and, through its Safari extension, the web page you are reading. A scanned PDF is a picture of text and needs text recognition first.' },
+  ],
+  'typing-mill': [
+    once('Typing Mill', '. One purchase covers iPhone, iPad and Mac'),
+    { q: 'Does Typing Mill work offline?', a: 'Yes. Every world, Zen and the whole campaign work with no internet connection. Your progress syncs through your own private iCloud whenever a connection is available, and nothing is sent to us.' },
+  ],
+  'golden-ratio-calculator': [
+    { q: 'Golden Ratio Tech Calculator or Golden Ratio Calculator Lite: which do I need?', a: 'Golden Ratio Tech Calculator solves from any one of the three values (the lesser part, the greater part or the whole), keeps the golden-ratio coefficients ready to copy into your work, and works with the clipboard and Handoff. Golden Ratio Calculator Lite takes a whole and gives its golden parts, and nothing more.', href: '/golden-ratio-calculator-lite/', link: 'Golden Ratio Calculator Lite' },
+    once('Golden Ratio Tech Calculator'),
+  ],
+  'golden-ratio-calculator-lite': [
+    { q: 'Golden Ratio Calculator Lite or Golden Ratio Tech Calculator: which do I need?', a: 'Lite takes a whole and gives its golden parts, the quickest way to split one length. Golden Ratio Tech Calculator also solves from the lesser or the greater part, keeps the coefficients ready to copy, and works with the clipboard and Handoff.', href: '/golden-ratio-calculator/', link: 'Golden Ratio Tech Calculator' },
+    once('Golden Ratio Calculator Lite'),
+  ],
+  'big-pink-cat': [
+    { q: 'What kind of game is Big Pink Cat?', a: 'An interactive story: you meet the Pink Cat and choose your path through a cosmic adventure, and your choices shape where the story goes.' },
+    { q: 'Does Big Pink Cat have in-app purchases or ads?', a: 'No. There are no in-app purchases and no ads, and no account to create. It is on iPhone and iPad.' },
+  ],
+  'skyscraper-frog': [
+    { q: 'What kind of game is Skyscraper Frog?', a: 'An 8-bit arcade game: you choose the frog\'s path across the roofs of the tallest skyscrapers, and catch the fly when it comes by for a boost.' },
+    once('Skyscraper Frog', '. One purchase covers iPhone, iPad and Mac'),
+  ],
+  'monstro-shooter': [
+    { q: 'What kind of game is Monstro Shooter?', a: 'A top-down wave-survival shooter: you control an exosuit across Mars deserts and asteroid fields against waves of bugs, birds, walkers and berserkers.' },
+    { q: 'Does Monstro Shooter have in-app purchases or ads?', a: 'No. There are no in-app purchases and no ads, and no account to create.' },
+  ],
+  'kerf-calc': [
+    once('Kerf Calc', '. One purchase covers iPhone, iPad, Mac and Apple Watch'),
+    { q: 'Does Kerf Calc work on Apple Watch and with no signal?', a: 'Yes. The Apple Watch app carries all 20 calculators and runs on its own, with no phone and no signal; you set a dimension with the Digital Crown. On every device the app works fully offline.' },
+    { q: 'Kerf Calc or Storypole: which do I need?', a: KERF_VS_STORYPOLE, href: '/storypole/', link: 'Storypole' },
+  ],
+  'truecourse-e6b': [
+    once('TrueCourse E6B', '. One purchase covers iPhone, iPad, Mac and Apple Watch'),
+    { q: 'Does TrueCourse E6B work without a connection?', a: 'Yes. Every calculation runs on the device with no network, so it works in the air and wherever there is no signal. There is no account.' },
+    { q: 'Can I navigate with TrueCourse E6B?', a: 'No. It is a study aid for the FAA knowledge exam and a planning calculator, not a navigation system. Cross-check critical numbers and follow your POH/AFM and the regulations.' },
+  ],
+  'earth-around': [
+    once('Earth Around', '. One purchase covers iPhone, iPad, Mac and Apple Watch'),
+    { q: 'Does Earth Around need an internet connection?', a: 'Yes, for live readings. It fetches public NOAA, GFZ and NASA feeds to show current conditions, and says how old the data is and when a feed is down. It sends nothing about you.' },
+  ],
+  'marine-nav': [
+    once('Marine Nav', '. One purchase covers iPhone, iPad, Mac and Apple Watch'),
+    { q: 'Does Marine Nav cover tide stations outside the US?', a: 'No. Its tides and currents come from NOAA\'s published constants for a set of US stations, major ports from Seattle, San Francisco and San Diego to Boston, New York, Charleston, Miami, Galveston, Anchorage and Honolulu, not every NOAA station. For stations worldwide, an app with a global catalogue is the better pick. Declination, distance and bearing, and sight reduction work anywhere on Earth.', href: '/marine-nav/blog/offline-tide-apps-compared/', link: 'Offline tide apps compared' },
+  ],
+  par: [
+    once('Par', '. One purchase covers iPhone, iPad and Mac, with no "pro" tier'),
+    { q: 'Does Par work offline?', a: 'Yes. Par has no network code, no analytics and no account: every calculation runs on the device.' },
+  ],
+  storypole: [
+    once('Storypole', '. One purchase covers iPhone, iPad, Mac and Apple Watch'),
+    { q: 'What does Storypole do on Apple Watch?', a: 'The watch app runs the same arithmetic: the tape calculator, the converter, roof pitch, board feet and more, with the Digital Crown for fine entry. Like the phone app, it works with no signal.' },
+    { q: 'Storypole or Kerf Calc: which do I need?', a: KERF_VS_STORYPOLE, href: '/kerf-calc/', link: 'Kerf Calc' },
+  ],
+  aircore: [
+    once('AirCore', '. One purchase covers iPhone, iPad, Mac and Apple Watch'),
+    { q: 'Does AirCore work offline?', a: 'Yes. Every calculation runs on the device, so it works with no signal. There is no account.' },
+  ],
+}
+apps.forEach((a) => { a.buyer = BUYER[a.slug] || [] })
+
+// App-specific questions, shown after the buyer questions in each app page's FAQ (and mirrored in FAQPage JSON-LD).
 // Every answer restates the app's own store description or README — no prices, no ratings.
 const QA = {
   'ephemeris-sky': [

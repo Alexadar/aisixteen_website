@@ -74,7 +74,7 @@ For a chart, an arcminute or two is ample: the Sun moves one arcminute in about 
 
 ## Where does Ephemeris Sky fit?
 
-[Ephemeris Sky](/ephemeris-sky/) computes the table on your device for any date and time, so there is nothing to interpolate. It gives geocentric, tropical positions referred to the equinox of date for the Sun, Moon and planets out to Pluto, with sign, degree and minute, daily motion and retrograde marked. Its positions are validated against JPL Horizons across 1900 to 2100: better than 7 arcminutes for every body, typically under 2. It works offline. It computes positions and shows the numbers; it does not interpret them or predict anything.
+[Ephemeris Sky: Astrology Chart](/ephemeris-sky/) computes the table on your device for any date and time, so there is nothing to interpolate. It gives geocentric, tropical positions referred to the equinox of date for the Sun, Moon and planets out to Pluto, with sign, degree and minute, daily motion and retrograde marked. Its positions are validated against JPL Horizons across 1900 to 2100: better than 7 arcminutes for every body, typically under 2. It works offline. It computes positions and shows the numbers; it does not interpret them or predict anything.
 
 Related: [Placidus, Koch and Whole Sign houses compared](/ephemeris-sky/blog/house-systems-compared/).
 

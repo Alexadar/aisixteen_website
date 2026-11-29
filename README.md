@@ -12,13 +12,15 @@ npm run build            # scripts/build-site.mjs -> docs/
 npm run preview          # build, then serve docs/ on http://localhost:4173
 npm run test:layout      # Playwright: layout, SEO, links, contrast (see below)
 npm run optimize-media   # after adding an icon, screenshot.png or logo (needs ImageMagick)
-npm run indexnow         # after a deploy is live: pings IndexNow with every sitemap URL
+npm run indexnow         # on main, after a deploy is live: pings IndexNow with the URLs that changed
+                         # since the previous deploy (--since <ref>, --all, --dry-run)
 ./build.sh               # clean build AND git commit (the deploy step)
 ```
 
 ## Structure
 
-- `src/data/apps.js` — every app: copy, App Store id, accent, app-specific questions (`QA`)
+- `src/data/apps.js` — every app: copy, App Store id and exact App Store name (`storeName`), page
+  title, schema category, `updated`, related apps, buyer and app-specific questions (`BUYER`, `QA`)
   and the blog intro line. Single source for the pages, JSON-LD, `llms-full.txt` and sitemap.
 - `src/data/fantastic.js` — content of `/fantastic/`.
 - `src/site/` — `components.jsx` (templates), `render.jsx` (head, meta, JSON-LD), `site.css`
@@ -33,9 +35,12 @@ npm run indexnow         # after a deploy is live: pings IndexNow with every sit
 - `/<app-slug>/` — app page. `/<app-slug>/blog/` — its posts. `/<app-slug>/blog/<post-slug>/` — a post.
 - Media folders whose name is an old app URL (`/eartharound/`, `/ephemeris_sky/`, …) get a
   small noindex page that forwards to the app page.
-- `sitemap.xml` lists every indexable page with a `lastmod`: a post's own `updated` date, and
-  `SITE.updated` in `src/site/theme.js` for app pages. Change that constant when app pages
-  really change; it is never the build date.
+- `sitemap.xml` lists every indexable page with a `lastmod`: a post's own `updated` date, an app
+  page's own `updated` in `src/data/apps.js` (or a newer post shown on it), and `SITE.updated` in
+  `src/site/theme.js` for the home page, `/about/` and `/fantastic/`. Change a date only when that
+  page really changes; it is never the build date. `npm run indexnow` pings what changed by
+  comparing this sitemap with the previous deploy's, read from git (main is protected, so no
+  state file is written after a ping).
 
 ## Writing a post
 

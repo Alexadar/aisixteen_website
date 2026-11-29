@@ -55,7 +55,7 @@ None of these targets says how loud a master should be. They say how loud it wil
 
 ## Where does Overtone Lab fit?
 
-[Overtone Lab](/overtone-lab/) has a live loudness tile on its Bench. It reads EBU R128 short-term loudness, a 3 s window K-weighted to BS.1770, and true peak by 4× oversampling as BS.1770 Annex 2 specifies, from the microphone or input you choose. It shows nothing until it has a full 3 s of signal, because Tech 3341 defines no short-term value for a partial window. Its LUFS loudness calculator (Benchmark) computes the BS.1770 integrated loudness of a test tone and sets it against common targets, EBU R128's −23 LUFS among them.
+[Overtone Lab: Acoustics & RT60](/overtone-lab/) has a live loudness tile on its Bench. It reads EBU R128 short-term loudness, a 3 s window K-weighted to BS.1770, and true peak by 4× oversampling as BS.1770 Annex 2 specifies, from the microphone or input you choose. It shows nothing until it has a full 3 s of signal, because Tech 3341 defines no short-term value for a partial window. Its LUFS loudness calculator (Benchmark) computes the BS.1770 integrated loudness of a test tone and sets it against common targets, EBU R128's −23 LUFS among them.
 
 The app does not measure loudness range or a long-term integrated reading of a live programme. For a delivery that must meet a specification, measure the final file in a conformant meter.
 

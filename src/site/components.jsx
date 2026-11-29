@@ -63,6 +63,7 @@ export const Header = () => (
           <a className="nav__link" href="/#apps">Apps</a>
           <a className="nav__link" href="/#guides">Guides</a>
           <a className="nav__link" href="/fantastic/">Fantastic</a>
+          <a className="nav__link" href="/about/">About</a>
           <a className="btn btn--primary btn--sm nav__cta" href={`mailto:${SITE.email}`}>Get in touch</a>
         </nav>
       </div>
@@ -78,7 +79,7 @@ export const Footer = ({ year }) => {
         <div className="footer">
           <div>
             <div className="footer__brand-row"><Logo /><span>AISixteen</span></div>
-            <p>Small, fast, private apps for iPhone, iPad, Mac and Apple Watch, and Fantastic, an open-source kernel of agents.</p>
+            <p>Small, private apps for iPhone, iPad, Mac and Apple Watch, made by one independent developer, and Fantastic, an open-source kernel of agents.</p>
             <a className="btn btn--ghost btn--sm" href={`mailto:${SITE.email}`}>{SITE.email}</a>
           </div>
           <nav aria-label="Apps">
@@ -94,6 +95,7 @@ export const Footer = ({ year }) => {
             </ul>
             <h2 style={{ marginTop: 22 }}>AISixteen</h2>
             <ul>
+              <li><a href="/about/">About AISixteen</a></li>
               <li><a href="/fantastic/">Fantastic</a></li>
               <li><a href="/#privacy">Privacy</a></li>
               <li><a href={SITE.developerUrl} target="_blank" rel="noreferrer">App Store developer page</a></li>
@@ -190,8 +192,9 @@ export const Home = ({ apps, featured, fantastic: f, posts, year }) => {
         <section className="hero wrap acc" style={{ '--accent': f.accent }}>
           <div className="hero__grid">
             <div>
+              <h1 className="hero__h1">AISixteen makes small, private apps for iPhone, iPad, Mac and Apple Watch.</h1>
               <a className="pill" href={`/${f.slug}/`}><span className="pill__dot" /> {f.fullName} · {f.status}</a>
-              <h1 className="hero__title">Humans and AIs,<br /><span className="grad">one workspace.</span></h1>
+              <p className="hero__title">Humans and AIs,<br /><span className="grad">one workspace.</span></p>
               <p className="hero__sub">{f.homeSub}</p>
               <div className="hero__cta">
                 <a className="btn btn--primary" href={`/${f.slug}/`}>Explore Fantastic</a>
@@ -299,17 +302,6 @@ const Shots = ({ app }) => (
   </div>
 )
 
-const MadeInFantastic = ({ f }) => (
-  <a className="mif" href={`/${f.slug}/`}>
-    <img className="mif__icon" src={asset(f.iconSm)} alt="" width="44" height="44" loading="lazy" decoding="async" />
-    <span className="mif__text">
-      <span className="mif__label">Made in {f.name}</span>
-      <span className="mif__sub">Built by humans and AIs in one workspace, our open-source kernel of agents.</span>
-    </span>
-    <span className="mif__cta">Explore <span className="card__arrow">&rarr;</span></span>
-  </a>
-)
-
 const AppCta = ({ app, heading: H = 'h2' }) => (
   <aside className="app-cta acc" style={{ '--accent': app.accent }} aria-label={`About ${app.name}`}>
     <img className="app-cta__icon" src={asset(app.iconSm)} alt="" width="72" height="72" loading="lazy" decoding="async" />
@@ -324,7 +316,7 @@ const AppCta = ({ app, heading: H = 'h2' }) => (
   </aside>
 )
 
-export const Landing = ({ app, more, fantastic, year }) => (
+export const Landing = ({ app, more, year }) => (
   <div className="page acc" style={{ '--accent': app.accent }}>
     <Header />
     <main id="main">
@@ -335,13 +327,13 @@ export const Landing = ({ app, more, fantastic, year }) => (
             <span className="app-hero__cat">{app.category}</span>
             <div className="app-hero__head">
               <img className="app-hero__icon" src={asset(app.iconSm)} alt={`${app.name} app icon`} width="84" height="84" />
-              <h1 className="app-hero__title">{app.name}</h1>
+              <h1 className="app-hero__title">{app.storeName || app.name}</h1>
             </div>
             <p className="app-hero__tagline">{app.tagline}</p>
             <p className="app-hero__blurb">{app.blurb}</p>
             <div className="app-hero__actions">
               <AppStoreButton app={app} />
-              <span className="meta-note">On the App Store{app.storeName ? ` as ${app.storeName}` : ''} · {platformsOf(app)}</span>
+              <span className="meta-note">On the App Store · <span>{platformsOf(app)}</span></span>
             </div>
             <ul className="trust-row">
               {trustPointsOf(app).map((t, i) => <li className="trust" key={i}><CheckCircleIcon /> {t}</li>)}
@@ -387,20 +379,17 @@ export const Landing = ({ app, more, fantastic, year }) => (
         <div className="sec-head"><h2 className="h2" id="faq-title">Questions about {app.name}</h2></div>
         <div className="faq__list">
           {faqsOf(app).map((f, i) => (
-            <details className="faq__item" key={i} open={i < (app.qa.length || 1)}>
+            <details className="faq__item" key={i} open={i < Math.max(2, app.buyer.length)}>
               <summary>{f.q}<span className="faq__plus" aria-hidden="true">+</span></summary>
               <p>{f.a}</p>
+              {f.href && <p><a className="tlink" href={f.href}>{f.link}</a></p>}
             </details>
           ))}
         </div>
       </section>
 
-      {fantastic && app.madeInFantastic !== false && (
-        <section className="band--tight wrap" aria-label="Made in Fantastic"><MadeInFantastic f={fantastic} /></section>
-      )}
-
       <section className="band--tight wrap" aria-labelledby="more-title">
-        <div className="sec-head"><h2 className="h2" id="more-title">More from AISixteen</h2></div>
+        <div className="sec-head"><h2 className="h2" id="more-title">Related apps</h2></div>
         <div className="more-grid">
           {more.map((m) => (
             <a className="mini-card acc" href={`/${m.slug}/`} key={m.slug} style={{ '--accent': m.accent }}>
@@ -1044,6 +1033,50 @@ export const FantasticPage = ({ f, year }) => (
     <Footer year={year} />
   </div>
 )
+
+/* ---------------- about ---------------- */
+export const About = ({ apps, fantastic: f, year }) => {
+  const live = apps.filter((a) => a.live)
+  return (
+    <div className="page">
+      <Header />
+      <main id="main">
+        <Crumbs items={[{ name: 'Home', href: '/' }, { name: 'About' }]} />
+        <div className="wrap">
+          <article className="article">
+            <header className="article__head">
+              <h1 className="article__title">About AISixteen</h1>
+              <p className="answer"><b>Short answer</b>AISixteen is one independent developer. Every app on this site is designed, built and supported by the same person, and the App Store sells them under the developer's own name, {SITE.sellerName}.</p>
+            </header>
+            <div className="prose">
+              <h2 id="who">Who makes the apps?</h2>
+              <p>A solo developer, {SITE.founderName}. On the App Store the seller is listed surname first, as <a href={SITE.developerUrl} target="_blank" rel="noopener">{SITE.sellerName}</a>; that developer page lists the same {apps.length} apps as this site. AISixteen is the name the apps, this website and the open-source work go by. Questions and bug reports go to <a href={`mailto:${SITE.email}`}>{SITE.email}</a>, and they reach the person who wrote the code.</p>
+
+              <h2 id="what-it-is">What does AISixteen make?</h2>
+              <p>Small, single-purpose apps for iPhone, iPad, Mac and Apple Watch, most of them calculators for a trade or a field, each named here as it is on the App Store:</p>
+              <ul>
+                {apps.map((a) => <li key={a.slug}><a href={`/${a.slug}/`}>{a.storeName || a.name}</a>: {a.short}</li>)}
+              </ul>
+              <p>It also makes <a href={`/${f.slug}/`}>{f.fullName}</a>, an open-source kernel of agents. It is free developer software installed from crates.io or GitHub, not an App Store app.</p>
+
+              <h2 id="what-it-is-not">What AISixteen is not</h2>
+              <ul>
+                <li><strong>Not an AI image generator.</strong> The name has “AI” in it, but no app on the App Store under this name generates images. One app, Indox Text, uses on-device AI to summarize text.</li>
+                <li><strong>No subscriptions.</strong> Every app is a single App Store download with no subscription, no in-app purchase and no ads. The paid ones are bought once.</li>
+                <li><strong>Not a cloud service.</strong> There are no accounts. The apps compute on your device and work offline, except {live.map((a) => a.name).join(' and ')}, which fetches public {live.map((a) => a.liveSource).join(', ')} feeds for live readings.</li>
+                <li><strong>No data collection.</strong> No analytics, no tracking and nothing about you sent to us. Apps that sync, such as saved charts or game progress, do it through your own private iCloud.</li>
+              </ul>
+
+              <h2 id="how">How are the numbers checked?</h2>
+              <p>Each calculator is built on published formulas and tested against an outside reference, and its page and guides name that reference: NOAA's own tide predictions for Marine Nav, the FAA handbooks and the ICAO Standard Atmosphere for TrueCourse E6B, the IRC and ASTM tables for Kerf Calc, reference psychrometric data for AirCore. Where a model has limits, the app and the guide say so.</p>
+            </div>
+          </article>
+        </div>
+      </main>
+      <Footer year={year} />
+    </div>
+  )
+}
 
 /* ---------------- 404 ---------------- */
 export const NotFound = ({ year }) => (

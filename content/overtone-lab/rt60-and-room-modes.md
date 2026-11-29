@@ -2,7 +2,7 @@
 title: How do you calculate RT60 and room modes for a small room?
 description: The Sabine equation for reverberation time, axial room-mode frequencies and the Schroeder frequency, worked for one 5 × 4 × 2.7 m room, with the limits of each.
 date: 2026-11-24
-updated: 2026-11-28
+updated: 2026-11-29
 answer: RT60 by the Sabine equation is 0.161 × V ÷ A, with V the room volume in m³ and A the total absorption in m² sabins. Axial room modes fall at n × c ÷ (2 × L) for each dimension L. A 5 × 4 × 2.7 m room has first modes near 34, 43 and 64 Hz.
 ---
 
@@ -98,7 +98,7 @@ ISO 3382-2 also grades a measurement by how many source and microphone positions
 
 ## Where does Overtone Lab fit?
 
-[Overtone Lab](/overtone-lab/) does both halves. Its RT60 Meter measures reverberation per octave band from a clap, a sweep or interrupted noise. It reports EDT, T20, T30 and the decay margin, and grades the measurement against ISO 3382-2 by the number of positions you have measured. The Sabine and Room Modes calculators predict the same room from its dimensions and materials, so you can compare the two.
+[Overtone Lab: Acoustics & RT60](/overtone-lab/) does both halves. Its RT60 Meter measures reverberation per octave band from a clap, a sweep or interrupted noise. It reports EDT, T20, T30 and the decay margin, and grades the measurement against ISO 3382-2 by the number of positions you have measured. The Sabine and Room Modes calculators predict the same room from its dimensions and materials, so you can compare the two.
 
 The app runs offline on iPhone, iPad and Mac, with the calculators also on Apple Watch. A calculated RT60 is an estimate. A measurement through a phone microphone is a good check, but it is not a substitute for a calibrated measurement system on critical work.
 
@@ -118,6 +118,6 @@ Yes. Sofas, bookshelves, curtains and people all add absorption, mostly at mid a
 
 ## Sources
 
-- Heinrich Kuttruff, *Room Acoustics*, 6th edition (CRC Press, 2016): Sabine and Eyring equations, room modes, the Schroeder frequency.
-- ISO 3382-2:2008, *Acoustics: Measurement of room acoustic parameters, Part 2: Reverberation time in ordinary rooms*: T20, T30, EDT, measurement grades.
-- M. R. Schroeder, "New method of measuring reverberation time", *Journal of the Acoustical Society of America* 37 (1965), 409–412.
+- Heinrich Kuttruff, [*Room Acoustics*, 6th edition](https://www.taylorfrancis.com/books/9781315372150) (CRC Press, 2016): Sabine and Eyring equations, room modes, the Schroeder frequency.
+- [ISO 3382-2:2008](https://www.iso.org/standard/36201.html), *Acoustics: Measurement of room acoustic parameters, Part 2: Reverberation time in ordinary rooms*: T20, T30, EDT, measurement grades.
+- M. R. Schroeder, ["New method of measuring reverberation time"](https://doi.org/10.1121/1.1909343), *Journal of the Acoustical Society of America* 37 (1965), 409–412.

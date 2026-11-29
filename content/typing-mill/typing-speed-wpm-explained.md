@@ -75,7 +75,7 @@ The method is covered step by step in [how to learn touch typing](/typing-mill/b
 
 ## Where does Typing Mill fit?
 
-[Typing Mill](/typing-mill/) is a typing game for iPhone, iPad and Mac that measures both numbers on every run. Its WPM counts correct characters only, divided by five, per minute: a wrong key does not move the cursor and adds nothing to the speed. Accuracy is correct keys as a share of all keys pressed. The result after each level shows WPM, accuracy, your longest run of correct keys and the keys you missed.
+[Typing Mill: Type Tutor](/typing-mill/) is a typing game for iPhone, iPad and Mac that measures both numbers on every run. Its WPM counts correct characters only, divided by five, per minute: a wrong key does not move the cursor and adds nothing to the speed. Accuracy is correct keys as a share of all keys pressed. The result after each level shows WPM, accuracy, your longest run of correct keys and the keys you missed.
 
 ![Typing Mill on Mac in the Reef world: a level result with three stars, 100% accuracy, 80 WPM, a best run of 98 keys, 21 words and 14 seconds](/typingmill/mac/screenshot_05.webp "A level result: three stars need both the speed and the accuracy goal.")
 

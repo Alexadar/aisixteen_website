@@ -176,7 +176,7 @@ test.describe('structured data', () => {
       const all = p.jsonld.join('\n')
       for (const banned of ['"offers"', '"price"', 'aggregateRating', '"review"', 'ratingValue']) expect(all, `${p.rel}: ${banned} in JSON-LD`).not.toContain(banned)
     }
-    for (const p of indexable.filter((q) => q.url !== '/' && q.url !== '/fantastic/')) {
+    for (const p of indexable.filter((q) => !['/', '/fantastic/', '/about/'].includes(q.url))) {
       const [app] = ofType(p, 'SoftwareApplication')
       if (p.isPost || p.isBlogIndex) continue
       expect(app, `${p.rel}: SoftwareApplication`).toBeTruthy()

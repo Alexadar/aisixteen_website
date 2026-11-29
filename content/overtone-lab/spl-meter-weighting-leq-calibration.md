@@ -2,6 +2,7 @@
 title: How do you read an SPL meter, from A-weighting to Leq and L90?
 description: What dB SPL, A, C and Z weighting, Fast and Slow, Leq and L10 / L50 / L90 mean, worked with numbers, and how to calibrate a phone microphone.
 date: 2026-11-28
+updated: 2026-11-29
 answer: dB SPL is sound pressure relative to 20 µPa. A-weighting discounts low frequencies the way the ear does at moderate levels, C-weighting barely does, Z is flat. Leq is the energy average over a period, so 10 minutes at 70 dB and 10 at 80 dB give 77.4 dB, not 75. L90 is the level exceeded 90% of the time, the usual measure of background noise.
 ---
 
@@ -82,7 +83,7 @@ Calibrate each input separately: the built-in microphone, a headset and a USB me
 
 ## Where does Overtone Lab fit?
 
-[Overtone Lab](/overtone-lab/)'s SPL Meter measures A, C or Z weighted level, Fast or Slow, with Leq and L10 / L50 / L90 from a 0.1 dB histogram. Calibration is stored per input and shared with the Spectrum Analyzer. Until an input is calibrated the meter labels its level **Uncalibrated**, because it is still relative to full scale. When a reading cannot be trusted, for example while the input is clipping, it shows no number rather than a wrong one.
+[Overtone Lab: Acoustics & RT60](/overtone-lab/)'s SPL Meter measures A, C or Z weighted level, Fast or Slow, with Leq and L10 / L50 / L90 from a 0.1 dB histogram. Calibration is stored per input and shared with the Spectrum Analyzer. Until an input is calibrated the meter labels its level **Uncalibrated**, because it is still relative to full scale. When a reading cannot be trusted, for example while the input is clipping, it shows no number rather than a wrong one.
 
 The app also has an SPL calculator for the inverse-square law and for summing sources. It runs offline on iPhone, iPad and Mac.
 
@@ -102,6 +103,6 @@ From a small source in open space, each doubling of distance lowers the level by
 
 ## Sources
 
-- IEC 61672-1:2013, *Electroacoustics: Sound level meters, Part 1: Specifications*: frequency weightings A, C and Z, time weightings F and S, performance classes.
-- ISO 1996-1:2016, *Acoustics: Description, measurement and assessment of environmental noise, Part 1*: equivalent continuous level and percentile levels.
-- Leo L. Beranek and Tim Mellow, *Acoustics: Sound Fields, Transducers and Vibration*, 2nd edition (Academic Press, 2019).
+- [IEC 61672-1:2013](https://webstore.iec.ch/en/publication/5708), *Electroacoustics: Sound level meters, Part 1: Specifications*: frequency weightings A, C and Z, time weightings F and S, performance classes.
+- [ISO 1996-1:2016](https://www.iso.org/standard/59765.html), *Acoustics: Description, measurement and assessment of environmental noise, Part 1*: equivalent continuous level and percentile levels.
+- Leo L. Beranek and Tim Mellow, [*Acoustics: Sound Fields, Transducers and Vibration*, 2nd edition](https://shop.elsevier.com/books/acoustics-sound-fields-transducers-and-vibration/beranek/978-0-12-815227-0) (Academic Press, 2019).

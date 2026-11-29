@@ -103,7 +103,7 @@ ${f.commands.map(([c, w]) => `- \`${c}\` — ${w}`).join('\n')}
 Every app: no account, no subscription, no personal data collected. Downloaded from the Apple App Store.
 `)
   for (const a of apps) {
-    out.push(`### ${a.name}
+    out.push(`### ${a.storeName || a.name}${a.storeName && a.storeName !== a.name ? ` (${a.name})` : ''}
 
 URL: ${ORIGIN}/${a.slug}/ · App Store: ${appStoreUrl(a)}
 Category: ${a.category} · Platforms: ${platformsOf(a)}

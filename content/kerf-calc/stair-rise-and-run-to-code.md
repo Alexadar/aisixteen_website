@@ -65,7 +65,7 @@ Headroom is measured vertically from the sloped line that joins the tread nosing
 
 ## Where does Kerf Calc fit?
 
-[Kerf Calc](/kerf-calc/) has a stair tool that takes the total rise and checks the riser, tread and headroom against the IRC or IBC limits as you type, and shows the formula and the code section it cites. It gives the layout in feet, inches and fractions. It runs offline. It is a field calculator: confirm the result against the code adopted where you build, and against your inspector.
+[Kerf Construction Calculator (Kerf Calc)](/kerf-calc/) has a stair tool that takes the total rise and checks the riser, tread and headroom against the IRC or IBC limits as you type, and shows the formula and the code section it cites. It gives the layout in feet, inches and fractions. It runs offline. It is a field calculator: confirm the result against the code adopted where you build, and against your inspector.
 
 Related: [feet-inch-fraction math by hand](/kerf-calc/blog/feet-inch-fraction-math/).
 

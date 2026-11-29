@@ -76,7 +76,7 @@ On 1,000,000 at 6% for a 31-day month, 30/360 accrues 5,000.00, Actual/360 accru
 
 ## Where does Par fit?
 
-[Par](/par/) is an offline financial calculator with ten tools: time value of money, amortization, bonds, cash flow, day count, depreciation, percent, rate conversion, real estate and statistics. Each displayed result names the authority its method follows, such as CFPB Regulation Z and Regulation DD, the US Treasury, the IRS or NIST, and a running tape keeps every calculation so you can review it. It uses no network and has no account. It is a calculator, not financial advice, and it does not replace a lender's official disclosures.
+[Par: Loan Financial Calculator](/par/) is an offline financial calculator with ten tools: time value of money, amortization, bonds, cash flow, day count, depreciation, percent, rate conversion, real estate and statistics. Each displayed result names the authority its method follows, such as CFPB Regulation Z and Regulation DD, the US Treasury, the IRS or NIST, and a running tape keeps every calculation so you can review it. It uses no network and has no account. It is a calculator, not financial advice, and it does not replace a lender's official disclosures.
 
 ## Frequently asked questions
 
