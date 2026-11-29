@@ -2,6 +2,7 @@
 title: What is the difference between Placidus, Koch and Whole Sign houses?
 description: Six house systems compared by how each one divides the sky: Whole Sign, Equal, Placidus, Koch, Campanus and Regiomontanus, and why some fail near the poles.
 date: 2026-11-24
+updated: 2026-11-29
 answer: All house systems start from the same Ascendant; they differ in how they cut the sky into twelve. Whole Sign and Equal divide the ecliptic into even 30° parts. Placidus and Koch divide by time, Campanus and Regiomontanus by space, so their houses come out unequal.
 ---
 
@@ -59,7 +60,7 @@ There is no astronomical reason to prefer one. They are different conventions ap
 
 ## Where does Ephemeris Sky fit?
 
-[Ephemeris Sky](/ephemeris-sky/) computes the Ascendant, Midheaven, Descendant and IC and all twelve cusps in six systems: Placidus, Koch, Whole Sign, Equal, Campanus and Regiomontanus. Cusps and angles are drawn on the wheel and listed by sign and degree, and you can switch systems on the same chart to see what moves. When a birth time is unknown, it leaves houses and angles out and says why, rather than assuming noon. Everything is computed on the device. It shows the geometry; it does not interpret it.
+[Ephemeris Sky: Astrology Chart](/ephemeris-sky/) computes the Ascendant, Midheaven, Descendant and IC and all twelve cusps in six systems: Placidus, Koch, Whole Sign, Equal, Campanus and Regiomontanus. Cusps and angles are drawn on the wheel and listed by sign and degree, and you can switch systems on the same chart to see what moves. When a birth time is unknown, it leaves houses and angles out and says why, rather than assuming noon. Everything is computed on the device. It shows the geometry; it does not interpret it.
 
 Related: [how to read an ephemeris](/ephemeris-sky/blog/how-to-read-an-ephemeris/).
 
@@ -79,5 +80,5 @@ About one degree of Ascendant on average, more for signs that rise quickly at yo
 
 ## Sources
 
-- Jean Meeus, *Astronomical Algorithms*, 2nd edition (Willmann-Bell, 1998): sidereal time, the ecliptic and the horizon.
-- Ralph William Holden, *The Elements of House Division* (L. N. Fowler, 1977).
+- Jean Meeus, [*Astronomical Algorithms*, 2nd edition](https://search.worldcat.org/isbn/0943396611) (Willmann-Bell, 1998): sidereal time, the ecliptic and the horizon.
+- Ralph William Holden, *The Elements of House Division* (L. N. Fowler, 1977), [library catalogue search](https://search.worldcat.org/search?q=ti%3AElements+of+House+Division+au%3AHolden).

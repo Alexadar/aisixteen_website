@@ -68,7 +68,7 @@ A mental approximation for a regular twice-daily tide: over the six hours betwee
 
 ## Where does Marine Nav fit?
 
-[Marine Nav](/marine-nav/) carries NOAA's published harmonic constants for its stations and runs the harmonic synthesis on the device, so tide and tidal-current predictions, including slack water, work with no signal. Times are shown in the station's own time zone, labelled. Its predictions are validated against NOAA's own published predictions for the same stations. The limits are stated on screen: astronomical tide only, no storm surge or wind, and currents along the major axis only. The app also does magnetic declination from the World Magnetic Model 2025, great-circle distance and bearing, and celestial sight reduction. It is an aid to planning, not a substitute for official tide tables, charts or prudent seamanship.
+[Marine Nav: Tides & Currents](/marine-nav/) carries NOAA's published harmonic constants for its stations and runs the harmonic synthesis on the device, so tide and tidal-current predictions, including slack water, work with no signal. Times are shown in the station's own time zone, labelled. Its predictions are validated against NOAA's own published predictions for the same stations. The limits are stated on screen: astronomical tide only, no storm surge or wind, and currents along the major axis only. The app also does magnetic declination from the World Magnetic Model 2025, great-circle distance and bearing, and celestial sight reduction. It is an aid to planning, not a substitute for official tide tables, charts or prudent seamanship.
 
 ## Frequently asked questions
 

@@ -1,6 +1,6 @@
 import React from 'react'
 import { renderToStaticMarkup } from 'react-dom/server'
-import { Home, Landing, NotFound, FantasticPage, BlogIndex, Article, ctx } from './components.jsx'
+import { Home, Landing, NotFound, FantasticPage, BlogIndex, Article, About, ctx } from './components.jsx'
 import { SITE, appStoreUrl, faqsOf, claimOf, osOf, platformsOf } from './theme.js'
 
 export const setContext = ({ apps, posts }) => { ctx.apps = apps; ctx.posts = posts }
@@ -18,8 +18,11 @@ const ORG = {
   name: SITE.name,
   url: `${SITE.origin}/`,
   logo: { '@type': 'ImageObject', url: `${SITE.origin}/logo.png`, width: 304, height: 348 },
-  description: 'Independent developer of Aisixteen Fantastic, an open-source kernel of agents, and of small, fast, private apps for iPhone, iPad, Mac and Apple Watch.',
+  // The App Store sells the apps under the developer's own name; the same person runs AISixteen.
+  alternateName: SITE.sellerName,
+  description: 'Independent, one-person developer of offline, buy-once apps for iPhone, iPad, Mac and Apple Watch, sold on the App Store as Koreniuk Oleksandr, and of Aisixteen Fantastic, an open-source kernel of agents.',
   email: SITE.email,
+  founder: { '@type': 'Person', name: SITE.founderName, alternateName: SITE.sellerName, sameAs: [SITE.developerUrl] },
   sameAs: [SITE.developerUrl, SITE.github],
 }
 const WEBSITE = {
@@ -83,12 +86,12 @@ export function renderHome(apps, featured, { year, fantastic, posts }) {
     '@type': 'ItemList',
     name: 'AISixteen apps',
     itemListElement: apps.map((a, i) => ({
-      '@type': 'ListItem', position: i + 1, name: a.name, url: `${SITE.origin}/${a.slug}/`,
+      '@type': 'ListItem', position: i + 1, name: a.storeName || a.name, url: `${SITE.origin}/${a.slug}/`,
     })),
   }
   return doc({
-    title: 'AISixteen: Fantastic, and private apps for iPhone, iPad and Mac',
-    description: 'Aisixteen Fantastic is an open-source kernel of agents where models, programs, files and people share one workspace. AISixteen also makes small, private apps for iPhone, iPad and Mac: no accounts, no tracking.',
+    title: 'AISixteen: offline, buy-once apps for iPhone, iPad, Mac and Apple Watch, and Fantastic',
+    description: 'AISixteen makes small, private apps for iPhone, iPad, Mac and Apple Watch: bought once, no accounts, no tracking. Also Aisixteen Fantastic, an open-source kernel of agents.',
     canonical: `${SITE.origin}/`,
     ogImage: `${SITE.origin}/logo.png`,
     ogImageAlt: 'AISixteen logo',
@@ -106,19 +109,24 @@ const softwareAppOf = (app) => ({
   '@type': 'SoftwareApplication',
   '@id': `${SITE.origin}/${app.slug}/#app`,
   name: app.storeName || app.name,
+  ...(app.storeName && app.storeName !== app.name ? { alternateName: app.name } : {}),
   description: app.blurb,
-  applicationCategory: app.group === 'games' ? 'GameApplication' : 'UtilitiesApplication',
+  applicationCategory: app.appCategory || (app.group === 'games' ? 'GameApplication' : 'UtilitiesApplication'),
   operatingSystem: osOf(app),
   url: `${SITE.origin}/${app.slug}/`,
   installUrl: appStoreUrl(app),
   image: `${SITE.origin}/${app.screenshot}`,
+  sameAs: [appStoreUrl(app)],
   publisher: publisherRef,
 })
 
-const descOf = (app) => `${app.name}: ${app.short} ${claimOf(app)} On the App Store for ${platformsOf(app).replace('&', 'and')}.`
+const descOf = (app) => `${app.storeName || app.name}: ${app.short} ${claimOf(app)} On the App Store for ${platformsOf(app).replace('&', 'and')}.`
 
 export function renderLanding(app, apps, { year, fantastic }) {
-  const more = apps.filter((a) => a.slug !== app.slug && a.group === app.group).concat(apps.filter((a) => a.slug !== app.slug && a.group !== app.group)).slice(0, 4)
+  // Related apps: the hand-picked list in apps.js, then same-group apps, to four.
+  const bySlug = (s) => apps.find((a) => a.slug === s)
+  const more = [...(app.related || []).map(bySlug), ...apps.filter((a) => a.group === app.group)]
+    .filter((a, i, arr) => a && a.slug !== app.slug && arr.indexOf(a) === i).slice(0, 4)
   const faqPage = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
@@ -127,14 +135,14 @@ export function renderLanding(app, apps, { year, fantastic }) {
     })),
   }
   return doc({
-    title: `${app.name}: ${app.tagline.replace(/\.$/, '')} | AISixteen`,
+    title: app.title || `${app.storeName || app.name}: ${app.tagline.replace(/\.$/, '')} | AISixteen`,
     description: descOf(app),
     canonical: `${SITE.origin}/${app.slug}/`,
     ogImage: `${SITE.origin}/${app.screenshot}`,
     ogImageAlt: `${app.name} screenshot`,
     appId: app.appStoreId,
     jsonld: [ORG, { '@context': 'https://schema.org', ...softwareAppOf(app) }, faqPage, breadcrumbs([['Home', '/'], [app.name, `/${app.slug}/`]])],
-    body: renderToStaticMarkup(<Landing app={app} more={more} fantastic={fantastic} year={year} />),
+    body: renderToStaticMarkup(<Landing app={app} more={more} year={year} />),
   })
 }
 
@@ -263,6 +271,31 @@ export function renderFantastic(f, { year }) {
     css: ['site.css', 'fantastic.css'],
     jsonld: [ORG, softwareApp, sourceCode, video, breadcrumbs([['Home', '/'], [f.name, `/${f.slug}/`]])],
     body: renderToStaticMarkup(<FantasticPage f={f} year={year} />),
+  })
+}
+
+// Who makes the apps: the entity page answer engines look for (a person, a seller name, what
+// AISixteen is and is not). Every claim on it is checked against the App Store listings.
+export function renderAbout(apps, { year, fantastic }) {
+  const url = `${SITE.origin}/about/`
+  const page = {
+    '@context': 'https://schema.org',
+    '@type': 'AboutPage',
+    '@id': `${url}#page`,
+    url,
+    name: 'About AISixteen',
+    inLanguage: 'en',
+    about: { '@id': ORG_ID },
+    mainEntity: { '@id': ORG_ID },
+  }
+  return doc({
+    title: 'About AISixteen: who makes the apps (Koreniuk Oleksandr)',
+    description: 'AISixteen is one independent developer, sold on the App Store as Koreniuk Oleksandr: offline, buy-once apps for iPhone, iPad, Mac and Apple Watch, with no subscriptions.',
+    canonical: url,
+    ogImage: `${SITE.origin}/logo.png`,
+    ogImageAlt: 'AISixteen logo',
+    jsonld: [ORG, page, breadcrumbs([['Home', '/'], ['About', '/about/']])],
+    body: renderToStaticMarkup(<About apps={apps} fantastic={fantastic} year={year} />),
   })
 }
 

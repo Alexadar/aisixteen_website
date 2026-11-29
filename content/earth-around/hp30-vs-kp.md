@@ -31,7 +31,7 @@ That gives three patterns worth recognising.
 
 **Hp30 above the current Kp.** Activity has started inside the current block or since the last Kp was issued. The next Kp is likely to come in higher. This is the earliest index-based sign that something is under way, and it is the moment to look at the solar wind's Bz.
 
-**Hp30 falling while Kp stays high.** The burst that set the 3-hour value is over. Kp will keep showing a storm until its block closes, while the field may already be back below storm level. Earth Around words this case as "the storm is easing", for example: *Kp 5.3 over the last 3 hours; the faster 30-minute index has dropped to 4.7 — the storm is easing.* It is a statement about now, not a forecast: a new burst can follow.
+**Hp30 falling while Kp stays high.** The burst that set the 3-hour value is over. Kp will keep showing a storm until its block closes, while the field may already be back below storm level. The Earth Around: Space Weather app words this case as "the storm is easing", for example: *Kp 5.3 over the last 3 hours; the faster 30-minute index has dropped to 4.7 — the storm is easing.* It is a statement about now, not a forecast: a new burst can follow.
 
 **Both at 9.** Kp cannot go higher. Hp30 can, so it separates a 9o storm from a much stronger one and shows how long the peak lasted.
 

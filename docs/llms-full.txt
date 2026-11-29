@@ -130,10 +130,10 @@ Commands:
 
 Every app: no account, no subscription, no personal data collected. Downloaded from the Apple App Store.
 
-### Ephemeris Sky
+### Ephemeris Sky: Astrology Chart (Ephemeris Sky)
 
 URL: https://aisixteen.com/ephemeris-sky/ · App Store: https://apps.apple.com/app/id6782659268
-Category: Sky & science · Platforms: iPhone, iPad & Mac
+Category: Sky & science · Platforms: iPhone, iPad, Mac & Apple Watch
 
 The sky, computed for any moment. Natal charts, transits, synastry and returns — computed on your device.
 
@@ -146,6 +146,10 @@ Turn any moment into a precise picture of the solar system. Ephemeris Sky comput
 
 Privacy: On-device, no account, works offline.
 
+**Is Ephemeris Sky a one-time purchase?** Yes. You buy Ephemeris Sky once on the App Store and keep it: there is no subscription, no in-app purchase and no advertising. One purchase covers iPhone, iPad, Mac and Apple Watch.
+
+**Does Ephemeris Sky work offline, and where are my charts kept?** Yes, it works offline: every position, aspect and house is computed on your device. Charts you save sync through your own private iCloud; nothing is sent to us, and there is no account.
+
 **Which house systems does Ephemeris Sky support?** Six: Placidus, Koch, Whole Sign, Equal, Campanus and Regiomontanus. The Ascendant, Midheaven, Descendant and IC are computed with all twelve cusps, drawn on the wheel and listed by sign and degree.
 
 **How accurate are the planetary positions?** Positions are geocentric and tropical, referred to the equinox of date. They are validated against NASA/JPL Horizons across 1900–2100: better than 7 arcminutes for every body, typically under 2.
@@ -154,15 +158,7 @@ Privacy: On-device, no account, works offline.
 
 **Does Ephemeris Sky write horoscopes or predictions?** No. It computes positions, aspects, houses, dignities, returns and cycle dates and shows the numbers. It does not interpret a chart or predict anything.
 
-**Does Ephemeris Sky work offline?** Yes. Every calculation runs on your device, so it works with no internet connection. Anything you save syncs through your own iCloud whenever a connection is available.
-
-**Is there an account or subscription?** No. There's no sign-up, no login, and no subscription — just download Ephemeris Sky from the App Store and open it.
-
-**What data does Ephemeris Sky collect?** None. There are no accounts, no analytics and no tracking, and we receive nothing. Anything you save is stored in your own private iCloud container, not on our servers.
-
-**Which devices are supported?** Ephemeris Sky is available for iPhone, iPad & Mac.
-
-### Overtone Lab
+### Overtone Lab: Acoustics & RT60 (Overtone Lab)
 
 URL: https://aisixteen.com/overtone-lab/ · App Store: https://apps.apple.com/app/id6787524729
 Category: Creative tools · Platforms: iPhone, iPad, Mac & Apple Watch
@@ -178,6 +174,12 @@ Overtone Lab measures and calculates sound. Seven live meters run on the microph
 
 Privacy: On-device, no account, works offline.
 
+**Is Overtone Lab a one-time purchase?** Yes. You buy Overtone Lab once on the App Store and keep it: there is no subscription, no in-app purchase and no advertising. One purchase covers iPhone, iPad, Mac and Apple Watch.
+
+**Can Overtone Lab measure RT60 without a loudspeaker?** Yes. The RT60 Meter measures reverberation per octave band from a hand clap as well as from a sweep or interrupted noise played through a speaker, and reports EDT, T20 and T30. One clap at one spot is a quick check; ISO 3382-2 grades need several source and microphone positions.
+
+**Does Overtone Lab need an internet connection?** No. The meters read the microphone and the calculators compute on the device, with no account and no network.
+
 **Which meters does Overtone Lab have?** Seven, all on the microphone: SPL Meter (A, C and Z weighting, Leq, L10 / L50 / L90), Spectrum Analyzer (octave and 1/3-octave RTA, FFT, spectrogram), RT60 Meter (clap or sweep, per octave band), Chromatic Tuner (strobe and needle, to 0.1 cent), Drum Tuner (pitch, overtones, lug evenness), Frequency Response with THD, and Delay & Polarity.
 
 **How accurate is the SPL meter on a phone?** Until you calibrate an input against a reference, levels are relative to digital full scale and the meter labels them Uncalibrated. A phone or laptop microphone is not a Class 1 sound level meter; calibrate for absolute dB SPL and cross-check critical work against a measurement system.
@@ -185,14 +187,6 @@ Privacy: On-device, no account, works offline.
 **How does it measure loudness?** The Bench loudness tile reads EBU R128 short-term loudness (a 3 s window, K-weighted to ITU-R BS.1770) and true peak by 4x oversampling as BS.1770 Annex 2 specifies. The Benchmark calculator gives integrated loudness and common targets, EBU R128 −23 LUFS among them.
 
 **What runs on Apple Watch?** All 26 calculators. The live meters run on iPhone, iPad and Mac, where there is a microphone input to measure.
-
-**Does Overtone Lab work offline?** Yes. Overtone Lab runs entirely on your device, so it works with no internet connection.
-
-**Is there an account or subscription?** No. There's no sign-up, no login, and no subscription — just download Overtone Lab from the App Store and open it.
-
-**What data does Overtone Lab collect?** None. It collects, stores, and transmits zero personal data — nothing ever leaves your device.
-
-**Which devices are supported?** Overtone Lab is available for iPhone, iPad, Mac & Apple Watch.
 
 ### Indox Text
 
@@ -209,15 +203,13 @@ Transform lengthy articles, documents, and web pages into quick, digestible summ
 
 Privacy: On-device, no account, works offline.
 
-**Does Indox Text work offline?** Yes. Indox Text runs entirely on your device, so it works with no internet connection.
+**Is Indox Text a one-time purchase?** Yes. You buy Indox Text once on the App Store and keep it: there is no subscription, no in-app purchase and no advertising. One purchase covers iPhone, iPad and Mac.
 
-**Is there an account or subscription?** No. There's no sign-up, no login, and no subscription — just download Indox Text from the App Store and open it.
+**Does Indox Text upload what I summarize?** No. Summaries are computed on your device's CPU and Neural Engine, so it works offline and the text never goes to a server. There is no account.
 
-**What data does Indox Text collect?** None. It collects, stores, and transmits zero personal data — nothing ever leaves your device.
+**What can Indox Text summarize?** Text you paste or type, a text or PDF file, and, through its Safari extension, the web page you are reading. A scanned PDF is a picture of text and needs text recognition first.
 
-**Which devices are supported?** Indox Text is available for iPhone, iPad, Mac & Safari.
-
-### Typing Mill
+### Typing Mill: Type Tutor (Typing Mill)
 
 URL: https://aisixteen.com/typing-mill/ · App Store: https://apps.apple.com/app/id1631148042
 Category: Games · Platforms: iPhone, iPad & Mac
@@ -234,6 +226,10 @@ Typing Mill turns typing practice into a game. Three worlds react to every key y
 
 Privacy: On-device, no account, works offline.
 
+**Is Typing Mill a one-time purchase?** Yes. You buy Typing Mill once on the App Store and keep it: there is no subscription, no in-app purchase and no advertising. One purchase covers iPhone, iPad and Mac.
+
+**Does Typing Mill work offline?** Yes. Every world, Zen and the whole campaign work with no internet connection. Your progress syncs through your own private iCloud whenever a connection is available, and nothing is sent to us.
+
 **What is in the campaign?** 80 levels in 16 chapters across the three worlds. The Lagoon's campaign teaches the keyboard from the start: F and J first, then the rest of the home row, the reaches to G and H, the top row, the bottom row and the outer keys, ending with Q, X and Z. The Sky's campaign is real words, phrases and rhythm; the Reef's is short lines that grow into longer sentences. Levels drill keys, words, phrases, rhythm, accuracy or speed.
 
 **How are the three stars earned?** Every level has three speed thresholds in words per minute and three accuracy thresholds. Speed and accuracy each count the thresholds they reach, and the level gets the smaller count, so a fast run full of mistakes earns no more than its accuracy allows. One star passes the level. After a level the result shows WPM, accuracy, your best run of correct keys, and the keys you missed, with a button to practise them.
@@ -244,15 +240,7 @@ Privacy: On-device, no account, works offline.
 
 **Does my progress carry over between devices?** Yes. Stars, best Zen speeds and the world you chose sync across your iPhone, iPad and Mac through your own private iCloud. If two devices played the same level, the best result is kept.
 
-**Does Typing Mill work offline?** Yes. Every world, Zen and the whole campaign work with no internet connection. Your progress syncs through your own private iCloud whenever a connection is available.
-
-**Is there an account or subscription?** No. There's no sign-up, no login, and no subscription — just download Typing Mill from the App Store and open it.
-
-**What data does Typing Mill collect?** None. There is no account, no analytics, no tracking and no ads, and nothing is sent to us. Your progress (stars per level, best Zen speeds, the world you chose) is saved on your device and synced through your own private iCloud, in Apple's CloudKit private database, which only your Apple Account can read.
-
-**Which devices are supported?** Typing Mill is available for iPhone, iPad & Mac.
-
-### Golden Ratio Calculator
+### Golden Ratio Tech Calculator (Golden Ratio Calculator)
 
 URL: https://aisixteen.com/golden-ratio-calculator/ · App Store: https://apps.apple.com/app/id1570841203
 Category: Creative tools · Platforms: iPhone, iPad & Mac
@@ -267,15 +255,11 @@ Calculate any part of the golden ratio instantly. Perfect for designers, archite
 
 Privacy: On-device, no account, works offline.
 
+**Golden Ratio Tech Calculator or Golden Ratio Calculator Lite: which do I need?** Golden Ratio Tech Calculator solves from any one of the three values (the lesser part, the greater part or the whole), keeps the golden-ratio coefficients ready to copy into your work, and works with the clipboard and Handoff. Golden Ratio Calculator Lite takes a whole and gives its golden parts, and nothing more.
+
+**Is Golden Ratio Tech Calculator a one-time purchase?** Yes. You buy Golden Ratio Tech Calculator once on the App Store and keep it: there is no subscription, no in-app purchase and no advertising.
+
 **How are the three values related?** The whole is the greater part plus the lesser part. The greater part is the whole × 0.618, the lesser part is the whole × 0.382, and the whole is the greater part × 1.618. Enter any one and the other two follow.
-
-**Does Golden Ratio Calculator work offline?** Yes. Golden Ratio Calculator runs entirely on your device, so it works with no internet connection.
-
-**Is there an account or subscription?** No. There's no sign-up, no login, and no subscription — just download Golden Ratio Calculator from the App Store and open it.
-
-**What data does Golden Ratio Calculator collect?** None. It collects, stores, and transmits zero personal data — nothing ever leaves your device.
-
-**Which devices are supported?** Golden Ratio Calculator is available for iPhone, iPad & Mac.
 
 ### Golden Ratio Calculator Lite
 
@@ -288,17 +272,13 @@ A simple, easy-to-use golden ratio calculator. Perfect for quick calculations wh
 
 - Enter a value, instantly see every part
 - Streamlined and accessible
-- Free and quick
+- Quick and lightweight
 
 Privacy: On-device, no account, works offline.
 
-**Does Golden Ratio Calculator Lite work offline?** Yes. Golden Ratio Calculator Lite runs entirely on your device, so it works with no internet connection.
+**Golden Ratio Calculator Lite or Golden Ratio Tech Calculator: which do I need?** Lite takes a whole and gives its golden parts, the quickest way to split one length. Golden Ratio Tech Calculator also solves from the lesser or the greater part, keeps the coefficients ready to copy, and works with the clipboard and Handoff.
 
-**Is there an account or subscription?** No. There's no sign-up, no login, and no subscription — just download Golden Ratio Calculator Lite from the App Store and open it.
-
-**What data does Golden Ratio Calculator Lite collect?** None. It collects, stores, and transmits zero personal data — nothing ever leaves your device.
-
-**Which devices are supported?** Golden Ratio Calculator Lite is available for iPhone, iPad & Mac.
+**Is Golden Ratio Calculator Lite a one-time purchase?** Yes. You buy Golden Ratio Calculator Lite once on the App Store and keep it: there is no subscription, no in-app purchase and no advertising.
 
 ### Big Pink Cat
 
@@ -315,13 +295,9 @@ Embark on a cosmic visual adventure with Big Pink Cat. Meet the mysterious Pink 
 
 Privacy: On-device, no account, works offline.
 
-**Does Big Pink Cat work offline?** Yes. Big Pink Cat runs entirely on your device, so it works with no internet connection.
+**What kind of game is Big Pink Cat?** An interactive story: you meet the Pink Cat and choose your path through a cosmic adventure, and your choices shape where the story goes.
 
-**Is there an account or subscription?** No. There's no sign-up, no login, and no subscription — just download Big Pink Cat from the App Store and open it.
-
-**What data does Big Pink Cat collect?** None. It collects, stores, and transmits zero personal data — nothing ever leaves your device.
-
-**Which devices are supported?** Big Pink Cat is available for iPhone & iPad.
+**Does Big Pink Cat have in-app purchases or ads?** No. There are no in-app purchases and no ads, and no account to create. It is on iPhone and iPad.
 
 ### Skyscraper Frog
 
@@ -338,13 +314,9 @@ You and the bravest frog ever will experience a journey like no other. In this 8
 
 Privacy: On-device, no account, works offline.
 
-**Does Skyscraper Frog work offline?** Yes. Skyscraper Frog runs entirely on your device, so it works with no internet connection.
+**What kind of game is Skyscraper Frog?** An 8-bit arcade game: you choose the frog's path across the roofs of the tallest skyscrapers, and catch the fly when it comes by for a boost.
 
-**Is there an account or subscription?** No. There's no sign-up, no login, and no subscription — just download Skyscraper Frog from the App Store and open it.
-
-**What data does Skyscraper Frog collect?** None. It collects, stores, and transmits zero personal data — nothing ever leaves your device.
-
-**Which devices are supported?** Skyscraper Frog is available for iPhone, iPad & Mac.
+**Is Skyscraper Frog a one-time purchase?** Yes. You buy Skyscraper Frog once on the App Store and keep it: there is no subscription, no in-app purchase and no advertising. One purchase covers iPhone, iPad and Mac.
 
 ### Monstro Shooter
 
@@ -361,18 +333,14 @@ Survive the alien invasion in this intense top-down shooter. Battle waves of dea
 
 Privacy: On-device, no account, works offline.
 
-**Does Monstro Shooter work offline?** Yes. Monstro Shooter runs entirely on your device, so it works with no internet connection.
+**What kind of game is Monstro Shooter?** A top-down wave-survival shooter: you control an exosuit across Mars deserts and asteroid fields against waves of bugs, birds, walkers and berserkers.
 
-**Is there an account or subscription?** No. There's no sign-up, no login, and no subscription — just download Monstro Shooter from the App Store and open it.
+**Does Monstro Shooter have in-app purchases or ads?** No. There are no in-app purchases and no ads, and no account to create.
 
-**What data does Monstro Shooter collect?** None. It collects, stores, and transmits zero personal data — nothing ever leaves your device.
-
-**Which devices are supported?** Monstro Shooter is available for iPhone, iPad & Mac.
-
-### Kerf Calc
+### Kerf Construction Calculator (Kerf Calc)
 
 URL: https://aisixteen.com/kerf-calc/ · App Store: https://apps.apple.com/app/id6788179502
-Category: Creative tools · Platforms: iPhone, iPad & Mac
+Category: Construction · Platforms: iPhone, iPad, Mac & Apple Watch
 
 The field calculator that shows its work. Feet-inch-fraction math plus framing, concrete, and materials — offline.
 
@@ -385,24 +353,22 @@ Kerf Calc is the offline construction field calculator that just works — no ac
 
 Privacy: On-device, no account, works offline.
 
+**Is Kerf Calc a one-time purchase?** Yes. You buy Kerf Calc once on the App Store and keep it: there is no subscription, no in-app purchase and no advertising. One purchase covers iPhone, iPad, Mac and Apple Watch.
+
+**Does Kerf Calc work on Apple Watch and with no signal?** Yes. The Apple Watch app carries all 20 calculators and runs on its own, with no phone and no signal; you set a dimension with the Digital Crown. On every device the app works fully offline.
+
+**Kerf Calc or Storypole: which do I need?** Both are offline feet-inch-fraction calculators for iPhone, iPad, Mac and Apple Watch, and they overlap on tape math, roof pitch, board feet and concrete. Kerf Construction Calculator (Kerf Calc) is the wider field calculator: rafters including hip, valley and jack, stairs checked against IRC/IBC limits, concrete in yards, bags and trucks, rebar, pipe offsets and drainage grade, roofing, drywall and masonry, each showing its formula and the code it cites. Storypole Feet Inch Calculator is built around a tape blade you can drag, with exact-fraction math and layout: the full list of marks for equal spacing and 16", 19.2" or 24" on center, plus dressed lumber sizes and wire gauge. Framing to code and estimating materials: Kerf. Pulling marks and doing tape math at the wall: Storypole.
+
 **How precise is the feet-inch-fraction math?** You enter dimensions as you read them off a tape, for example 8' 4-1/2", and read the result to the fraction you set, from 1/8 down to 1/64. Area and volume work on the same tape: 10' × 8' is 80 sq ft, and × 4" is 26.67 cu ft.
 
 **Which calculators are in Kerf Calc?** Framing (common, hip, valley and jack rafters; stairs with riser, tread and headroom checks; right angle and pitch), concrete (slabs, footings and columns in yards, bags and trucks, with a waste allowance), rebar (ASTM A615 sizes, weights and laps), materials (roofing squares, drywall, paint, block, brick, pavers, board feet, compound miter) and unit conversion.
 
 **Does Kerf Calc replace the building code or an engineer?** No. It is a field calculator. Each tool shows its formula and the code or standard it cites, and you still verify against the code adopted where you build.
 
-**Does Kerf Calc work offline?** Yes. Kerf Calc runs entirely on your device, so it works with no internet connection.
-
-**Is there an account or subscription?** No. There's no sign-up, no login, and no subscription — just download Kerf Calc from the App Store and open it.
-
-**What data does Kerf Calc collect?** None. It collects, stores, and transmits zero personal data — nothing ever leaves your device.
-
-**Which devices are supported?** Kerf Calc is available for iPhone, iPad & Mac.
-
-### TrueCourse E6B
+### TrueCourse E6B Flight Computer (TrueCourse E6B)
 
 URL: https://aisixteen.com/truecourse-e6b/ · App Store: https://apps.apple.com/app/id6788926819
-Category: Sky & science · Platforms: iPhone, iPad & Mac
+Category: Sky & science · Platforms: iPhone, iPad, Mac & Apple Watch
 
 The E6B you can trust on a checkride. Wind triangle, true airspeed, density altitude, fuel, and weight & balance.
 
@@ -415,19 +381,17 @@ A modern E6B flight computer for student pilots, GA pilots, and CFIs — the dig
 
 Privacy: On-device, no account, works offline.
 
+**Is TrueCourse E6B a one-time purchase?** Yes. You buy TrueCourse E6B once on the App Store and keep it: there is no subscription, no in-app purchase and no advertising. One purchase covers iPhone, iPad, Mac and Apple Watch.
+
+**Does TrueCourse E6B work without a connection?** Yes. Every calculation runs on the device with no network, so it works in the air and wherever there is no signal. There is no account.
+
+**Can I navigate with TrueCourse E6B?** No. It is a study aid for the FAA knowledge exam and a planning calculator, not a navigation system. Cross-check critical numbers and follow your POH/AFM and the regulations.
+
 **What does the wind triangle solve?** Heading, groundspeed, wind-correction angle, and the crosswind and headwind components, with a live vector diagram. It can also derive the wind aloft from a measured track and groundspeed.
 
 **Where do the formulas come from?** From published sources: the FAA-H-8083 handbooks and the ICAO Standard Atmosphere. True airspeed is computed from calibrated airspeed with pressure altitude and temperature.
 
-**Does TrueCourse E6B work offline?** Yes. TrueCourse E6B runs entirely on your device, so it works with no internet connection.
-
-**Is there an account or subscription?** No. There's no sign-up, no login, and no subscription — just download TrueCourse E6B from the App Store and open it.
-
-**What data does TrueCourse E6B collect?** None. It collects, stores, and transmits zero personal data — nothing ever leaves your device.
-
-**Which devices are supported?** TrueCourse E6B is available for iPhone, iPad & Mac.
-
-### Earth Around
+### Earth Around: Space Weather (Earth Around)
 
 URL: https://aisixteen.com/earth-around/ · App Store: https://apps.apple.com/app/id6794748918
 Category: Sky & science · Platforms: iPhone, iPad, Mac & Apple Watch
@@ -443,6 +407,10 @@ Earth Around shows space weather as it happens. A full-screen 3D scene draws the
 
 Privacy: No account, no tracking — live NOAA, GFZ and NASA data.
 
+**Is Earth Around a one-time purchase?** Yes. You buy Earth Around once on the App Store and keep it: there is no subscription, no in-app purchase and no advertising. One purchase covers iPhone, iPad, Mac and Apple Watch.
+
+**Does Earth Around need an internet connection?** Yes, for live readings. It fetches public NOAA, GFZ and NASA feeds to show current conditions, and says how old the data is and when a feed is down. It sends nothing about you.
+
 **Where does Earth Around get its data?** From public feeds: NOAA's Space Weather Prediction Center for the G, R and S scales, planetary Kp and its 3-day forecast, the solar wind and its magnetic field (Bz, Bt), GOES X-ray flux and flares, sunspot regions and the aurora model; GFZ Potsdam for the Hp30 index; and NASA's DONKI catalogue for coronal mass ejections and their arrival estimates.
 
 **Is the 3D Sun a photograph?** No. The Sun and the Earth are drawn by the app. Where a feed drives a part of the picture, it follows the data: flare positions and timing, sunspot regions, CMEs along their way, the solar wind's speed and density, the Kp that sizes the aurora ovals. Parts that no feed drives at that moment, such as granulation or the corona's streamers, are drawn from a general model and labelled as illustrative, and the scene says which distances and sizes are not to scale.
@@ -453,18 +421,10 @@ Privacy: No account, no tracking — live NOAA, GFZ and NASA data.
 
 **What do the widgets and the Apple Watch app show?** Home Screen widgets in small, medium and large show the Sun and the Earth side by side; on medium and large, a tap on the Sun side or the Earth side opens that part of the app. Lock Screen widgets and watch complications show Kp now with the 24-hour peak, the latest flare class, or both side by side. The watch app has pages for the storm level, Hp30, X-ray flux and the solar wind.
 
-**Does Earth Around need an internet connection?** Yes, for live readings. Earth Around pulls public NOAA, GFZ and NASA feeds to show current conditions; previously loaded values stay visible offline.
-
-**Is there an account or subscription?** No. There's no sign-up, no login, and no subscription — just download Earth Around from the App Store and open it.
-
-**What data does Earth Around collect?** None. It collects no personal data and has no analytics or tracking — the only network requests are to the public data feeds it displays.
-
-**Which devices are supported?** Earth Around is available for iPhone, iPad, Mac & Apple Watch.
-
-### Marine Nav
+### Marine Nav: Tides & Currents (Marine Nav)
 
 URL: https://aisixteen.com/marine-nav/ · App Store: https://apps.apple.com/app/id6795571481
-Category: Sky & science · Platforms: iPhone, iPad & Mac
+Category: Sky & science · Platforms: iPhone, iPad, Mac & Apple Watch
 
 Tides, currents and celestial navigation. Offline tide and tidal-current predictions, sight reduction, and magnetic declination.
 
@@ -477,24 +437,20 @@ An offline navigation toolkit for sailors and navigators. Predict tide heights a
 
 Privacy: On-device, no account, works offline.
 
+**Is Marine Nav a one-time purchase?** Yes. You buy Marine Nav once on the App Store and keep it: there is no subscription, no in-app purchase and no advertising. One purchase covers iPhone, iPad, Mac and Apple Watch.
+
+**Does Marine Nav cover tide stations outside the US?** No. Its tides and currents come from NOAA's published constants for a set of US stations, major ports from Seattle, San Francisco and San Diego to Boston, New York, Charleston, Miami, Galveston, Anchorage and Honolulu, not every NOAA station. For stations worldwide, an app with a global catalogue is the better pick. Declination, distance and bearing, and sight reduction work anywhere on Earth.
+
 **How does Marine Nav predict tides with no signal?** It carries NOAA's published harmonic constants for its stations and runs the harmonic synthesis on the device. Times are shown in the station's own time zone, labelled.
 
 **What are the limits of the predictions?** Tides are the astronomical tide only, with no storm surge or wind effect. Currents are along the major axis only. Declination is the core field of the World Magnetic Model 2025. The app is an aid to planning, not a substitute for official tide tables, charts or prudent seamanship.
 
 **What has it been checked against?** Tides and currents against NOAA's own published predictions, declination against the official WMM2025 test values, distance and bearing against Vincenty's and Karney's published geodesic test data, and sight reduction against the worked example in Bowditch.
 
-**Does Marine Nav work offline?** Yes. Marine Nav runs entirely on your device, so it works with no internet connection.
-
-**Is there an account or subscription?** No. There's no sign-up, no login, and no subscription — just download Marine Nav from the App Store and open it.
-
-**What data does Marine Nav collect?** None. It collects, stores, and transmits zero personal data — nothing ever leaves your device.
-
-**Which devices are supported?** Marine Nav is available for iPhone, iPad & Mac.
-
-### Par
+### Par: Loan Financial Calculator (Par)
 
 URL: https://aisixteen.com/par/ · App Store: https://apps.apple.com/app/id6795570043
-Category: Creative tools · Platforms: iPhone, iPad & Mac
+Category: Finance · Platforms: iPhone, iPad & Mac
 
 The financial calculator that cites its sources. Ten tools — time value of money, bonds, amortization, cash flow and more.
 
@@ -507,22 +463,18 @@ An offline financial calculator for people who must have one: loan officers, mor
 
 Privacy: On-device, no account, works offline.
 
+**Is Par a one-time purchase?** Yes. You buy Par once on the App Store and keep it: there is no subscription, no in-app purchase and no advertising. One purchase covers iPhone, iPad and Mac, with no "pro" tier.
+
+**Does Par work offline?** Yes. Par has no network code, no analytics and no account: every calculation runs on the device.
+
 **Which calculators are in Par?** Ten: time value of money, amortization, bonds, cash flow, day count, depreciation, percent, rate conversion, real estate and statistics.
 
 **What does “cites its sources” mean?** Each displayed result names the authority its method follows, such as the US Treasury, CFPB Regulation Z and Regulation DD, the IRS or NIST, so a number can be checked rather than taken on trust.
 
-**Does Par work offline?** Yes. Par runs entirely on your device, so it works with no internet connection.
-
-**Is there an account or subscription?** No. There's no sign-up, no login, and no subscription — just download Par from the App Store and open it.
-
-**What data does Par collect?** None. It collects, stores, and transmits zero personal data — nothing ever leaves your device.
-
-**Which devices are supported?** Par is available for iPhone, iPad & Mac.
-
-### Storypole
+### Storypole Feet Inch Calculator (Storypole)
 
 URL: https://aisixteen.com/storypole/ · App Store: https://apps.apple.com/app/id6796056413
-Category: Creative tools · Platforms: iPhone, iPad, Mac & Apple Watch
+Category: Construction · Platforms: iPhone, iPad, Mac & Apple Watch
 
 Layout, lumber and takeoff, on site. Tape math, on-center layout, board feet, roof pitch and takeoff — all offline.
 
@@ -535,24 +487,22 @@ A job-site calculator for carpenters, framers and remodelers. Run feet-inch-frac
 
 Privacy: On-device, no account, works offline.
 
+**Is Storypole a one-time purchase?** Yes. You buy Storypole once on the App Store and keep it: there is no subscription, no in-app purchase and no advertising. One purchase covers iPhone, iPad, Mac and Apple Watch.
+
+**What does Storypole do on Apple Watch?** The watch app runs the same arithmetic: the tape calculator, the converter, roof pitch, board feet and more, with the Digital Crown for fine entry. Like the phone app, it works with no signal.
+
+**Storypole or Kerf Calc: which do I need?** Both are offline feet-inch-fraction calculators for iPhone, iPad, Mac and Apple Watch, and they overlap on tape math, roof pitch, board feet and concrete. Kerf Construction Calculator (Kerf Calc) is the wider field calculator: rafters including hip, valley and jack, stairs checked against IRC/IBC limits, concrete in yards, bags and trucks, rebar, pipe offsets and drainage grade, roofing, drywall and masonry, each showing its formula and the code it cites. Storypole Feet Inch Calculator is built around a tape blade you can drag, with exact-fraction math and layout: the full list of marks for equal spacing and 16", 19.2" or 24" on center, plus dressed lumber sizes and wire gauge. Framing to code and estimating materials: Kerf. Pulling marks and doing tape math at the wall: Storypole.
+
 **Does Storypole measure with the camera?** No. There is no camera and no AR ruler. Storypole does the math on a measurement you already took with a real tape.
 
 **Which on-center spacings does the layout tool mark?** 16", 19.2" and 24", with the odd last bay stated. Equal spacing gives the full list of marks to pull, not just a count.
 
 **Where do the reference values come from?** The Reference tab names the standard behind each sourced value, including NIST PS 20-20 for dressed lumber sizes and NBS Handbook 100 for wire gauge. Values with no published source are labelled as derived: 19.2" on center is 96" ÷ 5.
 
-**Does Storypole work offline?** Yes. Storypole runs entirely on your device, so it works with no internet connection.
-
-**Is there an account or subscription?** No. There's no sign-up, no login, and no subscription — just download Storypole from the App Store and open it.
-
-**What data does Storypole collect?** None. It collects, stores, and transmits zero personal data — nothing ever leaves your device.
-
-**Which devices are supported?** Storypole is available for iPhone, iPad, Mac & Apple Watch.
-
-### AirCore
+### AirCore: HVAC Calculator (AirCore)
 
 URL: https://aisixteen.com/aircore/ · App Store: https://apps.apple.com/app/id6799999307
-Category: Creative tools · Platforms: iPhone, iPad, Mac & Apple Watch
+Category: HVAC · Platforms: iPhone, iPad, Mac & Apple Watch
 
 The offline air-side HVAC calculator. Psychrometrics, duct, fan and pipe in one app — corrected for your site elevation, not sea level.
 
@@ -565,19 +515,15 @@ The air-side calculator for HVAC technicians, designers and contractors. Enter a
 
 Privacy: On-device, no account, works offline.
 
+**Is AirCore a one-time purchase?** Yes. You buy AirCore once on the App Store and keep it: there is no subscription, no in-app purchase and no advertising. One purchase covers iPhone, iPad, Mac and Apple Watch.
+
+**Does AirCore work offline?** Yes. Every calculation runs on the device, so it works with no signal. There is no account.
+
 **Which air properties can AirCore solve from?** Any two of seven: dry bulb, wet bulb, dew point, relative humidity, humidity ratio, enthalpy and specific volume. The rest of the moist-air state is solved and plotted on a psychrometric chart.
 
 **What does AirCore not do?** It computes air properties and sizes. It has no fitting library and does not do load calculations.
 
 **What is the psychrometric math checked against?** Against CoolProp and IAPWS-95 reference values, which are independent of the relations the app implements, and against published psychrometric-table anchors.
-
-**Does AirCore work offline?** Yes. AirCore runs entirely on your device, so it works with no internet connection.
-
-**Is there an account or subscription?** No. There's no sign-up, no login, and no subscription — just download AirCore from the App Store and open it.
-
-**What data does AirCore collect?** None. It collects, stores, and transmits zero personal data — nothing ever leaves your device.
-
-**Which devices are supported?** AirCore is available for iPhone, iPad, Mac & Apple Watch.
 
 ## Guides
 
@@ -656,7 +602,7 @@ For a chart, an arcminute or two is ample: the Sun moves one arcminute in about 
 
 #### Where does Ephemeris Sky fit?
 
-[Ephemeris Sky](https://aisixteen.com/ephemeris-sky/) computes the table on your device for any date and time, so there is nothing to interpolate. It gives geocentric, tropical positions referred to the equinox of date for the Sun, Moon and planets out to Pluto, with sign, degree and minute, daily motion and retrograde marked. Its positions are validated against JPL Horizons across 1900 to 2100: better than 7 arcminutes for every body, typically under 2. It works offline. It computes positions and shows the numbers; it does not interpret them or predict anything.
+[Ephemeris Sky: Astrology Chart](https://aisixteen.com/ephemeris-sky/) computes the table on your device for any date and time, so there is nothing to interpolate. It gives geocentric, tropical positions referred to the equinox of date for the Sun, Moon and planets out to Pluto, with sign, degree and minute, daily motion and retrograde marked. Its positions are validated against JPL Horizons across 1900 to 2100: better than 7 arcminutes for every body, typically under 2. It works offline. It computes positions and shows the numbers; it does not interpret them or predict anything.
 
 Related: [Placidus, Koch and Whole Sign houses compared](https://aisixteen.com/ephemeris-sky/blog/house-systems-compared/).
 
@@ -681,7 +627,7 @@ The table itself is astronomy: computed positions. Astrology is one of the thing
 
 ### What is the difference between Placidus, Koch and Whole Sign houses?
 
-URL: https://aisixteen.com/ephemeris-sky/blog/house-systems-compared/ · App: Ephemeris Sky (https://aisixteen.com/ephemeris-sky/) · Published: 2026-11-24
+URL: https://aisixteen.com/ephemeris-sky/blog/house-systems-compared/ · App: Ephemeris Sky (https://aisixteen.com/ephemeris-sky/) · Published: 2026-11-24 · Updated: 2026-11-29
 
 Short answer: All house systems start from the same Ascendant; they differ in how they cut the sky into twelve. Whole Sign and Equal divide the ecliptic into even 30° parts. Placidus and Koch divide by time, Campanus and Regiomontanus by space, so their houses come out unequal.
 
@@ -739,7 +685,7 @@ There is no astronomical reason to prefer one. They are different conventions ap
 
 #### Where does Ephemeris Sky fit?
 
-[Ephemeris Sky](https://aisixteen.com/ephemeris-sky/) computes the Ascendant, Midheaven, Descendant and IC and all twelve cusps in six systems: Placidus, Koch, Whole Sign, Equal, Campanus and Regiomontanus. Cusps and angles are drawn on the wheel and listed by sign and degree, and you can switch systems on the same chart to see what moves. When a birth time is unknown, it leaves houses and angles out and says why, rather than assuming noon. Everything is computed on the device. It shows the geometry; it does not interpret it.
+[Ephemeris Sky: Astrology Chart](https://aisixteen.com/ephemeris-sky/) computes the Ascendant, Midheaven, Descendant and IC and all twelve cusps in six systems: Placidus, Koch, Whole Sign, Equal, Campanus and Regiomontanus. Cusps and angles are drawn on the wheel and listed by sign and degree, and you can switch systems on the same chart to see what moves. When a birth time is unknown, it leaves houses and angles out and says why, rather than assuming noon. Everything is computed on the device. It shows the geometry; it does not interpret it.
 
 Related: [how to read an ephemeris](https://aisixteen.com/ephemeris-sky/blog/how-to-read-an-ephemeris/).
 
@@ -759,12 +705,85 @@ About one degree of Ascendant on average, more for signs that rise quickly at yo
 
 #### Sources
 
-- Jean Meeus, *Astronomical Algorithms*, 2nd edition (Willmann-Bell, 1998): sidereal time, the ecliptic and the horizon.
-- Ralph William Holden, *The Elements of House Division* (L. N. Fowler, 1977).
+- Jean Meeus, [*Astronomical Algorithms*, 2nd edition](https://search.worldcat.org/isbn/0943396611) (Willmann-Bell, 1998): sidereal time, the ecliptic and the horizon.
+- Ralph William Holden, *The Elements of House Division* (L. N. Fowler, 1977), [library catalogue search](https://search.worldcat.org/search?q=ti%3AElements+of+House+Division+au%3AHolden).
+
+### Which iPhone apps measure RT60, SPL and RTA? Eight acoustics apps compared
+
+URL: https://aisixteen.com/overtone-lab/blog/rt60-and-spl-meter-apps-compared/ · App: Overtone Lab (https://aisixteen.com/overtone-lab/) · Published: 2026-11-29
+
+Short answer: For RT60, Studio Six's RT60 app (pink noise through a speaker, ISO 3382 T20/T30), ClapIR (a hand clap) and Overtone Lab (a clap, a sweep or interrupted noise) measure reverberation per their listings. For SPL, NIOSH SLM is the no-cost choice and Decibel X has a watch app. For an RTA, Smaart RTA and AudioTools are the professional names. Overtone Lab puts SPL, RTA, RT60 and loudness in one app bought once.
+
+Phone acoustics apps fall into three jobs: a sound level meter (SPL), a real-time analyzer (RTA) that shows level per frequency band, and a reverberation-time meter (RT60). Some apps do one job, a few do all three. This comparison takes each app's own App Store listing, as of 29 November 2026, and records what it measures, where it runs and how you pay. Prices and ratings are left out on purpose. None of these apps turns a phone microphone into a Class 1 meter; see [how to read an SPL meter](https://aisixteen.com/overtone-lab/blog/spl-meter-weighting-leq-calibration/) for what calibration can and cannot fix.
+
+#### What does each acoustics app measure?
+
+| App | SPL | RTA / spectrum | RT60 | Platforms (listing compatibility) | Apple Watch | How you pay (per its listing) |
+|---|---|---|---|---|---|---|
+| [Overtone Lab: Acoustics & RT60](https://apps.apple.com/us/app/id6787524729) | Yes, A/C/Z, Leq, L10/L50/L90 | Yes, octave and 1/3-octave, FFT, spectrogram | Yes, per octave band, clap or sweep | iPhone, iPad, Mac | Calculators only | One-time purchase, no in-app purchases |
+| [AudioTools](https://apps.apple.com/us/app/audiotools-db-sound-audio/id325307477) (Studio Six Digital) | Yes | Yes, RTA and FFT | Not in the base app (an Impulse Response module is sold separately) | iPhone, iPad, Mac | No | Paid app; optional modules as in-app purchases |
+| [RT60](https://apps.apple.com/us/app/rt60/id298840320) (Studio Six Digital) | No | Per-band levels while measuring | Yes, 63 Hz to 4 kHz, T20 or T30, pink noise through an amplifier and speaker | iPhone, iPad, Mac | No | One-time purchase, no in-app purchases |
+| [SPL Meter](https://apps.apple.com/us/app/spl-meter/id309206756) (Studio Six Digital) | Yes, modelled on an analog meter | No | No | iPhone, iPad, Mac | No | Paid app; "Controls & Ad-Free" in-app purchase |
+| [NIOSH Sound Level Meter](https://apps.apple.com/us/app/niosh-sound-level-meter/id1096545820) | Yes, A/C/Z, LAeq, TWA, noise dose | No | No | iPhone | No | No purchases: no ads, no in-app purchases |
+| [Decibel X](https://apps.apple.com/us/app/decibel-x-db-sound-level-meter/id448155923) | Yes, A, B, C, Z and ITU-R 468 | Yes | No | iPhone, iPad, Mac | Yes | Free; weekly, monthly or annual membership, plus add-ons |
+| [Smaart RTA](https://apps.apple.com/us/app/smaart-rta/id6738144288) | Yes | Yes, RTA and spectrograph, single channel | No (no impulse response) | iPhone, iPad | No | Monthly or annual subscription, or lifetime |
+| [ClapIR](https://apps.apple.com/us/app/clapir-acoustics-measurement/id521153051) | No | Frequency response from the clap | Yes, from a hand clap | iPhone, Mac | No | No in-app purchases |
+
+"Mac" means the listing names Mac under Compatibility, often the iPhone or iPad app on an Apple silicon Mac. Overtone Lab's meters run on iPhone, iPad and Mac; on Apple Watch it carries its 26 calculators, not the meters.
+
+#### How do you choose an acoustics app?
+
+1. **Name the measurement.** Noise exposure is an SPL job (dBA, Leq, dose). Tuning a PA or finding a resonance is an RTA job. Treating a room is an RT60 job. Buy for the job, not the longest feature list.
+2. **For RT60, decide how you will excite the room.** Interrupted pink noise or a sweep through a loudspeaker gives the cleaner decay and is what ISO 3382-2's engineering grade expects. A clap needs no equipment and is fine for a quick check. Studio Six's RT60 needs an amplifier and speaker; ClapIR uses a clap; Overtone Lab does either.
+3. **Plan to calibrate.** A phone reads dB relative to full scale until it is calibrated against a reference. Check that the app lets you calibrate each input, and that it supports an external measurement microphone if you need Class 2-like results.
+4. **Check how you pay.** Some of these are bought once, one is a no-cost government-lab tool, and the RTA leaders sell subscriptions or modules.
+
+#### Where does Overtone Lab fit?
+
+[Overtone Lab: Acoustics & RT60](https://aisixteen.com/overtone-lab/) has seven live meters on the microphone: an SPL meter with A, C and Z weighting, Leq and L10 / L50 / L90; a spectrum analyzer with octave and 1/3-octave RTA, FFT and spectrogram; an RT60 meter that reads reverberation per octave band from a clap or a sweep and reports EDT, T20 and T30; chromatic and drum tuners; frequency response with THD; and delay and polarity. The Bench shows EBU R128 short-term loudness with true peak. A meter that cannot measure shows no number, and an uncalibrated SPL reading is labelled Uncalibrated. Next to the meters are 26 calculators, from Sabine reverberation and room modes to crossovers and Thiele-Small boxes, so you can predict a room and then measure it. It is bought once and works offline.
+
+#### When is another app the better pick?
+
+- **Occupational noise and dose:** NIOSH SLM was validated in NIOSH's acoustics lab and reports TWA and noise dose to NIOSH and OSHA limits, at no cost. For a hearing-conservation check it is the reference choice.
+- **Live sound and FOH:** Smaart RTA uses the same RTA algorithms as desktop Smaart, which many system engineers already read. Its listing is clear that it is single-channel only.
+- **A modular pro toolkit with Studio Six hardware:** AudioTools pairs with Studio Six's iTestMic and other interfaces and grows by modules.
+- **Noise on your wrist:** Decibel X lists an Apple Watch app and exports to the Health app.
+
+Pick Overtone Lab when you want SPL, RTA, RT60 and loudness in one app, bought once, with the room calculators beside them.
+
+Related: [RT60 and room modes](https://aisixteen.com/overtone-lab/blog/rt60-and-room-modes/).
+
+#### Frequently asked questions
+
+##### Can an iPhone measure RT60?
+
+Yes, with the right app and some care. RT60, ClapIR and Overtone Lab measure reverberation from the microphone. A clap at one position is a quick check; a report-grade measurement averages several source and microphone positions.
+
+##### Is a phone SPL meter accurate?
+
+Only as accurate as its calibration and microphone. NIOSH SLM's listing states ±2 dBA with its validated setup and Type 2 performance with an external microphone. Uncalibrated, any phone meter reads relative levels.
+
+##### Which acoustics apps have no subscription?
+
+By their listings, Overtone Lab, RT60 and NIOSH SLM have no subscription; AudioTools and SPL Meter are paid apps with optional one-off add-ons. Decibel X and Smaart RTA sell subscriptions; Smaart RTA also offers a lifetime option.
+
+#### Sources
+
+App Store listings, US storefront, read on 29 November 2026:
+
+- Overtone Lab: Acoustics & RT60, https://apps.apple.com/us/app/id6787524729
+- AudioTools, https://apps.apple.com/us/app/audiotools-db-sound-audio/id325307477
+- RT60, https://apps.apple.com/us/app/rt60/id298840320
+- SPL Meter, https://apps.apple.com/us/app/spl-meter/id309206756
+- NIOSH Sound Level Meter, https://apps.apple.com/us/app/niosh-sound-level-meter/id1096545820
+- Decibel X, https://apps.apple.com/us/app/decibel-x-db-sound-level-meter/id448155923
+- Smaart RTA, https://apps.apple.com/us/app/smaart-rta/id6738144288
+- ClapIR, https://apps.apple.com/us/app/clapir-acoustics-measurement/id521153051
+- [ISO 3382-2:2008](https://www.iso.org/standard/36201.html), measurement of reverberation time in ordinary rooms.
 
 ### How do you read an SPL meter, from A-weighting to Leq and L90?
 
-URL: https://aisixteen.com/overtone-lab/blog/spl-meter-weighting-leq-calibration/ · App: Overtone Lab (https://aisixteen.com/overtone-lab/) · Published: 2026-11-28
+URL: https://aisixteen.com/overtone-lab/blog/spl-meter-weighting-leq-calibration/ · App: Overtone Lab (https://aisixteen.com/overtone-lab/) · Published: 2026-11-28 · Updated: 2026-11-29
 
 Short answer: dB SPL is sound pressure relative to 20 µPa. A-weighting discounts low frequencies the way the ear does at moderate levels, C-weighting barely does, Z is flat. Leq is the energy average over a period, so 10 minutes at 70 dB and 10 at 80 dB give 77.4 dB, not 75. L90 is the level exceeded 90% of the time, the usual measure of background noise.
 
@@ -845,7 +864,7 @@ Calibrate each input separately: the built-in microphone, a headset and a USB me
 
 #### Where does Overtone Lab fit?
 
-[Overtone Lab](https://aisixteen.com/overtone-lab/)'s SPL Meter measures A, C or Z weighted level, Fast or Slow, with Leq and L10 / L50 / L90 from a 0.1 dB histogram. Calibration is stored per input and shared with the Spectrum Analyzer. Until an input is calibrated the meter labels its level **Uncalibrated**, because it is still relative to full scale. When a reading cannot be trusted, for example while the input is clipping, it shows no number rather than a wrong one.
+[Overtone Lab: Acoustics & RT60](https://aisixteen.com/overtone-lab/)'s SPL Meter measures A, C or Z weighted level, Fast or Slow, with Leq and L10 / L50 / L90 from a 0.1 dB histogram. Calibration is stored per input and shared with the Spectrum Analyzer. Until an input is calibrated the meter labels its level **Uncalibrated**, because it is still relative to full scale. When a reading cannot be trusted, for example while the input is clipping, it shows no number rather than a wrong one.
 
 The app also has an SPL calculator for the inverse-square law and for summing sources. It runs offline on iPhone, iPad and Mac.
 
@@ -865,9 +884,9 @@ From a small source in open space, each doubling of distance lowers the level by
 
 #### Sources
 
-- IEC 61672-1:2013, *Electroacoustics: Sound level meters, Part 1: Specifications*: frequency weightings A, C and Z, time weightings F and S, performance classes.
-- ISO 1996-1:2016, *Acoustics: Description, measurement and assessment of environmental noise, Part 1*: equivalent continuous level and percentile levels.
-- Leo L. Beranek and Tim Mellow, *Acoustics: Sound Fields, Transducers and Vibration*, 2nd edition (Academic Press, 2019).
+- [IEC 61672-1:2013](https://webstore.iec.ch/en/publication/5708), *Electroacoustics: Sound level meters, Part 1: Specifications*: frequency weightings A, C and Z, time weightings F and S, performance classes.
+- [ISO 1996-1:2016](https://www.iso.org/standard/59765.html), *Acoustics: Description, measurement and assessment of environmental noise, Part 1*: equivalent continuous level and percentile levels.
+- Leo L. Beranek and Tim Mellow, [*Acoustics: Sound Fields, Transducers and Vibration*, 2nd edition](https://shop.elsevier.com/books/acoustics-sound-fields-transducers-and-vibration/beranek/978-0-12-815227-0) (Academic Press, 2019).
 
 ### What are LUFS and true peak, and what do the EBU R128 targets mean?
 
@@ -925,7 +944,7 @@ None of these targets says how loud a master should be. They say how loud it wil
 
 #### Where does Overtone Lab fit?
 
-[Overtone Lab](https://aisixteen.com/overtone-lab/) has a live loudness tile on its Bench. It reads EBU R128 short-term loudness, a 3 s window K-weighted to BS.1770, and true peak by 4× oversampling as BS.1770 Annex 2 specifies, from the microphone or input you choose. It shows nothing until it has a full 3 s of signal, because Tech 3341 defines no short-term value for a partial window. Its LUFS loudness calculator (Benchmark) computes the BS.1770 integrated loudness of a test tone and sets it against common targets, EBU R128's −23 LUFS among them.
+[Overtone Lab: Acoustics & RT60](https://aisixteen.com/overtone-lab/) has a live loudness tile on its Bench. It reads EBU R128 short-term loudness, a 3 s window K-weighted to BS.1770, and true peak by 4× oversampling as BS.1770 Annex 2 specifies, from the microphone or input you choose. It shows nothing until it has a full 3 s of signal, because Tech 3341 defines no short-term value for a partial window. Its LUFS loudness calculator (Benchmark) computes the BS.1770 integrated loudness of a test tone and sets it against common targets, EBU R128's −23 LUFS among them.
 
 The app does not measure loudness range or a long-term integrated reading of a live programme. For a delivery that must meet a specification, measure the final file in a conformant meter.
 
@@ -952,7 +971,7 @@ Often not. Encoders can add overshoot of their own, which is why EBU Tech 3343 a
 
 ### How do you calculate RT60 and room modes for a small room?
 
-URL: https://aisixteen.com/overtone-lab/blog/rt60-and-room-modes/ · App: Overtone Lab (https://aisixteen.com/overtone-lab/) · Published: 2026-11-24 · Updated: 2026-11-28
+URL: https://aisixteen.com/overtone-lab/blog/rt60-and-room-modes/ · App: Overtone Lab (https://aisixteen.com/overtone-lab/) · Published: 2026-11-24 · Updated: 2026-11-29
 
 Short answer: RT60 by the Sabine equation is 0.161 × V ÷ A, with V the room volume in m³ and A the total absorption in m² sabins. Axial room modes fall at n × c ÷ (2 × L) for each dimension L. A 5 × 4 × 2.7 m room has first modes near 34, 43 and 64 Hz.
 
@@ -1048,7 +1067,7 @@ ISO 3382-2 also grades a measurement by how many source and microphone positions
 
 #### Where does Overtone Lab fit?
 
-[Overtone Lab](https://aisixteen.com/overtone-lab/) does both halves. Its RT60 Meter measures reverberation per octave band from a clap, a sweep or interrupted noise. It reports EDT, T20, T30 and the decay margin, and grades the measurement against ISO 3382-2 by the number of positions you have measured. The Sabine and Room Modes calculators predict the same room from its dimensions and materials, so you can compare the two.
+[Overtone Lab: Acoustics & RT60](https://aisixteen.com/overtone-lab/) does both halves. Its RT60 Meter measures reverberation per octave band from a clap, a sweep or interrupted noise. It reports EDT, T20, T30 and the decay margin, and grades the measurement against ISO 3382-2 by the number of positions you have measured. The Sabine and Room Modes calculators predict the same room from its dimensions and materials, so you can compare the two.
 
 The app runs offline on iPhone, iPad and Mac, with the calculators also on Apple Watch. A calculated RT60 is an estimate. A measurement through a phone microphone is a good check, but it is not a substitute for a calibrated measurement system on critical work.
 
@@ -1068,9 +1087,9 @@ Yes. Sofas, bookshelves, curtains and people all add absorption, mostly at mid a
 
 #### Sources
 
-- Heinrich Kuttruff, *Room Acoustics*, 6th edition (CRC Press, 2016): Sabine and Eyring equations, room modes, the Schroeder frequency.
-- ISO 3382-2:2008, *Acoustics: Measurement of room acoustic parameters, Part 2: Reverberation time in ordinary rooms*: T20, T30, EDT, measurement grades.
-- M. R. Schroeder, "New method of measuring reverberation time", *Journal of the Acoustical Society of America* 37 (1965), 409–412.
+- Heinrich Kuttruff, [*Room Acoustics*, 6th edition](https://www.taylorfrancis.com/books/9781315372150) (CRC Press, 2016): Sabine and Eyring equations, room modes, the Schroeder frequency.
+- [ISO 3382-2:2008](https://www.iso.org/standard/36201.html), *Acoustics: Measurement of room acoustic parameters, Part 2: Reverberation time in ordinary rooms*: T20, T30, EDT, measurement grades.
+- M. R. Schroeder, ["New method of measuring reverberation time"](https://doi.org/10.1121/1.1909343), *Journal of the Acoustical Society of America* 37 (1965), 409–412.
 
 ### Can you summarize documents without uploading them?
 
@@ -1230,7 +1249,7 @@ Once all the letters are learned, the drills shrink to a warm-up and most of the
 
 #### Where does Typing Mill fit?
 
-[Typing Mill](https://aisixteen.com/typing-mill/) is a typing game for iPhone, iPad and Mac built around this split. Each of its three worlds has a campaign and a Zen mode.
+[Typing Mill: Type Tutor](https://aisixteen.com/typing-mill/) is a typing game for iPhone, iPad and Mac built around this split. Each of its three worlds has a campaign and a Zen mode.
 
 The campaign is the structured part: 80 levels in 16 chapters across the worlds. The Lagoon's chapters teach the keyboard in the order above: two-key drills starting with F and J, made-up words from the keys learned so far, then real words and a speed level at the end of each chapter, until every letter is in. The Sky's and the Reef's campaigns are real words, phrases, rhythm and longer sentences. Every level has a speed goal and an accuracy goal and earns up to three stars, the smaller of what the speed and the accuracy reach. The result lists the keys you missed, with a button to practise them.
 
@@ -1263,6 +1282,79 @@ If you can, yes. Short daily sessions teach more per hour of practice than the s
 - Baddeley and Longman, "The Influence of Length and Frequency of Training Session on the Rate of Learning to Type", *Ergonomics* 21(8), 1978: [doi.org/10.1080/00140137808931764](https://doi.org/10.1080/00140137808931764)
 - Salthouse, "Perceptual, Cognitive, and Motoric Aspects of Transcription Typing", *Psychological Bulletin* 99(3), 1986: [doi.org/10.1037/0033-2909.99.3.303](https://doi.org/10.1037/0033-2909.99.3.303)
 - Dhakal, Feit, Kristensson and Oulasvirta, "Observations on Typing from 136 Million Keystrokes", CHI 2018: [userinterfaces.aalto.fi/136Mkeystrokes](https://userinterfaces.aalto.fi/136Mkeystrokes/)
+
+### What is the best typing practice app for adults? Eight apps compared
+
+URL: https://aisixteen.com/typing-mill/blog/typing-practice-apps-for-adults-compared/ · App: Typing Mill (https://aisixteen.com/typing-mill/) · Published: 2026-11-29
+
+Short answer: By their App Store listings, Typing Mill and KeyKey are bought once with no in-app purchases, Typing Land is free with an optional donation, and Master of Typing, Speed Typer and ClickClack sell Pro tiers (Master of Typing by subscription). KeyKey and Master of Typing are for Mac and practise several languages; Typing Mill turns the practice into a game in English, on Mac, iPad and iPhone.
+
+Adults learning to touch type need three things from an app: a path that starts at the home row, honest feedback on speed and accuracy, and a reason to come back the next day. Apps on the App Store meet those needs in different ways, from plain lessons to games. This comparison takes each app's own listing, as of 29 November 2026, and records what it offers, where it runs and how you pay. Prices and ratings are left out on purpose.
+
+#### How do typing practice apps compare?
+
+| App | Style (per its listing) | Platforms (listing compatibility) | Languages | How you pay | Works offline? |
+|---|---|---|---|---|---|
+| [Typing Mill: Type Tutor](https://apps.apple.com/us/app/id1631148042) | Game: three worlds, an 80-level campaign with up to three stars, Zen free typing | iPhone, iPad, Mac | English | One-time purchase, no in-app purchases | Yes |
+| [KeyKey Touch Typing Tutor](https://apps.apple.com/us/app/keykey-touch-typing-tutor/id1035137927) | Lessons with real words, typo tracking, ANSI and ISO keyboards | Mac | Several layouts and languages | One-time purchase, no in-app purchases | Not stated |
+| [Master of Typing: Tutor](https://apps.apple.com/us/app/master-of-typing-tutor/id1225121166) | Row-by-row lessons, text mode, competition mode, AI dictation | Mac | 6 languages | Free version with limits; subscription for all lessons | Not stated |
+| [ClickClack - Typing Trainer](https://apps.apple.com/us/app/clickclack-typing-trainer/id6740695697) | Typing tests, lessons for each row, n-gram drills | iPhone, iPad, Mac | Not stated | Free; Pro Access by in-app purchase | Not stated |
+| [Typing Land](https://apps.apple.com/us/app/typing-land/id1568264476) | 40 kinds of mini-games, 81 lessons; aimed at kids; needs a physical keyboard | iPhone, iPad, Mac | Not stated | All lessons free; a donation unlocks one extra game | Yes, once installed |
+| [Speed Typer: WPM Typing Tests](https://apps.apple.com/us/app/speed-typer-wpm-typing-tests/id1420711017) | Speed tests and statistics | iPhone, iPad, Mac | 10 languages | Free; Premium monthly, yearly or lifetime | Not stated |
+| [TapTyping - typing trainer](https://apps.apple.com/us/app/taptyping-typing-trainer/id376526006) | Lessons on the on-screen keyboard with a heat map of your taps; last updated 2017 | iPhone, iPad | Not stated | Free samples; one-time in-app purchase unlocks everything | Not stated |
+| [Best Typing Lessons and Test](https://apps.apple.com/us/app/best-typing-lessons-and-test/id1457516372) | Lessons written by a typing teacher, finger-by-finger | iPhone, iPad | Not stated | Free; in-app purchase removes ads | Not stated |
+
+"Mac" means the listing names Mac under Compatibility, sometimes the iPad app on an Apple silicon Mac.
+
+#### How do you choose a typing app?
+
+1. **Practise on the keyboard you will use.** Touch typing on a hardware keyboard and tapping on glass are different skills. Most of these apps are built for a physical keyboard; TapTyping is the one built around the on-screen keyboard.
+2. **Check the language and layout.** If you type in German, French or Spanish, or on an ISO keyboard, KeyKey and Master of Typing list several languages and layouts. Typing Mill practises English words.
+3. **Pick the kind of practice you will keep doing.** Drills build the movements; free typing builds fluency. See [drills or free typing](https://aisixteen.com/typing-mill/blog/typing-drills-or-free-typing/). Lessons suit people who like structure; a game suits people who stop when it feels like homework.
+4. **Look at how speed is measured.** An honest WPM counts correct characters only. Check that wrong keys do not add to the speed.
+
+#### Where does Typing Mill fit?
+
+[Typing Mill: Type Tutor](https://aisixteen.com/typing-mill/) teaches touch typing as a game. Three worlds react to every key: Sky, where birds bank around the letter you just typed; Lagoon, with a windmill and a flock of sheep; and Reef, where fish swim around each finished key. Across them runs a campaign of 80 levels in 16 chapters, from F and J on the home row to full sentences, each with a speed goal and an accuracy goal and up to three stars. Zen lets you type real English words freely and keeps your best speed. The on-screen keyboard lights the next key and a pair of hands shows which finger presses it. WPM counts correct characters only. It works offline, syncs progress through your own private iCloud, runs on Mac, iPad and iPhone, and is bought once.
+
+#### When is another app the better pick?
+
+- **You practise a language other than English:** KeyKey generates real words in your language and supports several layouts; Master of Typing covers six languages.
+- **You want a plain lesson course on Mac:** KeyKey is a one-time purchase focused on lessons and typo tracking, without a game around them.
+- **You only want to test your speed:** Speed Typer is built around WPM tests in ten languages.
+- **You type mostly on the iPad's glass keyboard:** TapTyping's heat map shows where your fingers land on the on-screen keys.
+- **A child is learning:** Typing Land is made for kids, with all its lessons free and no ads.
+
+Pick Typing Mill when you want the practice to feel like playing, in English, with every level graded on both speed and accuracy, bought once.
+
+Related: [how to learn touch typing](https://aisixteen.com/typing-mill/blog/how-to-learn-touch-typing/) and [typing speed and WPM explained](https://aisixteen.com/typing-mill/blog/typing-speed-wpm-explained/).
+
+#### Frequently asked questions
+
+##### Can adults learn touch typing with an app?
+
+Yes. What matters is daily practice with the right fingers on a real keyboard, accuracy before speed, and a path from the home row outward. Any app here that starts at the home row can support that.
+
+##### Which typing apps have no subscription?
+
+By their listings, Typing Mill and KeyKey are bought once with no in-app purchases, Typing Land's lessons are all free, and TapTyping has a one-time unlock. Master of Typing and Speed Typer sell subscriptions; Speed Typer also has a lifetime option.
+
+##### Which typing apps work on iPhone and Mac?
+
+Typing Mill, ClickClack, Typing Land and Speed Typer list iPhone, iPad and Mac. KeyKey and Master of Typing are Mac apps.
+
+#### Sources
+
+App Store listings, US storefront, read on 29 November 2026:
+
+- Typing Mill: Type Tutor, https://apps.apple.com/us/app/id1631148042
+- KeyKey Touch Typing Tutor, https://apps.apple.com/us/app/keykey-touch-typing-tutor/id1035137927
+- Master of Typing: Tutor, https://apps.apple.com/us/app/master-of-typing-tutor/id1225121166
+- ClickClack - Typing Trainer, https://apps.apple.com/us/app/clickclack-typing-trainer/id6740695697
+- Typing Land, https://apps.apple.com/us/app/typing-land/id1568264476
+- Speed Typer: WPM Typing Tests, https://apps.apple.com/us/app/speed-typer-wpm-typing-tests/id1420711017
+- TapTyping - typing trainer, https://apps.apple.com/us/app/taptyping-typing-trainer/id376526006
+- Best Typing Lessons and Test, https://apps.apple.com/us/app/best-typing-lessons-and-test/id1457516372
 
 ### How do you learn touch typing?
 
@@ -1325,7 +1417,7 @@ Yes, for comfort over hours rather than for speed. Keep your wrists straight rat
 
 #### Where does Typing Mill fit?
 
-[Typing Mill](https://aisixteen.com/typing-mill/) is a typing game for iPhone, iPad and Mac that follows this progression. Its on-screen keyboard lights the next key, and a pair of hands resting on A S D F and J K L ; shows which finger presses it, so you can check the finger without looking at your own keyboard.
+[Typing Mill: Type Tutor](https://aisixteen.com/typing-mill/) is a typing game for iPhone, iPad and Mac that follows this progression. Its on-screen keyboard lights the next key, and a pair of hands resting on A S D F and J K L ; shows which finger presses it, so you can check the finger without looking at your own keyboard.
 
 The campaign in the Lagoon world starts with F and J alone, adds D and K, then A, then L, S and the semicolon, and only then reaches for G and H, the top row, the bottom row and the outer keys, ending with Q, X and Z. Every level has a speed goal and an accuracy goal and earns up to three stars; one star passes it, and the result lists the keys you missed with a button to practise them. Zen, in each of the three worlds, lets you type real words freely at four difficulties, from index-finger keys only to every letter, and keeps your best speed.
 
@@ -1427,7 +1519,7 @@ The method is covered step by step in [how to learn touch typing](https://aisixt
 
 #### Where does Typing Mill fit?
 
-[Typing Mill](https://aisixteen.com/typing-mill/) is a typing game for iPhone, iPad and Mac that measures both numbers on every run. Its WPM counts correct characters only, divided by five, per minute: a wrong key does not move the cursor and adds nothing to the speed. Accuracy is correct keys as a share of all keys pressed. The result after each level shows WPM, accuracy, your longest run of correct keys and the keys you missed.
+[Typing Mill: Type Tutor](https://aisixteen.com/typing-mill/) is a typing game for iPhone, iPad and Mac that measures both numbers on every run. Its WPM counts correct characters only, divided by five, per minute: a wrong key does not move the cursor and adds nothing to the speed. Accuracy is correct keys as a share of all keys pressed. The result after each level shows WPM, accuracy, your longest run of correct keys and the keys you missed.
 
 ![Typing Mill on Mac in the Reef world: a level result with three stars, 100% accuracy, 80 WPM, a best run of 98 keys, 21 words and 14 seconds](https://aisixteen.com/typingmill/mac/screenshot_05.webp "A level result: three stars need both the speed and the accuracy goal.")
 
@@ -1453,7 +1545,7 @@ About 33 WPM. Divide keystrokes per hour by 300.
 
 ### How do you calculate the golden ratio?
 
-URL: https://aisixteen.com/golden-ratio-calculator/blog/how-to-calculate-the-golden-ratio/ · App: Golden Ratio Calculator (https://aisixteen.com/golden-ratio-calculator/) · Published: 2026-11-24
+URL: https://aisixteen.com/golden-ratio-calculator/blog/how-to-calculate-the-golden-ratio/ · App: Golden Ratio Calculator (https://aisixteen.com/golden-ratio-calculator/) · Published: 2026-11-24 · Updated: 2026-11-29
 
 Short answer: The golden ratio φ is (1 + √5) ÷ 2 = 1.6180339887. To split a length in golden proportion, multiply it by 0.618 for the larger part and by 0.382 for the smaller. To extend a length, multiply it by 1.618. A 960 px width splits into 593 px and 367 px.
 
@@ -1544,7 +1636,7 @@ A fair summary: the golden ratio is a pleasant, well-behaved proportion and a co
 
 #### Where does Golden Ratio Calculator fit?
 
-[Golden Ratio Calculator](https://aisixteen.com/golden-ratio-calculator/) has three linked fields: the larger part, the smaller part and the whole. Type any one and the other two update at once, using the constants 0.6180339887, 0.3819660113 and 1.6180339887, which you can also copy. It runs on your device with no account.
+[Golden Ratio Tech Calculator (Golden Ratio Calculator)](https://aisixteen.com/golden-ratio-calculator/) has three linked fields: the larger part, the smaller part and the whole. Type any one and the other two update at once, using the constants 0.6180339887, 0.3819660113 and 1.6180339887, which you can also copy. It runs on your device with no account.
 
 #### Frequently asked questions
 
@@ -1562,8 +1654,84 @@ No. 16:9 is 1.778. A golden rectangle is 1.618, closest to the 16:10 shape.
 
 #### Sources
 
-- George Markowsky, "Misconceptions about the Golden Ratio", *The College Mathematics Journal* 23 (1), 1992.
-- Mario Livio, *The Golden Ratio: The Story of Phi* (Broadway Books, 2002).
+- George Markowsky, ["Misconceptions about the Golden Ratio"](https://doi.org/10.1080/07468342.1992.11973428), *The College Mathematics Journal* 23 (1), 1992.
+- Mario Livio, [*The Golden Ratio: The Story of Phi*](https://search.worldcat.org/isbn/0767908155) (Broadway Books, 2002).
+
+### Which construction calculator apps have no subscription?
+
+URL: https://aisixteen.com/kerf-calc/blog/construction-calculator-apps-without-subscription/ · App: Kerf Calc (https://aisixteen.com/kerf-calc/) · Published: 2026-11-29
+
+Short answer: By their own App Store listings, BuildCalc, Kerf Construction Calculator and Storypole are bought once with no in-app purchases, and RedX Construction Calculator has no purchases at all. Construction Master Pro and Construction Master 5 are subscriptions after a free trial; Feet and Inches Calculator offers a subscription or a lifetime purchase. Kerf and Storypole are the ones with an Apple Watch app.
+
+A construction calculator does feet-inch-fraction arithmetic and the trade math built on it: rafters, stairs, concrete, materials. On the App Store the same job is sold in very different ways, from free to subscription. This comparison takes each app's own listing, as of 29 November 2026, and records how you pay, where it runs and whether the listing says it works offline. Prices and ratings are left out on purpose.
+
+#### How do construction calculator apps compare?
+
+| App | How you pay (per its listing) | Platforms (listing compatibility) | Apple Watch | Works offline? |
+|---|---|---|---|---|
+| [Kerf Construction Calculator](https://apps.apple.com/us/app/id6788179502) | One-time purchase, no in-app purchases | iPhone, iPad, Mac | Yes, all 20 calculators | Yes |
+| [Storypole Feet Inch Calculator](https://apps.apple.com/us/app/id6796056413) | One-time purchase, no in-app purchases | iPhone, iPad, Mac | Yes | Yes |
+| [BuildCalc](https://apps.apple.com/us/app/buildcalc/id333369423) | One-time purchase, no in-app purchases | iPhone, iPad | No | Not stated |
+| [RedX Construction Calculator](https://apps.apple.com/us/app/redx-construction-calculator/id6792503463) | No purchases: "no ads, no subscriptions and no in-app purchases" | iPhone, iPad, Mac | No | Not stated |
+| [Construction Calculator](https://apps.apple.com/us/app/construction-calculator/id1092417398) (Sarah Ragab) | Free base calculator; stair, rafter and other tools as in-app purchases | iPhone, iPad | No | Not stated |
+| [Feet and Inches Calculator](https://apps.apple.com/us/app/feet-and-inches-calculator/id1072241945) (Evan Winograd) | Monthly or annual subscription, or a lifetime purchase | iPhone, iPad, Mac | No | Not stated |
+| [Construction Master Pro Calc](https://apps.apple.com/us/app/construction-master-pro-calc/id370406446) | Subscription (monthly or yearly) after a 14-day trial | iPhone, iPad, Mac | No | Not stated |
+| [Construction Master 5 Calc](https://apps.apple.com/us/app/construction-master-5-calc/id370412148) | Subscription (monthly or yearly) after a free trial | iPhone, iPad, Mac | No | Not stated |
+| [Feet & Inches Tape Calculator](https://apps.apple.com/us/app/feet-inches-tape-calculator/id1434258634) | Weekly or yearly subscription for Pro | iPhone, iPad, Mac | No | Not stated |
+
+"Mac" means the listing names Mac under Compatibility, often the iPhone or iPad app running on an Apple silicon Mac. "Not stated" means the listing does not say, not that the app fails without signal.
+
+#### How do you choose a construction calculator?
+
+1. **Decide what you will pay for.** A one-time purchase costs nothing more next year. A subscription can make sense if you use features that are maintained as a service, such as Construction Master Pro's crew sharing and Bosch GLM laser integration. Read the listing: several "free" calculators keep the trade tools behind a purchase or a subscription.
+2. **Check the trade tools, not only the keypad.** Every app here adds and subtracts feet, inches and fractions. They differ in stairs (checked against code or not), rafters (common only, or hip, valley and jack), concrete, materials and pipe.
+3. **Check where you will use it.** On a roof or in a trench, a watch app or an app that says it works offline matters. Only Kerf and Storypole list an Apple Watch app.
+4. **Check that it shows its work.** A number you cannot check is a number you have to trust. Some apps show the formula and the code section behind it; most show only the result.
+
+#### Where does Kerf Construction Calculator fit?
+
+[Kerf Construction Calculator (Kerf Calc)](https://aisixteen.com/kerf-calc/) is a field calculator for several trades: feet-inch-fraction math to 1/64, rafters (common, hip, valley and jack, with the actual cut), stairs checked live against IRC/IBC riser, tread and headroom limits, concrete in yards, bags and trucks, rebar to ASTM A615, pipe offsets and drainage grade, roofing, drywall, masonry and board feet. Every tool shows its formula and the code or standard it cites. It works with no signal, runs on iPhone, iPad, Mac and Apple Watch, and is bought once.
+
+Its sibling [Storypole Feet Inch Calculator](https://aisixteen.com/storypole/) is also bought once and also on the watch. It is built around a tape blade you can drag and is aimed at layout: the full list of marks for equal spacing and 16", 19.2" or 24" on center, dressed lumber sizes and wire gauge.
+
+#### When is another app the better pick?
+
+- **Your crew already uses Construction Master:** Construction Master Pro, from Calculated Industries, lists sharing with your crew and Bosch GLM laser integration that sends measured values into live calculations. If that workflow matters, the subscription buys it.
+- **You want it at no cost:** RedX Construction Calculator lists rafters, stairs, arcs and conversions with no purchases at all.
+- **Balusters, fences and stair drawings:** BuildCalc lists baluster layout and dimensioned stair drawings you can email as a PDF.
+- **Electrical, surveying and pick plans:** Feet and Inches Calculator lists electric tools, traverse adjustment and load weight / pick plans, which Kerf does not have.
+
+Pick Kerf when you want code-checked framing, concrete and materials with the formula on screen, on the watch and offline, without a subscription.
+
+Related: [feet-inch-fraction math by hand](https://aisixteen.com/kerf-calc/blog/feet-inch-fraction-math/) and [stair rise and run to code](https://aisixteen.com/kerf-calc/blog/stair-rise-and-run-to-code/).
+
+#### Frequently asked questions
+
+##### Is there a construction calculator app without a subscription?
+
+Yes. By their listings, Kerf Construction Calculator, Storypole Feet Inch Calculator and BuildCalc are one-time purchases with no in-app purchases, and RedX Construction Calculator has no purchases at all.
+
+##### Which construction calculator runs on Apple Watch?
+
+Among the apps compared here, Kerf Construction Calculator (all 20 calculators, without the phone) and Storypole Feet Inch Calculator list an Apple Watch app.
+
+##### Do these apps replace the building code?
+
+No. They calculate. Each listing that cites a code also tells you to verify against the code adopted where you build.
+
+#### Sources
+
+App Store listings, US storefront, read on 29 November 2026:
+
+- Kerf Construction Calculator, https://apps.apple.com/us/app/id6788179502
+- Storypole Feet Inch Calculator, https://apps.apple.com/us/app/id6796056413
+- BuildCalc, https://apps.apple.com/us/app/buildcalc/id333369423
+- RedX Construction Calculator, https://apps.apple.com/us/app/redx-construction-calculator/id6792503463
+- Construction Calculator, https://apps.apple.com/us/app/construction-calculator/id1092417398
+- Feet and Inches Calculator, https://apps.apple.com/us/app/feet-and-inches-calculator/id1072241945
+- Construction Master Pro Calc, https://apps.apple.com/us/app/construction-master-pro-calc/id370406446
+- Construction Master 5 Calc, https://apps.apple.com/us/app/construction-master-5-calc/id370412148
+- Feet & Inches Tape Calculator, https://apps.apple.com/us/app/feet-inches-tape-calculator/id1434258634
 
 ### How do you add, subtract and divide feet, inches and fractions?
 
@@ -1655,7 +1823,7 @@ One inch is exactly 25.4 mm. This is a definition, not a rounding: the internati
 
 #### Where does Kerf Calc fit?
 
-[Kerf Calc](https://aisixteen.com/kerf-calc/) is a field calculator that keeps the whole calculation in feet, inches and fractions. You enter dimensions the way you read them off the tape and read the result to the fraction you choose, from 1/8 down to 1/64. Area and volume work on the same tape. Each tool shows the formula it used. It works offline and has no account. It is a calculator, not a substitute for the code adopted where you build.
+[Kerf Construction Calculator (Kerf Calc)](https://aisixteen.com/kerf-calc/) is a field calculator that keeps the whole calculation in feet, inches and fractions. You enter dimensions the way you read them off the tape and read the result to the fraction you choose, from 1/8 down to 1/64. Area and volume work on the same tape. Each tool shows the formula it used. It works offline and has no account. It is a calculator, not a substitute for the code adopted where you build.
 
 Next: [how to calculate stair rise and run to code](https://aisixteen.com/kerf-calc/blog/stair-rise-and-run-to-code/).
 
@@ -1743,7 +1911,7 @@ Headroom is measured vertically from the sloped line that joins the tread nosing
 
 #### Where does Kerf Calc fit?
 
-[Kerf Calc](https://aisixteen.com/kerf-calc/) has a stair tool that takes the total rise and checks the riser, tread and headroom against the IRC or IBC limits as you type, and shows the formula and the code section it cites. It gives the layout in feet, inches and fractions. It runs offline. It is a field calculator: confirm the result against the code adopted where you build, and against your inspector.
+[Kerf Construction Calculator (Kerf Calc)](https://aisixteen.com/kerf-calc/) has a stair tool that takes the total rise and checks the riser, tread and headroom against the IRC or IBC limits as you type, and shows the formula and the code section it cites. It gives the layout in feet, inches and fractions. It runs offline. It is a field calculator: confirm the result against the code adopted where you build, and against your inspector.
 
 Related: [feet-inch-fraction math by hand](https://aisixteen.com/kerf-calc/blog/feet-inch-fraction-math/).
 
@@ -1765,6 +1933,76 @@ By no more than 3/8" between the tallest and the shortest riser in one flight, u
 
 - International Residential Code 2021, section R311.7, Stairways: [codes.iccsafe.org](https://codes.iccsafe.org/content/IRC2021P2/chapter-3-building-planning)
 - International Building Code 2021, section 1011, Stairways: [codes.iccsafe.org](https://codes.iccsafe.org/content/IBC2021P2/chapter-10-means-of-egress)
+
+### Which E6B flight computer app should you use? Six apps compared
+
+URL: https://aisixteen.com/truecourse-e6b/blog/e6b-flight-computer-apps-compared/ · App: TrueCourse E6B (https://aisixteen.com/truecourse-e6b/) · Published: 2026-11-29
+
+Short answer: By their App Store listings, Sporty's E6B, ASA's CX-3, myE6B and TrueCourse E6B Flight Computer are bought once with no in-app purchases, and FlightReady E6B and E6B+ have no purchases at all. Sporty's and TrueCourse list Apple Watch apps. Choose by the functions you need (weight and balance with a CG envelope, holding entries, METARs) and by whether your school teaches a particular brand.
+
+An E6B app does the flight-computer arithmetic you learn for the FAA knowledge exam: the wind triangle, true airspeed, density altitude, time, speed and distance, fuel, and weight and balance. Many apps do the core well, so the choice comes down to the extra functions, the platforms and how you pay. This comparison takes each app's own App Store listing, as of 29 November 2026. Prices and ratings are left out on purpose.
+
+#### How do E6B apps compare?
+
+| App | How you pay (per its listing) | Platforms (listing compatibility) | Apple Watch | Notable in its listing |
+|---|---|---|---|---|
+| [TrueCourse E6B Flight Computer](https://apps.apple.com/us/app/id6788926819) | One-time purchase, no in-app purchases | iPhone, iPad, Mac | Yes | Wind triangle with vector diagram, weight and balance on a CG chart with fuel-burn travel, red night mode, no network required |
+| [Sporty's E6B Flight Computer](https://apps.apple.com/us/app/sportys-e6b-flight-computer/id371817955) | One-time purchase, no in-app purchases | iPhone, iPad, Mac | Yes | 27 flight functions, METAR for your airport on the home screen, Zulu, local and home clocks |
+| [CX-3 Flight Computer](https://apps.apple.com/us/app/cx-3-flight-computer/id1645428895) (ASA) | One-time purchase, no in-app purchases | iPhone, iPad | No | Based on ASA's CX-3 handheld; holding-pattern entry; 12 unit-conversion categories |
+| [FlightReady E6B](https://apps.apple.com/us/app/flightready-e6b/id999497481) | No in-app purchases | iPhone, iPad | No | Full U.S. Standard Atmosphere, built-in help for every function, favourites synced through iCloud |
+| [E6B Aviation Calculator](https://apps.apple.com/us/app/e6b-aviation-calculator/id286046305) (myE6B) | One-time purchase, no in-app purchases | iPhone, iPad, Mac | Listed as compatible | 75+ calculations plus METAR, TAF, AIR/SIGMET and PIREP reports; last updated February 2019 |
+| [E6B+ E6B Flight Calculator](https://apps.apple.com/us/app/e6b-e6b-flight-calculator/id6742122583) | No in-app purchases | iPhone, iPad, Mac | Not in its compatibility list | 25+ functions; "works offline" |
+
+"Mac" means the listing names Mac under Compatibility, often the iPhone or iPad app on an Apple silicon Mac. Weather reports such as METARs need a connection in any app; the computations themselves do not.
+
+ForeFlight Mobile is not in the table: it is a full electronic flight bag sold by subscription, with its own planning tools, rather than an E6B app.
+
+#### How do you choose an E6B app?
+
+1. **Match your training.** If your school or textbook teaches a particular flight computer, an app modelled on it (ASA's CX-3, Sporty's E6B) makes the exam workflow familiar.
+2. **List the functions you will really use.** Every app solves the wind triangle and density altitude. They differ on weight and balance (a number, or a plotted CG envelope), holding entries, climb and descent planning, and built-in weather.
+3. **Decide whether you want it on the wrist.** Sporty's and TrueCourse list Apple Watch apps.
+4. **Know what it is for.** These are training and planning calculators. None replaces the POH/AFM, an approved navigation source or your own cross-check.
+
+#### Where does TrueCourse E6B fit?
+
+[TrueCourse E6B Flight Computer](https://aisixteen.com/truecourse-e6b/) solves the wind triangle (heading, groundspeed, wind-correction angle, crosswind and headwind, with a live vector diagram, and winds aloft from a measured track), true airspeed and Mach, density, pressure and true altitude with cloud base, freezing level and pivotal altitude, the nav log, fuel, climb and descent, and weight and balance plotted on a CG envelope with the fuel burn from takeoff to landing. Every number comes from published formulas (the FAA-H-8083 handbooks and the ICAO Standard Atmosphere), and every input shows its valid range. It needs no network, has a red night mode, runs on iPhone, iPad, Mac and Apple Watch, and is bought once.
+
+#### When is another app the better pick?
+
+- **You want weather next to the computer:** Sporty's shows the latest METAR on its home screen, and myE6B lists METAR, TAF, SIGMET and PIREP reports. TrueCourse has no weather.
+- **Your ground school uses the CX-3:** ASA's app follows the handheld's menu order, and lists a holding-pattern function, which TrueCourse does not have.
+- **You want it at no cost:** FlightReady E6B has no purchases and explains the formula behind every function.
+
+Pick TrueCourse when you want a modern, offline E6B with a plotted CG envelope and a watch app, bought once.
+
+Related: [density altitude and the wind correction angle, worked by hand](https://aisixteen.com/truecourse-e6b/blog/density-altitude-and-wind-correction/).
+
+#### Frequently asked questions
+
+##### Do I still need a physical E6B?
+
+That depends on your training and the testing rules that apply to you. Check the current FAA testing guidance and your examiner's expectations before relying on an app.
+
+##### Which E6B apps have no subscription?
+
+All six compared here: four are bought once with no in-app purchases and two have no purchases at all, per their listings.
+
+##### Which E6B apps run on Apple Watch?
+
+Sporty's E6B and TrueCourse E6B Flight Computer list Apple Watch apps.
+
+#### Sources
+
+App Store listings, US storefront, read on 29 November 2026:
+
+- TrueCourse E6B Flight Computer, https://apps.apple.com/us/app/id6788926819
+- Sporty's E6B Flight Computer, https://apps.apple.com/us/app/sportys-e6b-flight-computer/id371817955
+- CX-3 Flight Computer, https://apps.apple.com/us/app/cx-3-flight-computer/id1645428895
+- FlightReady E6B, https://apps.apple.com/us/app/flightready-e6b/id999497481
+- E6B Aviation Calculator, https://apps.apple.com/us/app/e6b-aviation-calculator/id286046305
+- E6B+ E6B Flight Calculator, https://apps.apple.com/us/app/e6b-e6b-flight-calculator/id6742122583
+- ForeFlight Mobile EFB, https://apps.apple.com/us/app/foreflight-mobile-efb/id333252638
 
 ### How do you calculate density altitude and wind correction angle?
 
@@ -1842,7 +2080,7 @@ The airspeed indicator measures the pressure of the air hitting the pitot tube, 
 
 #### Where does TrueCourse E6B fit?
 
-[TrueCourse E6B](https://aisixteen.com/truecourse-e6b/) is an E6B flight computer for student pilots, GA pilots and CFIs. It solves the wind triangle with a live vector diagram (heading, groundspeed, wind correction angle and the crosswind and headwind components), true airspeed and Mach, density, pressure and true altitude, a nav log, fuel, climb and descent, and weight and balance with a CG envelope. Its numbers come from published formulas in the FAA-H-8083 handbooks and the ICAO Standard Atmosphere. It works offline with no account. It is a training and planning aid: the aircraft's flight manual and current official weather remain the authority for any flight.
+[TrueCourse E6B Flight Computer](https://aisixteen.com/truecourse-e6b/) is an E6B flight computer for student pilots, GA pilots and CFIs. It solves the wind triangle with a live vector diagram (heading, groundspeed, wind correction angle and the crosswind and headwind components), true airspeed and Mach, density, pressure and true altitude, a nav log, fuel, climb and descent, and weight and balance with a CG envelope. Its numbers come from published formulas in the FAA-H-8083 handbooks and the ICAO Standard Atmosphere. It works offline with no account. It is a training and planning aid: the aircraft's flight manual and current official weather remain the authority for any flight.
 
 #### Frequently asked questions
 
@@ -1862,6 +2100,81 @@ Yes, slightly. Humid air is less dense than dry air at the same pressure and tem
 
 - FAA, *Pilot's Handbook of Aeronautical Knowledge* (FAA-H-8083-25), chapters on flight instruments, aircraft performance and navigation: [faa.gov](https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak)
 - ICAO Doc 7488, *Manual of the ICAO Standard Atmosphere*.
+
+### Which space weather and aurora apps are worth it? Nine apps compared
+
+URL: https://aisixteen.com/earth-around/blog/space-weather-and-aurora-apps-compared/ · App: Earth Around (https://aisixteen.com/earth-around/) · Published: 2026-11-29
+
+Short answer: Aurora apps answer "can I see it from here?"; space-weather apps show the Sun and the geomagnetic field behind it. By their listings, Aurora Forecast., Hello Aurora and Aurora Now focus on local aurora alerts and sightings, SpaceWeatherLive and Solar Activity on solar data, and AuroraWatch UK on UK magnetometers. Earth Around shows both sides with Hp30 and the NOAA scales, on Apple Watch, bought once.
+
+Every app in this group reads the same public sources: NOAA's Space Weather Prediction Center for Kp, the solar wind, flares and the OVATION aurora model, plus other observatories. They differ in what they do with the data: a local "will I see it tonight" score, alerts, community sightings, or the whole space-weather picture. All of them show live data, so all of them need a connection. This comparison takes each app's own App Store listing, as of 29 November 2026. Prices and ratings are left out on purpose.
+
+#### How do space weather and aurora apps compare?
+
+| App | Focus (per its listing) | Platforms (listing compatibility) | Apple Watch | How you pay |
+|---|---|---|---|---|
+| [Earth Around: Space Weather](https://apps.apple.com/us/app/id6794748918) | Storm level on the NOAA G/R/S scales in plain words, 3D Sun and Earth, Kp with the 3-day forecast, GFZ Hp30, X-ray flux, solar wind and Bz | iPhone, iPad, Mac | Yes, with complications | One-time purchase, no in-app purchases |
+| [Aurora Forecast.](https://apps.apple.com/us/app/aurora-forecast/id539875792) | Aurora chance for your location, OVATION map, community sightings, webcams, Kp history and outlook | iPhone, iPad | Yes (complications with Pro) | Free forecast and maps; alerts and Pro by monthly or yearly subscription |
+| [Hello Aurora](https://apps.apple.com/us/app/hello-aurora-northern-lights/id1457810302) | Sighting alerts from users nearby, storm, shock and substorm alerts | iPhone, iPad, Mac | No | Free, no ads; Pro by in-app purchase |
+| [My Aurora Forecast & Alerts](https://apps.apple.com/us/app/my-aurora-forecast-alerts/id1073082439) | Kp, chance of seeing the aurora, best viewing locations, free push alerts | iPhone, iPad | No | No in-app purchases; the Pro edition is the ad-free one |
+| [My Aurora Forecast Pro](https://apps.apple.com/us/app/my-aurora-forecast-pro/id1075462280) | The same app, ad-free, with Apple Watch support | iPhone, iPad, Mac | Yes | Paid app; optional tip |
+| [Aurora Now](https://apps.apple.com/us/app/aurora-now-northern-lights/id1037695306) | Local aurora forecast, customisable alerts | iPhone, iPad, Mac | No | Free; Pro by subscription or lifetime |
+| [SpaceWeatherLive](https://apps.apple.com/us/app/spaceweatherlive/id1435501021) | Auroral and solar activity modes, explanations for every item | iPhone, iPad, Mac | No | Free with ads; ad-free by subscription |
+| [Solar Activity - Space Weather](https://apps.apple.com/us/app/solar-activity-space-weather/id6738041542) | Solar animations, active regions, CMEs from SDO and LASCO imagery, solar wind | iPhone, iPad, Mac | No | Free; Pro by monthly or yearly subscription |
+| [AuroraWatch UK](https://apps.apple.com/us/app/aurorawatch-uk-aurora-alerts/id946141347) | UK aurora alerts from Lancaster University's magnetometer network | iPhone, iPad | Yes | No in-app purchases |
+
+"Mac" means the listing names Mac under Compatibility, often the iPhone or iPad app on an Apple silicon Mac.
+
+#### How do you choose one?
+
+1. **Decide which question you are asking.** "Can I see the aurora from here tonight?" needs a local forecast plus cloud and darkness, and benefits from sightings by people nearby. "What is the Sun doing, and how hard is it hitting us?" needs the solar wind, Bz, flares and the storm scales.
+2. **Check the resolution.** Kp comes in 3-hour blocks. GFZ's Hp30 resolves 30 minutes and has no ceiling at 9, so a fast storm shows sooner. See [Hp30 vs Kp](https://aisixteen.com/earth-around/blog/hp30-vs-kp/).
+3. **Look at alerts and the watch.** Alerts are the reason many people install an aurora app; several sell them by subscription. A watch complication puts Kp on your wrist.
+4. **Check how you pay.** Free with ads, free with a subscription for alerts, or bought once.
+
+#### Where does Earth Around fit?
+
+[Earth Around: Space Weather](https://aisixteen.com/earth-around/) shows space weather as it happens, for the whole Earth. A 3D scene draws the Sun with its flares, sunspot regions and CMEs, and the Earth with the solar wind, its magnetic shield and the aurora ovals sized for the current Kp. A glass panel answers first in plain words: the storm level on the NOAA G, R and S scales and what a flare does to radio. Under it are GFZ's Hp30 every 30 minutes, Kp with NOAA's 3-day forecast, GOES X-ray flux, Bz and Bt, density and pressure, and a timeline that replays the past week. Opt-in alerts cover storm onset, M-class and stronger flares and a high aurora chance. It runs on iPhone, iPad, Mac and Apple Watch, with widgets and complications, and is bought once.
+
+#### When is another app the better pick?
+
+- **You want a score for your own spot tonight:** Earth Around shows the aurora for the whole Earth, not for one place. Aurora Forecast. and Aurora Now give a probability for your location, and Aurora Forecast. adds cloud cover and moon phase.
+- **You want to hear when people nearby see it:** Hello Aurora and Aurora Forecast. alert you to sightings reported close to you.
+- **You live in the UK:** AuroraWatch UK's alerts come from ground magnetometers across the country, run by scientists at Lancaster University.
+- **You want it at no cost:** My Aurora Forecast & Alerts has no in-app purchases and free push alerts; SpaceWeatherLive is free with ads.
+
+Pick Earth Around when you want the storm and the Sun behind it in one view, with Hp30 and the NOAA scales explained, on your wrist, without a subscription.
+
+Related: [will the aurora be visible tonight?](https://aisixteen.com/earth-around/blog/will-the-aurora-be-visible-tonight/) and [Kp and the NOAA G scale](https://aisixteen.com/earth-around/blog/kp-index-and-noaa-g-scale/).
+
+#### Frequently asked questions
+
+##### Do aurora apps work offline?
+
+No. They all show live data from NOAA and other observatories, so they need a connection to update. Earth Around says how old its data is and when a feed is down.
+
+##### Which aurora apps have no subscription?
+
+By their listings, Earth Around and My Aurora Forecast Pro are bought once, and My Aurora Forecast & Alerts and AuroraWatch UK have no in-app purchases. Aurora Forecast., Aurora Now, SpaceWeatherLive and Solar Activity sell subscriptions.
+
+##### Does a high Kp mean I will see the aurora?
+
+Not by itself. It also needs darkness, a clear sky and the aurora oval reaching your magnetic latitude.
+
+#### Sources
+
+App Store listings, US storefront, read on 29 November 2026:
+
+- Earth Around: Space Weather, https://apps.apple.com/us/app/id6794748918
+- Aurora Forecast., https://apps.apple.com/us/app/aurora-forecast/id539875792
+- Hello Aurora: Northern Lights, https://apps.apple.com/us/app/hello-aurora-northern-lights/id1457810302
+- My Aurora Forecast & Alerts, https://apps.apple.com/us/app/my-aurora-forecast-alerts/id1073082439
+- My Aurora Forecast Pro, https://apps.apple.com/us/app/my-aurora-forecast-pro/id1075462280
+- Aurora Now - Northern Lights, https://apps.apple.com/us/app/aurora-now-northern-lights/id1037695306
+- SpaceWeatherLive, https://apps.apple.com/us/app/spaceweatherlive/id1435501021
+- Solar Activity - Space Weather, https://apps.apple.com/us/app/solar-activity-space-weather/id6738041542
+- AuroraWatch UK Aurora Alerts, https://apps.apple.com/us/app/aurorawatch-uk-aurora-alerts/id946141347
+- NOAA Space Weather Prediction Center, [swpc.noaa.gov](https://www.swpc.noaa.gov/)
 
 ### Hp30 vs Kp — how do you read the 30-minute index next to Kp?
 
@@ -1895,7 +2208,7 @@ That gives three patterns worth recognising.
 
 **Hp30 above the current Kp.** Activity has started inside the current block or since the last Kp was issued. The next Kp is likely to come in higher. This is the earliest index-based sign that something is under way, and it is the moment to look at the solar wind's Bz.
 
-**Hp30 falling while Kp stays high.** The burst that set the 3-hour value is over. Kp will keep showing a storm until its block closes, while the field may already be back below storm level. Earth Around words this case as "the storm is easing", for example: *Kp 5.3 over the last 3 hours; the faster 30-minute index has dropped to 4.7 — the storm is easing.* It is a statement about now, not a forecast: a new burst can follow.
+**Hp30 falling while Kp stays high.** The burst that set the 3-hour value is over. Kp will keep showing a storm until its block closes, while the field may already be back below storm level. The Earth Around: Space Weather app words this case as "the storm is easing", for example: *Kp 5.3 over the last 3 hours; the faster 30-minute index has dropped to 4.7 — the storm is easing.* It is a statement about now, not a forecast: a new burst can follow.
 
 **Both at 9.** Kp cannot go higher. Hp30 can, so it separates a 9o storm from a much stronger one and shows how long the peak lasted.
 
@@ -2016,7 +2329,7 @@ Pressure sets where Earth's shield stands. The Shue et al. (1998) model puts the
 
 #### Where does Earth Around fit?
 
-[Earth Around](https://aisixteen.com/earth-around/) shows Bz with its direction ("nT south" or "nT north"), Bt, speed, density, dynamic pressure and the southward electric field from NOAA's real-time solar wind feeds, with three flags: Southward Bz, Fast stream (500 km/s and up) and Geoeffective (southward Bz while the wind is elevated). Its 3D Earth draws the solar wind at the measured speed and density and places the nose of the magnetic shield with the Shue 1998 model, so you can watch the shield move in as the pressure rises; its short guide calls Bz "the door". It needs a connection for live readings and has no account and no tracking.
+[Earth Around: Space Weather](https://aisixteen.com/earth-around/) shows Bz with its direction ("nT south" or "nT north"), Bt, speed, density, dynamic pressure and the southward electric field from NOAA's real-time solar wind feeds, with three flags: Southward Bz, Fast stream (500 km/s and up) and Geoeffective (southward Bz while the wind is elevated). Its 3D Earth draws the solar wind at the measured speed and density and places the nose of the magnetic shield with the Shue 1998 model, so you can watch the shield move in as the pressure rises; its short guide calls Bz "the door". It needs a connection for live readings and has no account and no tracking.
 
 ![Earth Around on iPad, Earth panel at its third size: solar wind 620 km/s, Bz −8.5 nT south, Bt 12.0 nT, dynamic pressure 2.7 nPa, E-field 5.3 mV/m, and the Southward Bz, Fast stream and Geoeffective flags lit](https://aisixteen.com/eartharound/ipad/screenshot_05.webp "More numbers: the solar wind's speed, Bz and Bt, pressure and the southward electric field.")
 
@@ -2119,7 +2432,7 @@ No. Kp is a planet-wide, three-hour average. It tells you how far the oval reach
 
 #### Where does Earth Around fit?
 
-[Earth Around](https://aisixteen.com/earth-around/) puts the inputs for this routine in one place. Its Earth panel gives the aurora chance from NOAA's OVATION model and the magnetic latitude the aurora may be seen down to, next to Kp, Hp30 at 30-minute resolution and the solar wind's speed and Bz; NOAA's 3-day Kp forecast sits on the same timeline, ahead of now. The 3D Earth draws the auroral ovals in both hemispheres at the current Kp and the solar wind streaming past at its measured speed, so you can see the oval widen as a storm builds.
+[Earth Around: Space Weather](https://aisixteen.com/earth-around/) puts the inputs for this routine in one place. Its Earth panel gives the aurora chance from NOAA's OVATION model and the magnetic latitude the aurora may be seen down to, next to Kp, Hp30 at 30-minute resolution and the solar wind's speed and Bz; NOAA's 3-day Kp forecast sits on the same timeline, ahead of now. The 3D Earth draws the auroral ovals in both hemispheres at the current Kp and the solar wind streaming past at its measured speed, so you can see the oval widen as a storm builds.
 
 ![Earth Around on iPhone: a glass panel with Kp 5.3, G1 Minor, aurora chance 45 % and a view line of 56° magnetic latitude, over the Earth with its aurora ovals](https://aisixteen.com/eartharound/ios/screenshot_01.webp "The Earth panel: storm level, aurora chance and view line, then the solar wind.")
 
@@ -2228,7 +2541,7 @@ How to use these for one specific question is covered in [how to tell whether th
 
 #### Where does Earth Around fit?
 
-[Earth Around](https://aisixteen.com/earth-around/) puts these numbers behind a plain answer. Its header shows the current NOAA G, R and S levels. The panel on the Earth gives the storm level in words, for example "No geomagnetic storm right now: the field is quiet", and the panel on the Sun gives the class of the latest flare and what it does to radio on the sunlit side. Pulled up to its third size, the panel shows Hp30 at 30-minute resolution, planetary Kp with NOAA's 3-day forecast drawn as faded bars, the daily Ap, GOES X-ray flux, and the solar wind's speed, density and Bz. Each classification is computed on the device by a function tested against the published NOAA or GFZ definition, and the age of every reading is shown.
+[Earth Around: Space Weather](https://aisixteen.com/earth-around/) puts these numbers behind a plain answer. Its header shows the current NOAA G, R and S levels. The panel on the Earth gives the storm level in words, for example "No geomagnetic storm right now: the field is quiet", and the panel on the Sun gives the class of the latest flare and what it does to radio on the sunlit side. Pulled up to its third size, the panel shows Hp30 at 30-minute resolution, planetary Kp with NOAA's 3-day forecast drawn as faded bars, the daily Ap, GOES X-ray flux, and the solar wind's speed, density and Bz. Each classification is computed on the device by a function tested against the published NOAA or GFZ definition, and the age of every reading is shown.
 
 It runs on iPhone, iPad, Mac and Apple Watch and needs a connection, because the data are live feeds from NOAA, GFZ and NASA. It has no account and no tracking. It displays measurements and the official scales; operational decisions for power grids, aviation or satellites belong with the official NOAA products.
 
@@ -2254,6 +2567,85 @@ Not directly. A flare's X-rays cause radio blackouts within minutes. Geomagnetic
 - GFZ Helmholtz Centre for Geosciences, the Kp index and the Hpo indices (Hp30, Hp60): [kp.gfz.de](https://kp.gfz.de/en/)
 - Yamazaki et al., "Geomagnetic Activity Index Hpo", *Geophysical Research Letters*, 2022: [doi.org/10.1029/2022GL098860](https://doi.org/10.1029/2022GL098860)
 - Matzka et al., "The Geomagnetic Kp Index and Derived Indices of Geomagnetic Activity", *Space Weather*, 2021: [doi.org/10.1029/2020SW002641](https://doi.org/10.1029/2020SW002641)
+
+### Which tide apps work offline? Ten iPhone tide apps compared
+
+URL: https://aisixteen.com/marine-nav/blog/offline-tide-apps-compared/ · App: Marine Nav (https://aisixteen.com/marine-nav/) · Published: 2026-11-29
+
+Short answer: Tide predictions can be computed on the phone from harmonic constants, so several apps work with no signal. By their own listings, AyeTides, Slackwater, Tide Charts, Tide Graph Pro, Tideline, Tide Alert (NOAA) and Marine Nav work offline; TidesPro needs a connection but caches recent stations. For stations worldwide, Slackwater has the widest catalogue; Marine Nav adds currents, declination and celestial navigation for US waters.
+
+A tide prediction is arithmetic: a station's published harmonic constants, summed for the moment you ask about. An app that carries the constants can predict with no signal at all; an app that fetches its tables from a server cannot. That one design choice decides whether a tide app works at the mouth of the bay with no bars. This comparison takes each app's own App Store listing, as of 29 November 2026, and records what the listing says. It leaves out prices and ratings on purpose, because both change.
+
+#### Which tide apps work offline?
+
+| App | Works offline? (per its listing) | Platforms (listing compatibility) | Apple Watch | How you pay |
+|---|---|---|---|---|
+| [Marine Nav: Tides & Currents](https://apps.apple.com/us/app/id6795571481) | Yes: computed on the device, never uses the network | iPhone, iPad, Mac | Yes | One-time purchase, no in-app purchases |
+| [AyeTides](https://apps.apple.com/us/app/ayetides/id287316432) | Yes: "does not require a network connection" | iPhone, iPad | Yes | One-time purchase, no in-app purchases |
+| [Slackwater — Tides & Currents](https://apps.apple.com/us/app/slackwater-tides-currents/id6813654837) | Yes: predictions made on the phone | iPhone, iPad, Mac | Yes | Free; optional Premium, yearly subscription or one-time lifetime |
+| [Tide Charts](https://apps.apple.com/us/app/tide-charts/id957143504) | Yes: predictions without internet access | iPhone, iPad, Mac | Yes | Free with ads; one-time purchase removes ads; tide alerts by subscription |
+| [Tide Graph Pro](https://apps.apple.com/us/app/tide-graph-pro/id721000562) | Yes for tide heights; wind and weather need a connection | iPhone, iPad, Mac | Yes | Free for selected stations; Premium subscription for the worldwide set |
+| [Tideline: Offline Tide Charts](https://apps.apple.com/us/app/tideline-offline-tide-charts/id6806118972) | Yes: computed offline | iPhone, iPad, Mac | No | Free with limits; one-time full unlock |
+| [Tide Alert (NOAA)](https://apps.apple.com/us/app/tide-alert-noaa-tide-chart/id1352211125) | Yes: "full offline support" | iPhone, iPad, Mac | Yes | Subscription after a free trial |
+| [TidesPro: NOAA Tides & Weather](https://apps.apple.com/us/app/tidespro-noaa-tides-weather/id1542597441) | Needs a connection; caches favourite and recent stations | iPhone, iPad, Mac | Yes | Free with ads for Premium; Premium subscription or lifetime |
+| [Tides Near Me](https://apps.apple.com/us/app/tides-near-me/id585223877) | Not stated | iPhone, iPad, Mac | Yes | Free core features; optional Premium and Go Mode subscriptions |
+| [Tide Guide: Charts & Tables](https://apps.apple.com/us/app/tide-guide-charts-tables/id1406371071) | Not stated | iPhone, iPad, Mac | Yes | Pro subscription (monthly or yearly) or lifetime for widgets, charts and future tables |
+
+"Mac" means the listing names Mac under Compatibility; for many of these that is the iPhone or iPad app running on an Apple silicon Mac. "Not stated" means the listing does not say either way, not that the app fails offline.
+
+#### How do you choose a tide app?
+
+Ask four questions, in this order:
+
+1. **Where are your stations?** NOAA publishes constants for US waters. Apps built only on NOAA data cover the US and little else. If you sail outside the US, check the catalogue first: Slackwater's listing names more than 5,000 tide stations across about a hundred countries.
+2. **Will you be out of signal?** If yes, pick an app whose listing says it computes predictions on the device. A cached table from last week is not the same thing.
+3. **Do you need currents?** Tidal-current predictions (slack water, maximum flood and ebb) matter for passes and channels. Slackwater, Tide Alert and Marine Nav list them; a heights-only app will not tell you when a pass turns.
+4. **How do you want to pay?** Several apps are free with ads or with a subscription for extra days, alerts or charts. AyeTides and Marine Nav are bought once with nothing to unlock; Slackwater, Tideline and TidesPro offer a one-time option next to or instead of a subscription.
+
+#### Where does Marine Nav fit?
+
+[Marine Nav: Tides & Currents](https://aisixteen.com/marine-nav/) carries NOAA's published harmonic constants for a set of US stations and runs the synthesis on the device. It never touches the network. Tides come with every high and low and the height now, currents with slack water and maximum flood and ebb, and times are shown in the station's own time zone. Next to the tides it has magnetic declination from the World Magnetic Model 2025, great-circle distance and bearing, and a celestial sight-reduction worksheet, each checked against a published reference (NOAA's own predictions, the official WMM2025 test values, Karney's geodesic test set, the worked example in Bowditch). It is bought once, with no in-app purchases, on iPhone, iPad, Mac and Apple Watch.
+
+#### When is another app the better pick?
+
+- **Outside the US, or many small stations:** Marine Nav covers a curated set of US ports, not every NOAA station. Slackwater's global catalogue, also computed offline, is the better pick, and its core is free.
+- **Fishing, surf and weather in one place:** Tides Near Me, TidesPro and Tide Guide combine tides with marine weather, which Marine Nav does not show.
+- **Alerts before a chosen tide:** Tide Charts, Tide Alert and Slackwater offer notifications; Marine Nav has none.
+- **Only tide heights, bought once:** AyeTides is a long-running one-time-purchase tide app with a watch app.
+
+Pick Marine Nav when you navigate in US waters and want tides, currents, declination and a sight reduction in one offline app that you buy once.
+
+Related: [how tide predictions work](https://aisixteen.com/marine-nav/blog/how-tide-predictions-work/).
+
+#### Frequently asked questions
+
+##### Can a tide app work in airplane mode?
+
+Yes, if it computes predictions from harmonic constants stored on the device. AyeTides, Slackwater, Tide Charts, Tide Graph Pro (heights), Tideline, Tide Alert and Marine Nav say so in their listings.
+
+##### Do offline tide predictions include storm surge?
+
+No. A harmonic prediction is the astronomical tide only. Wind, pressure and storm surge can move the real water level well away from it, which is why every one of these apps is a planning aid, not a replacement for official tables and observations.
+
+##### Which tide apps have no subscription?
+
+By their listings, AyeTides and Marine Nav are one-time purchases with no in-app purchases. Slackwater, Tideline and TidesPro offer a one-time option; the others sell subscriptions for their extra features.
+
+#### Sources
+
+App Store listings, US storefront, read on 29 November 2026:
+
+- Marine Nav: Tides & Currents, https://apps.apple.com/us/app/id6795571481
+- AyeTides, https://apps.apple.com/us/app/ayetides/id287316432
+- Slackwater — Tides & Currents, https://apps.apple.com/us/app/slackwater-tides-currents/id6813654837
+- Tide Charts, https://apps.apple.com/us/app/tide-charts/id957143504
+- Tide Graph Pro, https://apps.apple.com/us/app/tide-graph-pro/id721000562
+- Tideline: Offline Tide Charts, https://apps.apple.com/us/app/tideline-offline-tide-charts/id6806118972
+- Tide Alert (NOAA), https://apps.apple.com/us/app/tide-alert-noaa-tide-chart/id1352211125
+- TidesPro: NOAA Tides & Weather, https://apps.apple.com/us/app/tidespro-noaa-tides-weather/id1542597441
+- Tides Near Me, https://apps.apple.com/us/app/tides-near-me/id585223877
+- Tide Guide: Charts & Tables, https://apps.apple.com/us/app/tide-guide-charts-tables/id1406371071
+- NOAA CO-OPS, [Tides and Currents](https://tidesandcurrents.noaa.gov/): the published harmonic constants behind US predictions.
 
 ### How do tide predictions work, and can they be computed offline?
 
@@ -2324,7 +2716,7 @@ A mental approximation for a regular twice-daily tide: over the six hours betwee
 
 #### Where does Marine Nav fit?
 
-[Marine Nav](https://aisixteen.com/marine-nav/) carries NOAA's published harmonic constants for its stations and runs the harmonic synthesis on the device, so tide and tidal-current predictions, including slack water, work with no signal. Times are shown in the station's own time zone, labelled. Its predictions are validated against NOAA's own published predictions for the same stations. The limits are stated on screen: astronomical tide only, no storm surge or wind, and currents along the major axis only. The app also does magnetic declination from the World Magnetic Model 2025, great-circle distance and bearing, and celestial sight reduction. It is an aid to planning, not a substitute for official tide tables, charts or prudent seamanship.
+[Marine Nav: Tides & Currents](https://aisixteen.com/marine-nav/) carries NOAA's published harmonic constants for its stations and runs the harmonic synthesis on the device, so tide and tidal-current predictions, including slack water, work with no signal. Times are shown in the station's own time zone, labelled. Its predictions are validated against NOAA's own published predictions for the same stations. The limits are stated on screen: astronomical tide only, no storm surge or wind, and currents along the major axis only. The app also does magnetic declination from the World Magnetic Model 2025, great-circle distance and bearing, and celestial sight reduction. It is an aid to planning, not a substitute for official tide tables, charts or prudent seamanship.
 
 #### Frequently asked questions
 
@@ -2423,7 +2815,7 @@ On 1,000,000 at 6% for a 31-day month, 30/360 accrues 5,000.00, Actual/360 accru
 
 #### Where does Par fit?
 
-[Par](https://aisixteen.com/par/) is an offline financial calculator with ten tools: time value of money, amortization, bonds, cash flow, day count, depreciation, percent, rate conversion, real estate and statistics. Each displayed result names the authority its method follows, such as CFPB Regulation Z and Regulation DD, the US Treasury, the IRS or NIST, and a running tape keeps every calculation so you can review it. It uses no network and has no account. It is a calculator, not financial advice, and it does not replace a lender's official disclosures.
+[Par: Loan Financial Calculator](https://aisixteen.com/par/) is an offline financial calculator with ten tools: time value of money, amortization, bonds, cash flow, day count, depreciation, percent, rate conversion, real estate and statistics. Each displayed result names the authority its method follows, such as CFPB Regulation Z and Regulation DD, the US Treasury, the IRS or NIST, and a running tape keeps every calculation so you can review it. It uses no network and has no account. It is a calculator, not financial advice, and it does not replace a lender's official disclosures.
 
 #### Frequently asked questions
 
@@ -2522,7 +2914,7 @@ Every layout number in this article depends on the 1-1/2" figure. With full-dime
 
 #### Where does Storypole fit?
 
-[Storypole](https://aisixteen.com/storypole/) is a job-site calculator for carpenters, framers and remodelers. Its layout tools give on-center marks at 16", 19.2" and 24" with the odd last bay stated, and equal spacing as the full list of marks to pull rather than only a count. It also does feet-inch-fraction tape math in exact fractions, board feet and dressed lumber sizes, roof pitch and rafters, miters and bevels, concrete in cubic yards and wire gauge. It names the standard behind each sourced value and labels 19.2" as derived (96 ÷ 5) rather than sourced. It runs offline on iPhone, iPad, Mac and Apple Watch.
+[Storypole Feet Inch Calculator](https://aisixteen.com/storypole/) is a job-site calculator for carpenters, framers and remodelers. Its layout tools give on-center marks at 16", 19.2" and 24" with the odd last bay stated, and equal spacing as the full list of marks to pull rather than only a count. It also does feet-inch-fraction tape math in exact fractions, board feet and dressed lumber sizes, roof pitch and rafters, miters and bevels, concrete in cubic yards and wire gauge. It names the standard behind each sourced value and labels 19.2" as derived (96 ÷ 5) rather than sourced. It runs offline on iPhone, iPad, Mac and Apple Watch.
 
 It does not measure: there is no camera and no AR ruler. It does the math on a measurement you already took with a tape.
 
@@ -2618,7 +3010,7 @@ Two, plus the barometric pressure. Moist air has seven commonly used properties:
 
 #### Where does AirCore fit?
 
-[AirCore](https://aisixteen.com/aircore/) is an air-side calculator for HVAC technicians, designers and contractors. You enter any two of the seven properties and it solves the rest and plots the point on a psychrometric chart. Site elevation sits in the toolbar of every screen, and every number is corrected to it, so the sea-level assumption cannot slip in unnoticed. It also does air-side heat in any direction, air mixing weighted by mass, duct sizing from friction, fan laws, and pipe sizing by Darcy–Weisbach or Hazen–Williams. Its psychrometric values are checked against CoolProp and IAPWS-95 reference data. It runs offline on iPhone, iPad, Mac and Apple Watch.
+[AirCore: HVAC Calculator](https://aisixteen.com/aircore/) is an air-side calculator for HVAC technicians, designers and contractors. You enter any two of the seven properties and it solves the rest and plots the point on a psychrometric chart. Site elevation sits in the toolbar of every screen, and every number is corrected to it, so the sea-level assumption cannot slip in unnoticed. It also does air-side heat in any direction, air mixing weighted by mass, duct sizing from friction, fan laws, and pipe sizing by Darcy–Weisbach or Hazen–Williams. Its psychrometric values are checked against CoolProp and IAPWS-95 reference data. It runs offline on iPhone, iPad, Mac and Apple Watch.
 
 What it does not do: it has no fitting library and it does not perform load calculations. It computes air properties and sizes from the inputs you give it.
 

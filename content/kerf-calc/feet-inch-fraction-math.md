@@ -89,7 +89,7 @@ One inch is exactly 25.4 mm. This is a definition, not a rounding: the internati
 
 ## Where does Kerf Calc fit?
 
-[Kerf Calc](/kerf-calc/) is a field calculator that keeps the whole calculation in feet, inches and fractions. You enter dimensions the way you read them off the tape and read the result to the fraction you choose, from 1/8 down to 1/64. Area and volume work on the same tape. Each tool shows the formula it used. It works offline and has no account. It is a calculator, not a substitute for the code adopted where you build.
+[Kerf Construction Calculator (Kerf Calc)](/kerf-calc/) is a field calculator that keeps the whole calculation in feet, inches and fractions. You enter dimensions the way you read them off the tape and read the result to the fraction you choose, from 1/8 down to 1/64. Area and volume work on the same tape. Each tool shows the formula it used. It works offline and has no account. It is a calculator, not a substitute for the code adopted where you build.
 
 Next: [how to calculate stair rise and run to code](/kerf-calc/blog/stair-rise-and-run-to-code/).
 

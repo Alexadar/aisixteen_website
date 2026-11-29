@@ -72,7 +72,7 @@ No. Kp is a planet-wide, three-hour average. It tells you how far the oval reach
 
 ## Where does Earth Around fit?
 
-[Earth Around](/earth-around/) puts the inputs for this routine in one place. Its Earth panel gives the aurora chance from NOAA's OVATION model and the magnetic latitude the aurora may be seen down to, next to Kp, Hp30 at 30-minute resolution and the solar wind's speed and Bz; NOAA's 3-day Kp forecast sits on the same timeline, ahead of now. The 3D Earth draws the auroral ovals in both hemispheres at the current Kp and the solar wind streaming past at its measured speed, so you can see the oval widen as a storm builds.
+[Earth Around: Space Weather](/earth-around/) puts the inputs for this routine in one place. Its Earth panel gives the aurora chance from NOAA's OVATION model and the magnetic latitude the aurora may be seen down to, next to Kp, Hp30 at 30-minute resolution and the solar wind's speed and Bz; NOAA's 3-day Kp forecast sits on the same timeline, ahead of now. The 3D Earth draws the auroral ovals in both hemispheres at the current Kp and the solar wind streaming past at its measured speed, so you can see the oval widen as a storm builds.
 
 ![Earth Around on iPhone: a glass panel with Kp 5.3, G1 Minor, aurora chance 45 % and a view line of 56° magnetic latitude, over the Earth with its aurora ovals](/eartharound/ios/screenshot_01.webp "The Earth panel: storm level, aurora chance and view line, then the solar wind.")
 

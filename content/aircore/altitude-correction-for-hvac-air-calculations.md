@@ -72,7 +72,7 @@ Two, plus the barometric pressure. Moist air has seven commonly used properties:
 
 ## Where does AirCore fit?
 
-[AirCore](/aircore/) is an air-side calculator for HVAC technicians, designers and contractors. You enter any two of the seven properties and it solves the rest and plots the point on a psychrometric chart. Site elevation sits in the toolbar of every screen, and every number is corrected to it, so the sea-level assumption cannot slip in unnoticed. It also does air-side heat in any direction, air mixing weighted by mass, duct sizing from friction, fan laws, and pipe sizing by Darcy–Weisbach or Hazen–Williams. Its psychrometric values are checked against CoolProp and IAPWS-95 reference data. It runs offline on iPhone, iPad, Mac and Apple Watch.
+[AirCore: HVAC Calculator](/aircore/) is an air-side calculator for HVAC technicians, designers and contractors. You enter any two of the seven properties and it solves the rest and plots the point on a psychrometric chart. Site elevation sits in the toolbar of every screen, and every number is corrected to it, so the sea-level assumption cannot slip in unnoticed. It also does air-side heat in any direction, air mixing weighted by mass, duct sizing from friction, fan laws, and pipe sizing by Darcy–Weisbach or Hazen–Williams. Its psychrometric values are checked against CoolProp and IAPWS-95 reference data. It runs offline on iPhone, iPad, Mac and Apple Watch.
 
 What it does not do: it has no fitting library and it does not perform load calculations. It computes air properties and sizes from the inputs you give it.
 

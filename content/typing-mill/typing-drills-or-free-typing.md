@@ -67,7 +67,7 @@ Once all the letters are learned, the drills shrink to a warm-up and most of the
 
 ## Where does Typing Mill fit?
 
-[Typing Mill](/typing-mill/) is a typing game for iPhone, iPad and Mac built around this split. Each of its three worlds has a campaign and a Zen mode.
+[Typing Mill: Type Tutor](/typing-mill/) is a typing game for iPhone, iPad and Mac built around this split. Each of its three worlds has a campaign and a Zen mode.
 
 The campaign is the structured part: 80 levels in 16 chapters across the worlds. The Lagoon's chapters teach the keyboard in the order above: two-key drills starting with F and J, made-up words from the keys learned so far, then real words and a speed level at the end of each chapter, until every letter is in. The Sky's and the Reef's campaigns are real words, phrases, rhythm and longer sentences. Every level has a speed goal and an accuracy goal and earns up to three stars, the smaller of what the speed and the accuracy reach. The result lists the keys you missed, with a button to practise them.
 

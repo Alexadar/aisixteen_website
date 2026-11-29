@@ -61,7 +61,7 @@ Yes, for comfort over hours rather than for speed. Keep your wrists straight rat
 
 ## Where does Typing Mill fit?
 
-[Typing Mill](/typing-mill/) is a typing game for iPhone, iPad and Mac that follows this progression. Its on-screen keyboard lights the next key, and a pair of hands resting on A S D F and J K L ; shows which finger presses it, so you can check the finger without looking at your own keyboard.
+[Typing Mill: Type Tutor](/typing-mill/) is a typing game for iPhone, iPad and Mac that follows this progression. Its on-screen keyboard lights the next key, and a pair of hands resting on A S D F and J K L ; shows which finger presses it, so you can check the finger without looking at your own keyboard.
 
 The campaign in the Lagoon world starts with F and J alone, adds D and K, then A, then L, S and the semicolon, and only then reaches for G and H, the top row, the bottom row and the outer keys, ending with Q, X and Z. Every level has a speed goal and an accuracy goal and earns up to three stars; one star passes it, and the result lists the keys you missed with a button to practise them. Zen, in each of the three worlds, lets you type real words freely at four difficulties, from index-finger keys only to every letter, and keeps your best speed.
 

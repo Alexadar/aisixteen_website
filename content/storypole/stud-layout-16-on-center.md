@@ -77,7 +77,7 @@ Every layout number in this article depends on the 1-1/2" figure. With full-dime
 
 ## Where does Storypole fit?
 
-[Storypole](/storypole/) is a job-site calculator for carpenters, framers and remodelers. Its layout tools give on-center marks at 16", 19.2" and 24" with the odd last bay stated, and equal spacing as the full list of marks to pull rather than only a count. It also does feet-inch-fraction tape math in exact fractions, board feet and dressed lumber sizes, roof pitch and rafters, miters and bevels, concrete in cubic yards and wire gauge. It names the standard behind each sourced value and labels 19.2" as derived (96 ÷ 5) rather than sourced. It runs offline on iPhone, iPad, Mac and Apple Watch.
+[Storypole Feet Inch Calculator](/storypole/) is a job-site calculator for carpenters, framers and remodelers. Its layout tools give on-center marks at 16", 19.2" and 24" with the odd last bay stated, and equal spacing as the full list of marks to pull rather than only a count. It also does feet-inch-fraction tape math in exact fractions, board feet and dressed lumber sizes, roof pitch and rafters, miters and bevels, concrete in cubic yards and wire gauge. It names the standard behind each sourced value and labels 19.2" as derived (96 ÷ 5) rather than sourced. It runs offline on iPhone, iPad, Mac and Apple Watch.
 
 It does not measure: there is no camera and no AR ruler. It does the math on a measurement you already took with a tape.
 

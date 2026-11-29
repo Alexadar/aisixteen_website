@@ -2,6 +2,7 @@
 title: How do you calculate the golden ratio?
 description: The golden ratio is 1.618. Multiply by 0.618 and 0.382 to split a length, or by 1.618 to extend one. Formulas, worked design examples and common myths.
 date: 2026-11-24
+updated: 2026-11-29
 answer: The golden ratio φ is (1 + √5) ÷ 2 = 1.6180339887. To split a length in golden proportion, multiply it by 0.618 for the larger part and by 0.382 for the smaller. To extend a length, multiply it by 1.618. A 960 px width splits into 593 px and 367 px.
 ---
 
@@ -92,7 +93,7 @@ A fair summary: the golden ratio is a pleasant, well-behaved proportion and a co
 
 ## Where does Golden Ratio Calculator fit?
 
-[Golden Ratio Calculator](/golden-ratio-calculator/) has three linked fields: the larger part, the smaller part and the whole. Type any one and the other two update at once, using the constants 0.6180339887, 0.3819660113 and 1.6180339887, which you can also copy. It runs on your device with no account.
+[Golden Ratio Tech Calculator (Golden Ratio Calculator)](/golden-ratio-calculator/) has three linked fields: the larger part, the smaller part and the whole. Type any one and the other two update at once, using the constants 0.6180339887, 0.3819660113 and 1.6180339887, which you can also copy. It runs on your device with no account.
 
 ## Frequently asked questions
 
@@ -110,5 +111,5 @@ No. 16:9 is 1.778. A golden rectangle is 1.618, closest to the 16:10 shape.
 
 ## Sources
 
-- George Markowsky, "Misconceptions about the Golden Ratio", *The College Mathematics Journal* 23 (1), 1992.
-- Mario Livio, *The Golden Ratio: The Story of Phi* (Broadway Books, 2002).
+- George Markowsky, ["Misconceptions about the Golden Ratio"](https://doi.org/10.1080/07468342.1992.11973428), *The College Mathematics Journal* 23 (1), 1992.
+- Mario Livio, [*The Golden Ratio: The Story of Phi*](https://search.worldcat.org/isbn/0767908155) (Broadway Books, 2002).

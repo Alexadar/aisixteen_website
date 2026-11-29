@@ -117,12 +117,15 @@ const page = (rel, html, lastmod) => { written.push(write(rel, html)); if (lastm
 
 page('index.html', R.renderHome(decorated, featured, { year, fantastic, posts: homePosts }), latest(SITE.updated, posts[0]?.updated))
 for (const app of decorated) {
-  page(`${app.slug}/index.html`, R.renderLanding(app, decorated, { year, fantastic }), latest(SITE.updated, ...app.posts.map((p) => p.updated)))
+  // An app page's lastmod is its own `updated` (apps.js), or a newer post shown on it.
+  if (!app.updated) throw new Error(`[build-site] ${app.slug}: set \`updated\` in apps.js (the day its page last really changed)`)
+  page(`${app.slug}/index.html`, R.renderLanding(app, decorated, { year, fantastic }), latest(app.updated, ...app.posts.slice(0, 3).map((p) => p.updated)))
   if (!app.posts.length) continue
   page(`${app.slug}/blog/index.html`, R.renderBlogIndex(app, { year }), latest(...app.posts.map((p) => p.updated)))
   for (const post of app.posts) page(`${app.slug}/blog/${post.slug}/index.html`, R.renderArticle(post, { year }), post.updated)
 }
 page(`${fantastic.slug}/index.html`, R.renderFantastic(fantastic, { year }), SITE.updated)
+page('about/index.html', R.renderAbout(decorated, { year, fantastic }), SITE.updated)
 page('404.html', R.renderNotFound({ year }))
 // Old app URLs that are now media folders: send them to the app page.
 for (const app of decorated) if (app.folder !== app.slug) page(`${app.folder}/index.html`, R.renderRedirect(app))

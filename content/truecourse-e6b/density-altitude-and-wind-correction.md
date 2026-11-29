@@ -75,7 +75,7 @@ The airspeed indicator measures the pressure of the air hitting the pitot tube, 
 
 ## Where does TrueCourse E6B fit?
 
-[TrueCourse E6B](/truecourse-e6b/) is an E6B flight computer for student pilots, GA pilots and CFIs. It solves the wind triangle with a live vector diagram (heading, groundspeed, wind correction angle and the crosswind and headwind components), true airspeed and Mach, density, pressure and true altitude, a nav log, fuel, climb and descent, and weight and balance with a CG envelope. Its numbers come from published formulas in the FAA-H-8083 handbooks and the ICAO Standard Atmosphere. It works offline with no account. It is a training and planning aid: the aircraft's flight manual and current official weather remain the authority for any flight.
+[TrueCourse E6B Flight Computer](/truecourse-e6b/) is an E6B flight computer for student pilots, GA pilots and CFIs. It solves the wind triangle with a live vector diagram (heading, groundspeed, wind correction angle and the crosswind and headwind components), true airspeed and Mach, density, pressure and true altitude, a nav log, fuel, climb and descent, and weight and balance with a CG envelope. Its numbers come from published formulas in the FAA-H-8083 handbooks and the ICAO Standard Atmosphere. It works offline with no account. It is a training and planning aid: the aircraft's flight manual and current official weather remain the authority for any flight.
 
 ## Frequently asked questions
 
