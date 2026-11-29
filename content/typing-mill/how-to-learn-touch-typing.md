@@ -2,12 +2,13 @@
 title: How do you learn touch typing?
 description: Touch typing step by step: the home row, which finger takes which key, why accuracy comes before speed, and a short daily practice plan that works.
 date: 2026-11-24
+updated: 2026-11-29
 answer: Rest eight fingers on the home row (A S D F and J K L ;), give every key to one finger, and practise short sessions without looking at the keyboard. Go slowly enough to be accurate; speed follows once the key positions are automatic.
 ---
 
 Touch typing means typing by feel: each finger knows its keys, and your eyes stay on the text. It is a motor skill, learned the same way as a scale on a piano, by slow, correct repetition.
 
-![Typing Mill practice screen with a line of text, four difficulty levels and an on-screen keyboard](/typingmill/screenshot-960.webp "Typing Mill: a line to type, four difficulty levels, and the keyboard below.")
+![Typing Mill on Mac in the Sky world: a line of words above the clouds, the next letter outlined, and the on-screen keyboard with a pair of hands, one finger on the key to press](/typingmill/screenshot-960.webp "Typing Mill: the next key lights up, and the hands show which finger presses it.")
 
 ## Where do your fingers go?
 
@@ -60,7 +61,11 @@ Yes, for comfort over hours rather than for speed. Keep your wrists straight rat
 
 ## Where does Typing Mill fit?
 
-[Typing Mill](/typing-mill/) is a typing practice app for iPhone, iPad and Mac. It gives you text to type across four difficulty levels, from beginner to expert, in an animated interface, with the keyboard shown on screen. It works offline and has no account. Use level one while you learn the positions and move up when you can type a level without looking down.
+[Typing Mill](/typing-mill/) is a typing game for iPhone, iPad and Mac that follows this progression. Its on-screen keyboard lights the next key, and a pair of hands resting on A S D F and J K L ; shows which finger presses it, so you can check the finger without looking at your own keyboard.
+
+The campaign in the Lagoon world starts with F and J alone, adds D and K, then A, then L, S and the semicolon, and only then reaches for G and H, the top row, the bottom row and the outer keys, ending with Q, X and Z. Every level has a speed goal and an accuracy goal and earns up to three stars; one star passes it, and the result lists the keys you missed with a button to practise them. Zen, in each of the three worlds, lets you type real words freely at four difficulties, from index-finger keys only to every letter, and keeps your best speed.
+
+Typing Mill practises lower-case English words and sentences, so capitals, numbers and punctuation are for step 4, on your own material. It works offline and has no account.
 
 Related: [how typing speed is measured in words per minute](/typing-mill/blog/typing-speed-wpm-explained/).
 

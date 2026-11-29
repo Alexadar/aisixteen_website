@@ -67,20 +67,29 @@ export const apps = [
   {
     slug: 'typing-mill',
     name: 'Typing Mill',
-    category: 'AI & utilities',
-    group: 'ai',
+    category: 'Games',
+    group: 'games',
     accent: '#35c9c0',
     device: 'ipad',
+    icloud: true,        // progress syncs via the player's own private iCloud (CloudKit private database)
+    privacy: {
+      points: ['Plays offline, on your device', 'No account, analytics or ads', 'Progress in your own private iCloud'],
+      line: 'No account, no analytics, no ads. Typing Mill keeps your progress on your device and syncs it through your own private iCloud (Apple\'s CloudKit private database) — nothing is sent to us.',
+      offline: 'Yes. Every world, Zen and the whole campaign work with no internet connection. Your progress syncs through your own private iCloud whenever a connection is available.',
+      data: 'None. There is no account, no analytics, no tracking and no ads, and nothing is sent to us. Your progress (stars per level, best Zen speeds, the world you chose) is saved on your device and synced through your own private iCloud, in Apple\'s CloudKit private database, which only your Apple Account can read.',
+    },
     appStoreId: '1631148042',
     icon: 'typingmill/icon.png',
     screenshot: 'typingmill/screenshot.png',
-    tagline: 'Master your typing speed, the fun way.',
-    short: 'Practice with real words across four difficulty levels.',
-    blurb: 'Master your typing speed with Typing Mill. Practice typing with real words across four difficulty levels, from beginner-friendly to expert challenges. A beautiful animated interface makes learning to type fast an enjoyable experience.',
+    tagline: 'Learn to type in worlds that come alive as you type.',
+    short: 'Typing practice as a game — three worlds that react to every key, an 80-level campaign with up to three stars per level, and Zen for typing freely.',
+    blurb: 'Typing Mill turns typing practice into a game. Three worlds react to every key you press: Sky, above the clouds, where birds slow down and bank around the letter you just typed; Lagoon, a meadow with a windmill and a flock of sheep; and Reef, coral and fish that swim around each key you finish. Every world has Zen, where real English words keep coming and your best speed is kept, and a campaign. Across the three worlds there are 80 levels in 16 chapters, from your first home-row keys, F and J, to full sentences; each level has a speed goal and an accuracy goal and earns up to three stars. The on-screen keyboard lights the next key, and a pair of hands shows which finger presses it; on Mac it follows your keyboard layout when you switch it. Words per minute and accuracy are measured on every level and every Zen run. Type on your Mac\'s keyboard, or on iPhone and iPad with the on-screen keys or a hardware keyboard. English only.',
     features: [
-      'Practice with real words, not random letters',
-      'Four difficulty levels, beginner to expert',
-      'Beautiful animated interface'
+      'Three worlds — Sky, Lagoon and Reef — that react to every key',
+      '80 campaign levels from the home row to sentences, up to three stars each',
+      'Zen in every world: type freely, your best WPM is kept',
+      'Hands on the on-screen keyboard show which finger presses each key',
+      'WPM and accuracy every run · progress synced through your own iCloud'
     ]
   },
   {
@@ -380,6 +389,13 @@ const QA = {
     { q: 'How does it measure loudness?', a: 'The Bench loudness tile reads EBU R128 short-term loudness (a 3 s window, K-weighted to ITU-R BS.1770) and true peak by 4x oversampling as BS.1770 Annex 2 specifies. The Benchmark calculator gives integrated loudness and common targets, EBU R128 −23 LUFS among them.' },
     { q: 'What runs on Apple Watch?', a: 'All 26 calculators. The live meters run on iPhone, iPad and Mac, where there is a microphone input to measure.' },
   ],
+  'typing-mill': [
+    { q: 'What is in the campaign?', a: '80 levels in 16 chapters across the three worlds. The Lagoon\'s campaign teaches the keyboard from the start: F and J first, then the rest of the home row, the reaches to G and H, the top row, the bottom row and the outer keys, ending with Q, X and Z. The Sky\'s campaign is real words, phrases and rhythm; the Reef\'s is short lines that grow into longer sentences. Levels drill keys, words, phrases, rhythm, accuracy or speed.' },
+    { q: 'How are the three stars earned?', a: 'Every level has three speed thresholds in words per minute and three accuracy thresholds. Speed and accuracy each count the thresholds they reach, and the level gets the smaller count, so a fast run full of mistakes earns no more than its accuracy allows. One star passes the level. After a level the result shows WPM, accuracy, your best run of correct keys, and the keys you missed, with a button to practise them.' },
+    { q: 'How does Typing Mill measure WPM?', a: 'As correct characters divided by five, per minute of typing. Wrong keys do not move the cursor and do not count toward speed; accuracy is correct keys as a share of all keys pressed.' },
+    { q: 'Which keyboards and languages does it support?', a: 'Typing Mill is in English and practises English words. On Mac you type on your own keyboard, and the on-screen keyboard follows your keyboard layout when you switch it. On iPhone and iPad you type on the on-screen keys or a hardware keyboard.' },
+    { q: 'Does my progress carry over between devices?', a: 'Yes. Stars, best Zen speeds and the world you chose sync across your iPhone, iPad and Mac through your own private iCloud. If two devices played the same level, the best result is kept.' },
+  ],
   'golden-ratio-calculator': [
     { q: 'How are the three values related?', a: 'The whole is the greater part plus the lesser part. The greater part is the whole × 0.618, the lesser part is the whole × 0.382, and the whole is the greater part × 1.618. Enter any one and the other two follow.' },
   ],
@@ -389,7 +405,7 @@ apps.forEach((a) => { a.qa = QA[a.slug] || [] })
 // One line under each blog index title (also its meta description). Max 160 characters.
 const BLOG_INTRO = {
   'ephemeris-sky': 'How ephemerides, house systems and chart geometry work, explained as astronomy and arithmetic. No interpretation, no predictions.',
-  'typing-mill': 'How touch typing is learned and how typing speed is measured, with the research behind the advice.',
+  'typing-mill': 'How touch typing is learned, where each finger goes, and how typing speed and accuracy are measured, with the research behind the advice.',
   'kerf-calc': 'Construction math worked by hand: feet-inch fractions, stair layout to code, and the allowances a cut list needs.',
   'earth-around': 'What the space-weather numbers mean: Kp, the NOAA scales, Hp30, solar wind and Bz, and what they say about tonight\'s aurora.',
   'marine-nav': 'How tide and current predictions are computed, what they leave out, and how to read them safely.',

@@ -2,6 +2,7 @@
 title: How is typing speed measured, and what is a good WPM?
 description: Words per minute counts five characters as one word. How gross and net WPM, accuracy, CPM and KPH are calculated, with examples and what large studies found.
 date: 2026-11-24
+updated: 2026-11-29
 answer: Typing speed in words per minute (WPM) is the number of characters typed, divided by five, divided by the minutes taken. Net WPM subtracts uncorrected errors. In a study of 168,000 volunteers the average was about 52 WPM.
 ---
 
@@ -25,7 +26,7 @@ Gross WPM counts everything you typed. Net WPM takes off the errors you left unc
 
 In the example above, 10 uncorrected errors over 5 minutes cost 2 WPM, so the net speed is **48 WPM**. Each error is treated as costing a whole word, which is deliberate: a document with a typo in it is not finished.
 
-Different tests apply the penalty differently, and some count only correctly typed words. That is why the same person scores differently on different sites. Compare your scores on one test, not across tests.
+Different tests apply the penalty differently, some count only correctly typed words, and some count only correct characters: a wrong key adds nothing to the speed, and the test does not move on until the right key is pressed. That is why the same person scores differently on different sites. Compare your scores on one test, not across tests.
 
 ## How is typing accuracy calculated?
 
@@ -74,7 +75,11 @@ The method is covered step by step in [how to learn touch typing](/typing-mill/b
 
 ## Where does Typing Mill fit?
 
-[Typing Mill](/typing-mill/) is for the practice itself: text to type across four difficulty levels on iPhone, iPad and Mac, offline and with no account. Raise the level when the current one no longer makes you hesitate.
+[Typing Mill](/typing-mill/) is a typing game for iPhone, iPad and Mac that measures both numbers on every run. Its WPM counts correct characters only, divided by five, per minute: a wrong key does not move the cursor and adds nothing to the speed. Accuracy is correct keys as a share of all keys pressed. The result after each level shows WPM, accuracy, your longest run of correct keys and the keys you missed.
+
+![Typing Mill on Mac in the Reef world: a level result with three stars, 100% accuracy, 80 WPM, a best run of 98 keys, 21 words and 14 seconds](/typingmill/mac/screenshot_05.webp "A level result: three stars need both the speed and the accuracy goal.")
+
+Each campaign level sets three speed thresholds and three accuracy thresholds and earns the smaller of the two star counts, so a fast run full of mistakes earns no more stars than its accuracy allows. The first star asks for roughly 11 to 21 WPM at 87 to 94% accuracy, depending on the level; three stars ask for roughly 48 to 76 WPM at 95 to 97%. In Zen your best speed is kept for each world, once a run has at least 25 correct keys.
 
 ## Frequently asked questions
 
