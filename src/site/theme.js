@@ -5,6 +5,9 @@ export const SITE = {
   name: 'AISixteen',
   origin: 'https://aisixteen.com',
   email: 'info@aisixteen.com',
+  // Google Analytics 4 (website only; the apps never track). Loaded only on this origin's host,
+  // with Consent Mode v2: analytics storage denied until the visitor accepts on the cookie banner.
+  gaId: 'G-ERJCC9X0NY',
   tagline: 'Apps that keep to themselves.', // hero headline; edit here to change
   // The App Store developer page and the public GitHub organisation (Organization.sameAs).
   developerUrl: 'https://apps.apple.com/us/developer/koreniuk-oleksandr/id1563057206',
@@ -14,7 +17,7 @@ export const SITE = {
   github: 'https://github.com/aisixteen',
   // The day the home page, /about/ and /fantastic/ last really changed. Used for their sitemap
   // <lastmod>; never the build date. App pages carry `updated` in apps.js, posts their own dates.
-  updated: '2026-11-29',
+  updated: '2026-11-30',
 }
 
 // schema.org operatingSystem, derived from the platforms line each app page shows.

@@ -362,3 +362,15 @@ a:hover > .card__arrow, a:hover .card__arrow { transform: translateX(4px); }
   .site-header, .site-footer, .sticky-cta, .app-cta, .related, .toc { display: none; }
   body::before { display: none; }
 }
+
+/* Cookie banner (site.js). Fixed, so it moves nothing; Accept and Decline weigh the same. */
+.footer__linkbtn { font: inherit; color: inherit; background: none; border: 0; padding: 6px 0; cursor: pointer; }
+.footer__linkbtn:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 4px; }
+.consent { position: fixed; z-index: 100; left: 50%; bottom: 16px; transform: translateX(-50%); box-sizing: border-box; width: min(640px, calc(100% - 32px)); display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px; padding: 14px 16px; background: var(--surface-2); border: 1px solid var(--line-strong); border-radius: 14px; box-shadow: var(--shadow-lift); font-size: 14.5px; line-height: 1.45; }
+.consent[hidden] { display: none; }
+.consent p { margin: 0; flex: 1 1 260px; color: var(--ink); }
+.consent a { color: var(--brand-ink); text-decoration: underline; text-underline-offset: 3px; }
+.consent__btns { display: flex; gap: 8px; margin-left: auto; }
+.consent__btn { font: inherit; font-weight: 600; min-height: 40px; padding: 8px 18px; border-radius: 10px; border: 1px solid var(--line-strong); background: var(--surface); color: var(--ink); cursor: pointer; }
+.consent__btn:hover { border-color: var(--brand-ink); }
+.consent__btn:focus-visible, .footer__linkbtn:focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }

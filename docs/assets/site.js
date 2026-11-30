@@ -159,3 +159,45 @@
     t.style.setProperty('--my', (e.clientY - r.top) + 'px');
   }, { passive: true });
 })();
+
+// Cookie banner for Google Analytics (Consent Mode v2; the tag and its default consent are in <head>).
+// Shown until the visitor chooses; the choice lives in localStorage. Cookie settings reopens it.
+// Declining (or withdrawing) denies analytics storage and deletes any _ga cookies.
+(function () {
+  var KEY = 'aisixteen-consent';
+  var get = function () { try { return localStorage.getItem(KEY) } catch (e) { return null } };
+  var put = function (v) { try { localStorage.setItem(KEY, v) } catch (e) {} };
+  function clearGa() {
+    document.cookie.split(';').forEach(function (c) {
+      var n = c.split('=')[0].trim();
+      if (!/^_ga/.test(n)) return;
+      ['', location.hostname, '.' + location.hostname.replace(/^www\./, '')].forEach(function (d) {
+        document.cookie = n + '=; Max-Age=0; path=/' + (d ? '; domain=' + d : '');
+      });
+    });
+  }
+  function apply(v) {
+    if (typeof window.gtag === 'function') window.gtag('consent', 'update', { analytics_storage: v === 'granted' ? 'granted' : 'denied' });
+    if (v !== 'granted') clearGa();
+  }
+  var bar;
+  function show() {
+    if (!bar) {
+      bar = document.createElement('div');
+      bar.className = 'consent';
+      bar.setAttribute('role', 'region');
+      bar.setAttribute('aria-label', 'Cookie choice');
+      bar.innerHTML = '<p>This website uses Google Analytics cookies to count visits, only if you accept. Our apps never track you. <a href="/#privacy">Privacy</a></p>' +
+        '<div class="consent__btns"><button type="button" class="consent__btn" data-consent="denied">Decline</button>' +
+        '<button type="button" class="consent__btn" data-consent="granted">Accept</button></div>';
+      document.body.appendChild(bar);
+    }
+    bar.hidden = false;
+  }
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-consent]');
+    if (b) { var v = b.getAttribute('data-consent'); put(v); apply(v); bar.hidden = true; return; }
+    if (e.target.closest('[data-consent-open]')) { show(); bar.querySelector('button').focus(); }
+  });
+  if (!get()) show();
+})();

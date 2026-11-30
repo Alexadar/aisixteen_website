@@ -98,12 +98,13 @@ export const Footer = ({ year }) => {
               <li><a href="/about/">About AISixteen</a></li>
               <li><a href="/fantastic/">Fantastic</a></li>
               <li><a href="/#privacy">Privacy</a></li>
+              <li><button type="button" className="footer__linkbtn" data-consent-open>Cookie settings</button></li>
               <li><a href={SITE.developerUrl} target="_blank" rel="noreferrer">App Store developer page</a></li>
               <li><a href={SITE.github} target="_blank" rel="noreferrer">GitHub</a></li>
             </ul>
           </nav>
         </div>
-        <div className="footer__bottom"><span>© {year} AISixteen</span><span>No accounts. No tracking.</span></div>
+        <div className="footer__bottom"><span>© {year} AISixteen</span><span>Apps: no accounts, no tracking.</span></div>
       </div>
     </footer>
   )
@@ -210,7 +211,7 @@ export const Home = ({ apps, featured, fantastic: f, posts, year }) => {
           <div className="sec-head">
             <p className="kicker">Independent apps for iPhone, iPad, Mac and Apple Watch</p>
             <h2 className="h2" id="apps-intro-title">Apps that keep to themselves.</h2>
-            <p className="lead">AISixteen builds small, fast, carefully made apps that run on your device. No accounts, no tracking, and nothing about you sent to a server.</p>
+            <p className="lead">AISixteen builds small, fast, carefully made apps that run on your device. The apps need no account, track nothing and send nothing about you to a server.</p>
             <dl className="stats">
               <div><dt>apps on the App Store</dt><dd>{apps.length}</dd></div>
               <div><dt>accounts needed</dt><dd>0</dd></div>
@@ -278,6 +279,7 @@ export const Home = ({ apps, featured, fantastic: f, posts, year }) => {
             <div>
               <h2 className="h2" id="privacy-title">Privacy by default</h2>
               <p>Our apps do not collect, store, or transmit any personal data: no identifiers, no usage analytics, no device information. Nothing about you is sent to us. Apps that sync, such as your saved charts or game progress, do it through your own private iCloud, which only your Apple Account can read. There's no account to create and nothing to opt out of, because there was never anything to collect.</p>
+              <p>This website is different: it counts visits with Google Analytics, and only if you accept on the cookie banner. Until then no analytics cookies are set. You can change your choice any time with Cookie settings at the bottom of every page.</p>
             </div>
           </div>
         </section>
@@ -1064,7 +1066,7 @@ export const About = ({ apps, fantastic: f, year }) => {
                 <li><strong>Not an AI image generator.</strong> The name has “AI” in it, but no app on the App Store under this name generates images. One app, Indox Text, uses on-device AI to summarize text.</li>
                 <li><strong>No subscriptions.</strong> Every app is a single App Store download with no subscription, no in-app purchase and no ads. The paid ones are bought once.</li>
                 <li><strong>Not a cloud service.</strong> There are no accounts. The apps compute on your device and work offline, except {live.map((a) => a.name).join(' and ')}, which fetches public {live.map((a) => a.liveSource).join(', ')} feeds for live readings.</li>
-                <li><strong>No data collection.</strong> No analytics, no tracking and nothing about you sent to us. Apps that sync, such as saved charts or game progress, do it through your own private iCloud.</li>
+                <li><strong>No data collection in the apps.</strong> No analytics, no tracking and nothing about you sent to us. Apps that sync, such as saved charts or game progress, do it through your own private iCloud. This website, not the apps, counts visits with Google Analytics, and only if you accept cookies.</li>
               </ul>
 
               <h2 id="how">How are the numbers checked?</h2>
