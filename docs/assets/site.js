@@ -203,10 +203,11 @@
 })();
 
 // Outbound click events for Google Analytics (sent with the visitor's consent state; before Accept
-// they are cookieless pings). App Store links to our apps -> app_store_click with the app's name;
+// they are cookieless pings). App Store links to our apps -> one event per app, appstore_<slug>
+// (appstore_kerf_calc, appstore_marine_nav, …), with app_id and app_name;
 // the developer page -> app_store_developer_click; other App Store apps (the comparison guides) ->
 // competitor_app_click; GitHub -> github_click; crates.io -> crates_click. `placement` says where on
-// the page the link was. window.aisApps (id -> name) is written into <head> at build time.
+// the page the link was. window.aisApps (id -> [event name, app name]) is written into <head> at build time.
 (function () {
   function placement(a) {
     if (a.closest('.sticky-cta')) return 'sticky_bar';
@@ -224,9 +225,9 @@
     if (u.hostname === 'apps.apple.com') {
       if (/\/developer\//.test(u.pathname)) return window.gtag('event', 'app_store_developer_click', p);
       var m = /\/id(\d+)/.exec(u.pathname); if (!m) return;
-      var name = (window.aisApps || {})[m[1]];
+      var own = (window.aisApps || {})[m[1]];
       p.app_id = m[1];
-      if (name) { p.app_name = name; window.gtag('event', 'app_store_click', p); }
+      if (own) { p.app_name = own[1]; window.gtag('event', own[0], p); }
       else { p.app_name = (/\/app\/([^/]+)\/id/.exec(u.pathname) || [])[1] || m[1]; window.gtag('event', 'competitor_app_click', p); }
     } else if (u.hostname === 'github.com') {
       p.repo = u.pathname.replace(/^\/|\/$/g, '') || '/';

@@ -125,15 +125,16 @@ no sideways scroll, no layout shift, no script errors. Chromium, Firefox, WebKit
   Decline and Accept persist across reloads, Cookie settings reopens, no Google request locally.
 - Click events (`site.js`), each with `placement` (store_button, sticky_bar, article, footer,
   header, page) and `link_url`:
-  - `app_store_click`: our app's App Store link; `app_id`, `app_name` (id -> name map written into
-    `<head>` from `apps.js`, so a new app needs nothing extra);
+  - `appstore_<slug>`: our app's App Store link, one event per app (`appstore_kerf_calc`,
+    `appstore_marine_nav`, `appstore_typing_mill`, …), with `app_id`, `app_name`. The id -> event
+    map is written into `<head>` from `apps.js`, so a new app gets its event with nothing extra;
   - `app_store_developer_click`: the App Store developer page;
   - `competitor_app_click`: another app's App Store link (the comparison guides); `app_name` = its
     URL slug;
   - `github_click` (`repo` = path), `crates_click`.
-  To report by app or placement: GA4 Admin -> Custom definitions -> event-scoped dimensions
-  `app_name`, `placement`. To count store clicks as conversions: Admin -> Events -> mark
-  `app_store_click` as a key event.
+  Per-app clicks show in GA4 Reports -> Engagement -> Events with no setup. For placement: Admin ->
+  Custom definitions -> event-scoped dimension `placement`. Conversions: Admin -> Events -> mark
+  each `appstore_…` event as a key event.
 - Use for GEO: GA4 → Reports → Acquisition → Traffic acquisition, session source
   `chatgpt.com`, `perplexity.ai`, `copilot.microsoft.com`, `gemini.google.com`,
   `claude.ai` = visits referred by AI answers (a floor: many AI apps send no referrer).

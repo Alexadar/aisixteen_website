@@ -454,6 +454,14 @@ test.describe('cookie banner', () => {
 })
 
 test.describe('outbound click events', () => {
+  test('every app has its own event name, valid for GA4 (letters, digits, _; at most 40)', () => {
+    const map = JSON.parse(/window\.aisApps=(\{.*?\});/.exec(pages.find((p) => p.url === '/').html)[1])
+    const names = Object.values(map).map((v) => v[0])
+    expect(names.length).toBeGreaterThan(10)
+    expect(new Set(names).size).toBe(names.length)
+    for (const n of names) expect(n).toMatch(/^appstore_[a-z0-9_]{1,31}$/)
+  })
+
   test('App Store, competitor, developer page and GitHub clicks reach the dataLayer', async ({ page, context }) => {
     await context.route(/apps\.apple\.com|github\.com|crates\.io/, (r) => r.abort())
     const events = () => page.evaluate(() => [...window.dataLayer].filter((a) => a[0] === 'event').map((a) => ({ name: a[1], ...a[2] })))
@@ -466,7 +474,8 @@ test.describe('outbound click events', () => {
     await click('footer a[href*="/developer/"]')
     await click('footer a[href="https://github.com/aisixteen"]')
     const ev = await events()
-    const own = ev.find((e) => e.name === 'app_store_click')
+    expect(ev.some((e) => e.name === 'app_store_click'), 'no generic event: one event per app').toBe(false)
+    const own = ev.find((e) => e.name === 'appstore_kerf_calc')
     expect(own, JSON.stringify(ev)).toMatchObject({ app_id: '6788179502', app_name: 'Kerf Calc' })
     expect(['store_button', 'sticky_bar', 'article', 'page']).toContain(own.placement)
     expect(ev.find((e) => e.name === 'competitor_app_click')).toMatchObject({ placement: 'article' })
