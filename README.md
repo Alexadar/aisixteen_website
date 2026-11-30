@@ -13,7 +13,8 @@ npm run preview          # build, then serve docs/ on http://localhost:4173
 npm run test:layout      # Playwright: layout, SEO, links, contrast (see below)
 npm run optimize-media   # after adding an icon, screenshot.png or logo (needs ImageMagick)
 npm run indexnow         # on main, after a deploy is live: pings IndexNow with the URLs that changed
-                         # since the previous deploy (--since <ref>, --all, --dry-run)
+                         # since the previous deploy (--since <ref>, --all, --dry-run). Runs by itself:
+                         # the IndexNow workflow fires after every Pages deploy (manual run: Actions)
 ./build.sh               # clean build AND git commit (the deploy step)
 ```
 
