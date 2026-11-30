@@ -201,3 +201,38 @@
   });
   if (!get()) show();
 })();
+
+// Outbound click events for Google Analytics (sent with the visitor's consent state; before Accept
+// they are cookieless pings). App Store links to our apps -> app_store_click with the app's name;
+// the developer page -> app_store_developer_click; other App Store apps (the comparison guides) ->
+// competitor_app_click; GitHub -> github_click; crates.io -> crates_click. `placement` says where on
+// the page the link was. window.aisApps (id -> name) is written into <head> at build time.
+(function () {
+  function placement(a) {
+    if (a.closest('.sticky-cta')) return 'sticky_bar';
+    if (a.classList.contains('btn--appstore')) return 'store_button';
+    if (a.closest('footer')) return 'footer';
+    if (a.closest('header')) return 'header';
+    if (a.closest('article')) return 'article';
+    return 'page';
+  }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a[href]');
+    if (!a || typeof window.gtag !== 'function') return;
+    var u; try { u = new URL(a.href) } catch (err) { return }
+    var p = { placement: placement(a), link_url: u.href };
+    if (u.hostname === 'apps.apple.com') {
+      if (/\/developer\//.test(u.pathname)) return window.gtag('event', 'app_store_developer_click', p);
+      var m = /\/id(\d+)/.exec(u.pathname); if (!m) return;
+      var name = (window.aisApps || {})[m[1]];
+      p.app_id = m[1];
+      if (name) { p.app_name = name; window.gtag('event', 'app_store_click', p); }
+      else { p.app_name = (/\/app\/([^/]+)\/id/.exec(u.pathname) || [])[1] || m[1]; window.gtag('event', 'competitor_app_click', p); }
+    } else if (u.hostname === 'github.com') {
+      p.repo = u.pathname.replace(/^\/|\/$/g, '') || '/';
+      window.gtag('event', 'github_click', p);
+    } else if (u.hostname === 'crates.io') {
+      window.gtag('event', 'crates_click', p);
+    }
+  });
+})();

@@ -452,3 +452,26 @@ test.describe('cookie banner', () => {
     expect(external, 'no Google request from a local build').toEqual([])
   })
 })
+
+test.describe('outbound click events', () => {
+  test('App Store, competitor, developer page and GitHub clicks reach the dataLayer', async ({ page, context }) => {
+    await context.route(/apps\.apple\.com|github\.com|crates\.io/, (r) => r.abort())
+    const events = () => page.evaluate(() => [...window.dataLayer].filter((a) => a[0] === 'event').map((a) => ({ name: a[1], ...a[2] })))
+    await page.goto('/kerf-calc/blog/construction-calculator-apps-without-subscription/', { waitUntil: 'load' })
+    await page.evaluate(() => document.querySelector('.consent')?.remove())
+    const click = async (sel) => { await page.locator(sel).first().evaluate((a) => { a.removeAttribute('target'); a.addEventListener('click', (e) => e.preventDefault(), { once: true }); a.click() }) }
+
+    await click('a[href="https://apps.apple.com/app/id6788179502"]')
+    await click('article a[href*="apps.apple.com/us/app/"][href*="construction-master"]')
+    await click('footer a[href*="/developer/"]')
+    await click('footer a[href="https://github.com/aisixteen"]')
+    const ev = await events()
+    const own = ev.find((e) => e.name === 'app_store_click')
+    expect(own, JSON.stringify(ev)).toMatchObject({ app_id: '6788179502', app_name: 'Kerf Calc' })
+    expect(['store_button', 'sticky_bar', 'article', 'page']).toContain(own.placement)
+    expect(ev.find((e) => e.name === 'competitor_app_click')).toMatchObject({ placement: 'article' })
+    expect(ev.find((e) => e.name === 'competitor_app_click').app_name).toMatch(/construction-master/)
+    expect(ev.find((e) => e.name === 'app_store_developer_click')).toMatchObject({ placement: 'footer' })
+    expect(ev.find((e) => e.name === 'github_click')).toMatchObject({ placement: 'footer', repo: 'aisixteen' })
+  })
+})
