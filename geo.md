@@ -107,10 +107,30 @@ related articles; the deploy then pings IndexNow by itself.
 exactly the indexable pages; no broken internal links; WCAG AA contrast. `tests/layout.spec.mjs`:
 no sideways scroll, no layout shift, no script errors. Chromium, Firefox, WebKit; desktop and phone.
 
-## 7. Open
+## 7. Analytics (Google Analytics 4)
+
+- Property `G-ERJCC9X0NY` (`SITE.gaId` in `src/site/theme.js`), on every page except the noindex
+  forward stubs. Website only; the apps still collect nothing.
+- Consent Mode v2, set inline in `<head>` before the tag: ads storage always denied, analytics
+  storage denied until the visitor clicks Accept. Before a choice or after Decline, Google gets
+  only cookieless pings (modeled in GA); after Accept, normal GA with `_ga` cookies.
+- Cookie banner (`site.js`, styles in `site.css`): fixed at the bottom, so nothing shifts; Accept
+  and Decline look the same; the choice is kept in `localStorage` (`aisixteen-consent`); "Cookie
+  settings" in every footer reopens it; Decline or withdrawing deletes `_ga` cookies.
+- The tag loads only when the host is `aisixteen.com`: local builds, previews and test runs send
+  nothing to Google.
+- Wording: footer "Apps: no accounts, no tracking."; the home, Privacy section and `/about/` say
+  the apps don't track and the website counts visits with Google Analytics only after Accept.
+- Tests: consent default before the tag on every page, tag gated to the host, banner shows,
+  Decline and Accept persist across reloads, Cookie settings reopens, no Google request locally.
+- Use for GEO: GA4 → Reports → Acquisition → Traffic acquisition, session source
+  `chatgpt.com`, `perplexity.ai`, `copilot.microsoft.com`, `gemini.google.com`,
+  `claude.ai` = visits referred by AI answers (a floor: many AI apps send no referrer).
+
+## 8. Open
 
 - The `Layout tests` GitHub check fails on pull requests; not fixed yet.
 - Last local run for PR #12 was partial: Chromium 30/30; Firefox 2 checks failed (not
   investigated); WebKit and phone not run.
-- No measurement of AI citations yet (no direct data source; only referral traffic can hint).
+- No direct measurement of AI citations; GA4 referral traffic from AI sites (section 7) is the proxy.
 - Articles are English only.

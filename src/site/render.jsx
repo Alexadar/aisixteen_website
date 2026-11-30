@@ -46,12 +46,17 @@ function doc({ title, description, canonical, ogImage, ogImageAlt, ogType = 'web
   const ld = jsonld.map((o) => `<script type="application/ld+json">${ldJson(o)}</script>`).join('\n')
   const img = ogImage ? `\n<meta property="og:image" content="${ogImage}">${ogImageAlt ? `\n<meta property="og:image:alt" content="${esc(ogImageAlt)}">` : ''}\n<meta name="twitter:image" content="${ogImage}">` : ''
   // Smart App Banner: Safari on iPhone and iPad offers the app from its own page and posts.
+  // Google Analytics with Consent Mode v2. Consent defaults to denied (ads always denied); a stored
+  // "granted" from the cookie banner (site.js) is applied before the tag loads. The tag loads only on
+  // the production host, so local builds, previews and the Playwright runs send nothing.
+  const host = new URL(SITE.origin).hostname
+  const ga = `\n<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}(function(){var c=null;try{c=localStorage.getItem('aisixteen-consent')}catch(e){}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:c==='granted'?'granted':'denied'});gtag('set','ads_data_redaction',true);gtag('js',new Date());gtag('config','${SITE.gaId}');if(location.hostname==='${host}'){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=${SITE.gaId}';document.head.appendChild(s)}})()</script>`
   const banner = appId ? `\n<meta name="apple-itunes-app" content="app-id=${appId}">` : ''
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1">${ga}
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${canonical}">

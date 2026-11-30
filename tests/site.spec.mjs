@@ -392,3 +392,63 @@ test.describe('contrast (WCAG AA)', () => {
     expect(await page.evaluate(() => getComputedStyle(document.documentElement).colorScheme)).toBe('dark')
   })
 })
+
+/* ---------- Google Analytics and the cookie banner ---------- */
+test.describe('Google Analytics consent', () => {
+  test.beforeEach(({}, info) => once(info))
+  const GA = 'G-ERJCC9X0NY'
+  const full = pages.filter((p) => !/http-equiv="refresh"/.test(p.html))
+
+  test('every page sets consent to denied before the tag, and loads the tag only on aisixteen.com', () => {
+    expect(full.length).toBeGreaterThan(50)
+    for (const p of full) {
+      const head = p.html.slice(0, p.html.indexOf('</head>'))
+      const def = head.indexOf("gtag('consent','default'")
+      const cfg = head.indexOf(`gtag('config','${GA}')`)
+      const tag = head.indexOf(`googletagmanager.com/gtag/js?id=${GA}`)
+      expect(def, `${p.rel}: consent default`).toBeGreaterThan(-1)
+      expect(cfg, `${p.rel}: config after consent default`).toBeGreaterThan(def)
+      expect(tag, `${p.rel}: tag after config`).toBeGreaterThan(cfg)
+      expect(head, `${p.rel}: ads denied, analytics denied unless stored`).toMatch(/ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:c==='granted'\?'granted':'denied'/)
+      expect(head, `${p.rel}: tag gated to the production host`).toContain("if(location.hostname==='aisixteen.com')")
+      expect(p.html, `${p.rel}: no static gtag.js script tag`).not.toMatch(/<script[^>]+src="https:\/\/www\.googletagmanager/)
+      expect(p.html, `${p.rel}: Cookie settings in the footer`).toContain('data-consent-open')
+    }
+  })
+
+  test('the site no longer claims the website itself does not track', () => {
+    for (const p of full) {
+      expect(textOf(p.html), p.rel).not.toContain('No accounts. No tracking.')
+    }
+    expect(textOf(pages.find((p) => p.url === '/').html)).toContain('This website is different: it counts visits with Google Analytics')
+  })
+})
+
+test.describe('cookie banner', () => {
+  test('shows on a first visit, sends nothing off this host, and remembers Decline and Accept', async ({ page }) => {
+    const external = []
+    page.on('request', (r) => { if (/google/.test(new URL(r.url()).hostname)) external.push(r.url()) })
+    await page.goto('/', { waitUntil: 'load' })
+    const bar = page.locator('.consent')
+    await expect(bar).toBeVisible()
+    await expect(bar.getByRole('button', { name: 'Accept' })).toBeVisible()
+    await expect(bar.getByRole('button', { name: 'Decline' })).toBeVisible()
+    expect(await page.evaluate(() => document.cookie)).not.toMatch(/_ga/)
+
+    await bar.getByRole('button', { name: 'Decline' }).click()
+    await expect(bar).toBeHidden()
+    await page.reload({ waitUntil: 'load' })
+    await expect(page.locator('.consent')).toHaveCount(0)
+    expect(await page.evaluate(() => [...window.dataLayer].find((a) => a[0] === 'consent' && a[1] === 'default')[2].analytics_storage)).toBe('denied')
+
+    await page.locator('[data-consent-open]').click()
+    await expect(page.locator('.consent')).toBeVisible()
+    await page.locator('.consent').getByRole('button', { name: 'Accept' }).click()
+    expect(await page.evaluate(() => [...window.dataLayer].some((a) => a[0] === 'consent' && a[1] === 'update' && a[2].analytics_storage === 'granted'))).toBe(true)
+    await page.reload({ waitUntil: 'load' })
+    await expect(page.locator('.consent')).toHaveCount(0)
+    expect(await page.evaluate(() => [...window.dataLayer].find((a) => a[0] === 'consent' && a[1] === 'default')[2].analytics_storage)).toBe('granted')
+
+    expect(external, 'no Google request from a local build').toEqual([])
+  })
+})
