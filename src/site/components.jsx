@@ -331,6 +331,7 @@ export const Landing = ({ app, more, year }) => (
               <img className="app-hero__icon" src={asset(app.iconSm)} alt={`${app.name} app icon`} width="84" height="84" />
               <h1 className="app-hero__title">{app.storeName || app.name}</h1>
             </div>
+            {app.promise && <p className="app-hero__promise">{app.promise}</p>}
             <p className="app-hero__tagline">{app.tagline}</p>
             <p className="app-hero__blurb">{app.blurb}</p>
             <div className="app-hero__actions">

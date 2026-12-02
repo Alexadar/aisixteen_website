@@ -14,6 +14,8 @@ export const apps = [
     appStoreId: '6782659268',
     icon: 'ephemeris_sky/icon.png',
     screenshot: 'ephemeris_sky/screenshot.png',
+    // The App Store promise line, shown first on the app page (#247). Only claims verified in the app's code.
+    promise: 'Pay once. No subscription. No account. Works offline.',
     tagline: 'The sky, computed for any moment.',
     short: 'Natal charts, transits, synastry and returns — computed on your device.',
     blurb: 'Turn any moment into a precise picture of the solar system. Ephemeris Sky computes real geocentric planetary positions, the aspects between them, and a live chart wheel for any date and time. Save your natal chart and read today’s sky against it, compare two charts with synastry that ranks every contact, score dignities and see the balance of a chart, and get the next solar or lunar return to the minute. Choose your house system — Placidus, Koch, Whole Sign and more — and follow an event timeline of ingresses, lunations and aspects.',
