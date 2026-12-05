@@ -152,9 +152,9 @@ Privacy: On-device, no account, works offline.
 
 **Which house systems does Ephemeris Sky support?** Six: Placidus, Koch, Whole Sign, Equal, Campanus and Regiomontanus. The Ascendant, Midheaven, Descendant and IC are computed with all twelve cusps, drawn on the wheel and listed by sign and degree.
 
-**How accurate are the planetary positions?** Positions are geocentric and tropical, referred to the equinox of date. They are validated against NASA/JPL Horizons across 1900–2100: better than 7 arcminutes for every body, typically under 2.
+**How accurate are the planetary positions?** Positions are geocentric and tropical, referred to the equinox of date. They are computed on your device from NASA/JPL’s DE440 ephemeris and agree with NASA/JPL Horizons within 5 arcseconds for every body (checked 1900–2100).
 
-**What if the birth time is unknown?** Positions still compute. Houses and angles are left out, with an explanation, rather than calculated from an assumed noon, and Moon contacts carry the range the missing time leaves open.
+**What if the birth time is unknown?** Positions are calculated for noon at the birth place. Houses and angles are left out, with an explanation, and Moon contacts carry the range the missing time leaves open.
 
 **Does Ephemeris Sky write horoscopes or predictions?** No. It computes positions, aspects, houses, dignities, returns and cycle dates and shows the numbers. It does not interpret a chart or predict anything.
 
@@ -602,7 +602,7 @@ For a chart, an arcminute or two is ample: the Sun moves one arcminute in about 
 
 #### Where does Ephemeris Sky fit?
 
-[Ephemeris Sky: Astrology Chart](https://aisixteen.com/ephemeris-sky/) computes the table on your device for any date and time, so there is nothing to interpolate. It gives geocentric, tropical positions referred to the equinox of date for the Sun, Moon and planets out to Pluto, with sign, degree and minute, daily motion and retrograde marked. Its positions are validated against JPL Horizons across 1900 to 2100: better than 7 arcminutes for every body, typically under 2. It works offline. It computes positions and shows the numbers; it does not interpret them or predict anything.
+[Ephemeris Sky: Astrology Chart](https://aisixteen.com/ephemeris-sky/) computes the table on your device for any date and time, so there is nothing to interpolate. It gives geocentric, tropical positions referred to the equinox of date for the Sun, Moon and planets out to Pluto, with sign, degree and minute, daily motion and retrograde marked. Its positions are computed on the device from NASA/JPL's DE440 ephemeris and agree with JPL Horizons within 5 arcseconds for every body, checked across 1900 to 2100. It works offline. It computes positions and shows the numbers; it does not interpret them or predict anything.
 
 Related: [Placidus, Koch and Whole Sign houses compared](https://aisixteen.com/ephemeris-sky/blog/house-systems-compared/).
 
@@ -685,7 +685,7 @@ There is no astronomical reason to prefer one. They are different conventions ap
 
 #### Where does Ephemeris Sky fit?
 
-[Ephemeris Sky: Astrology Chart](https://aisixteen.com/ephemeris-sky/) computes the Ascendant, Midheaven, Descendant and IC and all twelve cusps in six systems: Placidus, Koch, Whole Sign, Equal, Campanus and Regiomontanus. Cusps and angles are drawn on the wheel and listed by sign and degree, and you can switch systems on the same chart to see what moves. When a birth time is unknown, it leaves houses and angles out and says why, rather than assuming noon. Everything is computed on the device. It shows the geometry; it does not interpret it.
+[Ephemeris Sky: Astrology Chart](https://aisixteen.com/ephemeris-sky/) computes the Ascendant, Midheaven, Descendant and IC and all twelve cusps in six systems: Placidus, Koch, Whole Sign, Equal, Campanus and Regiomontanus. Cusps and angles are drawn on the wheel and listed by sign and degree, and you can switch systems on the same chart to see what moves. When a birth time is unknown, it calculates the planets for noon at the birth place and leaves houses and angles out, saying why. Everything is computed on the device. It shows the geometry; it does not interpret it.
 
 Related: [how to read an ephemeris](https://aisixteen.com/ephemeris-sky/blog/how-to-read-an-ephemeris/).
 
