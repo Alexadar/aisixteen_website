@@ -60,7 +60,7 @@ There is no astronomical reason to prefer one. They are different conventions ap
 
 ## Where does Ephemeris Sky fit?
 
-[Ephemeris Sky: Astrology Chart](/ephemeris-sky/) computes the Ascendant, Midheaven, Descendant and IC and all twelve cusps in six systems: Placidus, Koch, Whole Sign, Equal, Campanus and Regiomontanus. Cusps and angles are drawn on the wheel and listed by sign and degree, and you can switch systems on the same chart to see what moves. When a birth time is unknown, it leaves houses and angles out and says why, rather than assuming noon. Everything is computed on the device. It shows the geometry; it does not interpret it.
+[Ephemeris Sky: Astrology Chart](/ephemeris-sky/) computes the Ascendant, Midheaven, Descendant and IC and all twelve cusps in six systems: Placidus, Koch, Whole Sign, Equal, Campanus and Regiomontanus. Cusps and angles are drawn on the wheel and listed by sign and degree, and you can switch systems on the same chart to see what moves. When a birth time is unknown, it calculates the planets for noon at the birth place and leaves houses and angles out, saying why. Everything is computed on the device. It shows the geometry; it does not interpret it.
 
 Related: [how to read an ephemeris](/ephemeris-sky/blog/how-to-read-an-ephemeris/).
 

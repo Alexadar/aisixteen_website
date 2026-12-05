@@ -452,8 +452,8 @@ apps.forEach((a) => { a.buyer = BUYER[a.slug] || [] })
 const QA = {
   'ephemeris-sky': [
     { q: 'Which house systems does Ephemeris Sky support?', a: 'Six: Placidus, Koch, Whole Sign, Equal, Campanus and Regiomontanus. The Ascendant, Midheaven, Descendant and IC are computed with all twelve cusps, drawn on the wheel and listed by sign and degree.' },
-    { q: 'How accurate are the planetary positions?', a: 'Positions are geocentric and tropical, referred to the equinox of date. They are validated against NASA/JPL Horizons across 1900–2100: better than 7 arcminutes for every body, typically under 2.' },
-    { q: 'What if the birth time is unknown?', a: 'Positions still compute. Houses and angles are left out, with an explanation, rather than calculated from an assumed noon, and Moon contacts carry the range the missing time leaves open.' },
+    { q: 'How accurate are the planetary positions?', a: 'Positions are geocentric and tropical, referred to the equinox of date. They are computed on your device from NASA/JPL’s DE440 ephemeris and agree with NASA/JPL Horizons within 5 arcseconds for every body (checked 1900–2100).' },
+    { q: 'What if the birth time is unknown?', a: 'Positions are calculated for noon at the birth place. Houses and angles are left out, with an explanation, and Moon contacts carry the range the missing time leaves open.' },
     { q: 'Does Ephemeris Sky write horoscopes or predictions?', a: 'No. It computes positions, aspects, houses, dignities, returns and cycle dates and shows the numbers. It does not interpret a chart or predict anything.' },
   ],
   'kerf-calc': [
