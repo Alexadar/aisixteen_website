@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}(function(){var c=null;try{c=localStorage.getItem('aisixteen-consent')}catch(e){}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:c==='granted'?'granted':'denied'});gtag('set','ads_data_redaction',true);gtag('js',new Date());gtag('config','G-ERJCC9X0NY');window.aisApps={"1563057204":["appstore_skyscraper_frog","Skyscraper Frog"],"1570841203":["appstore_golden_ratio_calculator","Golden Ratio Calculator"],"1570956847":["appstore_golden_ratio_calculator_lite","Golden Ratio Calculator Lite"],"1603883417":["appstore_indox_text","Indox Text"],"1631148042":["appstore_typing_mill","Typing Mill"],"6782659268":["appstore_ephemeris_sky","Ephemeris Sky"],"6787524729":["appstore_overtone_lab","Overtone Lab"],"6497066161":["appstore_big_pink_cat","Big Pink Cat"],"6752858611":["appstore_monstro_shooter","Monstro Shooter"],"6788179502":["appstore_kerf_calc","Kerf Calc"],"6788926819":["appstore_truecourse_e6b","TrueCourse E6B"],"6794748918":["appstore_earth_around","Earth Around"],"6795571481":["appstore_marine_nav","Marine Nav"],"6795570043":["appstore_par","Par"],"6796056413":["appstore_storypole","Storypole"],"6799999307":["appstore_aircore","AirCore"]};if(location.hostname==='aisixteen.com'){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-ERJCC9X0NY';document.head.appendChild(s)}})()</script>
+<title>&quot;Duct sizing: friction rate or velocity?&quot; | AirCore</title>
+<meta name="description" content="Equal-friction duct sizing at 0.08 to 0.10 in. w.c. per 100 ft vs velocity limits, round and rectangular equivalent diameter, and a worked 1,000 cfm example.">
+<link rel="canonical" href="https://aisixteen.com/aircore/blog/duct-sizing-friction-rate-vs-velocity/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0b1020">
+<meta property="og:type" content="article">
+<meta property="og:title" content="&quot;Duct sizing: friction rate or velocity?&quot; | AirCore">
+<meta property="og:description" content="Equal-friction duct sizing at 0.08 to 0.10 in. w.c. per 100 ft vs velocity limits, round and rectangular equivalent diameter, and a worked 1,000 cfm example.">
+<meta property="og:url" content="https://aisixteen.com/aircore/blog/duct-sizing-friction-rate-vs-velocity/">
+<meta property="og:site_name" content="AISixteen">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="&quot;Duct sizing: friction rate or velocity?&quot; | AirCore">
+<meta name="twitter:description" content="Equal-friction duct sizing at 0.08 to 0.10 in. w.c. per 100 ft vs velocity limits, round and rectangular equivalent diameter, and a worked 1,000 cfm example.">
+<meta property="og:image" content="https://aisixteen.com/aircore/screenshot.png">
+<meta property="og:image:alt" content="AirCore screenshot">
+<meta name="twitter:image" content="https://aisixteen.com/aircore/screenshot.png">
+<meta name="apple-itunes-app" content="app-id=6799999307">
+<meta property="article:published_time" content="2026-12-08">
+<meta property="article:modified_time" content="2026-12-08">
+<meta name="author" content="AISixteen">
+<link rel="icon" type="image/png" href="/logo.png">
+<link rel="apple-touch-icon" href="/logo.png">
+<link rel="preload" href="/assets/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=d9accff45b">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://aisixteen.com/#organization","name":"AISixteen","url":"https://aisixteen.com/","logo":{"@type":"ImageObject","url":"https://aisixteen.com/logo.png","width":304,"height":348},"alternateName":"Koreniuk Oleksandr","description":"Independent, one-person developer of offline, buy-once apps for iPhone, iPad, Mac and Apple Watch, sold on the App Store as Koreniuk Oleksandr, and of Aisixteen Fantastic, an open-source kernel of agents.","email":"info@aisixteen.com","founder":{"@type":"Person","name":"Oleksandr Koreniuk","alternateName":"Koreniuk Oleksandr","sameAs":["https://apps.apple.com/us/developer/koreniuk-oleksandr/id1563057206"]},"sameAs":["https://apps.apple.com/us/developer/koreniuk-oleksandr/id1563057206","https://github.com/aisixteen"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://aisixteen.com/aircore/blog/duct-sizing-friction-rate-vs-velocity/#post","mainEntityOfPage":{"@type":"WebPage","@id":"https://aisixteen.com/aircore/blog/duct-sizing-friction-rate-vs-velocity/"},"headline":"\"Duct sizing: friction rate or velocity?\"","description":"Equal-friction duct sizing at 0.08 to 0.10 in. w.c. per 100 ft vs velocity limits, round and rectangular equivalent diameter, and a worked 1,000 cfm example.","datePublished":"2026-12-08","dateModified":"2026-12-08","inLanguage":"en","wordCount":1283,"image":["https://aisixteen.com/aircore/screenshot.png"],"author":{"@type":"Organization","@id":"https://aisixteen.com/#organization","name":"AISixteen","url":"https://aisixteen.com/"},"publisher":{"@type":"Organization","@id":"https://aisixteen.com/#organization","name":"AISixteen","url":"https://aisixteen.com/","logo":{"@type":"ImageObject","url":"https://aisixteen.com/logo.png","width":304,"height":348}},"isPartOf":{"@type":"Blog","@id":"https://aisixteen.com/aircore/blog/#blog","name":"AirCore guides"},"about":{"@type":"SoftwareApplication","@id":"https://aisixteen.com/aircore/#app","name":"AirCore: HVAC Calculator","alternateName":"AirCore","description":"The air-side calculator for HVAC technicians, designers and contractors. Enter any two of dry bulb, wet bulb, dew point, relative humidity, humidity ratio, enthalpy or specific volume and AirCore solves the rest, putting the point on a real psychrometric chart — type a value and the point moves, drag the point and the values follow. Site elevation sits in the toolbar of every screen and every number is corrected to it, so you are not quietly working at sea level. Imperial and metric switch freely without re-rounding, and the physics lives in independently tested modules checked against published reference data.","applicationCategory":"UtilitiesApplication","operatingSystem":"iOS, iPadOS, macOS, watchOS","url":"https://aisixteen.com/aircore/","installUrl":"https://apps.apple.com/app/id6799999307","image":"https://aisixteen.com/aircore/screenshot.png","sameAs":["https://apps.apple.com/app/id6799999307"],"publisher":{"@type":"Organization","@id":"https://aisixteen.com/#organization","name":"AISixteen","url":"https://aisixteen.com/"}}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://aisixteen.com/"},{"@type":"ListItem","position":2,"name":"AirCore","item":"https://aisixteen.com/aircore/"},{"@type":"ListItem","position":3,"name":"Guides","item":"https://aisixteen.com/aircore/blog/"},{"@type":"ListItem","position":4,"name":"\"Duct sizing: friction rate or velocity?\"","item":"https://aisixteen.com/aircore/blog/duct-sizing-friction-rate-vs-velocity/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What friction rate should I use for residential ductwork?","acceptedAnswer":{"@type":"Answer","text":"The one your static budget gives: available static pressure × 100 ÷ total effective length. A figure such as 0.10 is a result, not a default."}},{"@type":"Question","name":"Is 0.10 in. w.c. per 100 ft too high?","acceptedAnswer":{"@type":"Answer","text":"Only if the system is long or the fan is weak. At 0.10 with 300 ft of total effective length the ducts consume 0.30 in. w.c., which the blower must have left after the coil and filter."}},{"@type":"Question","name":"What is the maximum velocity in a supply duct?","acceptedAnswer":{"@type":"Answer","text":"It depends on noise. Residential rigid supply trunks are commonly held to 900 fpm."}},{"@type":"Question","name":"Why is my flex duct larger than the chart says?","acceptedAnswer":{"@type":"Answer","text":"The curve fit and chart here are for galvanised steel. Flexible duct is rougher, and much worse if it is not pulled tight, so it needs its own friction data."}}]}</script>
+</head>
+<body>
+<div class="page acc" style="--accent:#1e90d6"><a class="skip" href="#main">Skip to content</a><header class="site-header"><div class="site-header__inner"><a class="brand" href="/" aria-label="AISixteen home"><img src="/logo-96.webp" alt="" width="28" height="32"/><span class="brand__name">AISixteen</span></a><nav class="nav" aria-label="Main"><a class="nav__link" href="/#apps">Apps</a><a class="nav__link" href="/#guides">Guides</a><a class="nav__link" href="/fantastic/">Fantastic</a><a class="nav__link" href="/about/">About</a><a class="btn btn--primary btn--sm nav__cta" href="mailto:info@aisixteen.com">Get in touch</a></nav></div></header><main id="main"><nav class="crumbs wrap" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/aircore/">AirCore</a></li><li><a href="/aircore/blog/">Guides</a></li><li><span aria-current="page">&quot;Duct sizing: friction rate or velocity?&quot;</span></li></ol></nav><div class="wrap"><article class="article"><header class="article__head"><a class="byapp" href="/aircore/"><img src="/aircore/icon-160.webp" alt="" width="28" height="28"/>AirCore</a><h1 class="article__title">&quot;Duct sizing: friction rate or velocity?&quot;</h1><p class="article__meta"><span>By AISixteen</span><span>Published <time dateTime="2026-12-08">December 8, 2026</time></span><span>6 min read</span></p><p class="answer"><b>Short answer</b>Size ducts by friction rate so the run fits the fan&#x27;s available static pressure, then check velocity so it stays quiet. At 0.08 in. w.c. per 100 ft, 1,000 cfm needs a 14.5 in. round duct at about 870 fpm. In small ducts friction governs; above roughly 1,100 cfm at that rate, a 900 fpm velocity limit governs.</p></header><nav class="toc" aria-labelledby="toc-title"><h2 id="toc-title">In this guide</h2><ol><li><a href="#what-is-equal-friction-duct-sizing">What is equal-friction duct sizing?</a></li><li><a href="#where-does-the-friction-rate-come-from">Where does the friction rate come from?</a></li><li><a href="#when-does-velocity-govern-instead-of-friction">When does velocity govern instead of friction?</a></li><li><a href="#worked-example-what-size-duct-for-1-000-cfm">Worked example: what size duct for 1,000 cfm?</a></li><li><a href="#how-do-you-convert-round-duct-to-rectangular">How do you convert round duct to rectangular?</a></li><li><a href="#does-elevation-change-duct-friction">Does elevation change duct friction?</a></li><li><a href="#where-does-aircore-fit">Where does AirCore fit?</a></li><li><a href="#frequently-asked-questions">Frequently asked questions</a></li><li><a href="#sources">Sources</a></li></ol></nav><div class="prose"><p>Friction rate and velocity are two limits on the same duct, not two competing methods. Friction rate protects the static-pressure budget. Velocity protects against noise. Size by one, check the other, and use whichever asks for the larger duct. The example below is one trunk at 1,000 cfm (472 L/s).</p>
+<h2 id="what-is-equal-friction-duct-sizing">What is equal-friction duct sizing?</h2>
+<p>Every section of the system is sized for the same pressure loss per unit length, commonly 0.08 to 0.10 in. w.c. per 100 ft (0.65 to 0.82 Pa/m) in low-pressure comfort systems. Given the airflow in a section and the design friction rate, the friction chart gives one round diameter.</p>
+<p>For round galvanised steel duct carrying standard air, the friction chart is closely matched by a curve fit that is widely used in duct calculators:</p>
+<p><strong>Δp per 100 ft = 0.109136 × cfm^1.9 ÷ d^5.02</strong>, with d in inches and Δp in in. w.c.</p>
+<p>Solved for diameter: <strong>d = (0.109136 × cfm^1.9 ÷ friction rate)^(1/5.02)</strong>.</p>
+<p>The exponent on diameter is about 5, so going from 14 in. to 12 in. more than doubles the friction at the same airflow.</p>
+<h2 id="where-does-the-friction-rate-come-from">Where does the friction rate come from?</h2>
+<p>Not from habit. It comes from the static pressure the fan has left over for the ductwork:</p>
+<p><strong>Friction rate = available static pressure × 100 ÷ total effective length</strong></p>
+<p>Available static pressure is the fan&#39;s external static at design airflow minus the coil, filter, grilles, registers and dampers. Total effective length is the measured length of the longest supply run plus the longest return run, plus the equivalent length of every fitting in them.</p>
+<p>Example: 0.20 in. w.c. available and 250 ft total effective length gives 0.20 × 100 ÷ 250 = 0.08 in. w.c. per 100 ft. With the same 0.20 in. w.c. and 400 ft, the rate is 0.05 and every duct is larger.</p>
+<h2 id="when-does-velocity-govern-instead-of-friction">When does velocity govern instead of friction?</h2>
+<p>When the equal-friction size produces a velocity that is too loud for the space. Velocity is <strong>V = cfm ÷ area in ft²</strong>. At a constant friction rate, velocity climbs with airflow:</p>
+<div class="table-wrap" tabindex="0" role="group" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Airflow (cfm)</th>
+<th>Round size at 0.08 in. w.c./100 ft</th>
+<th>Velocity (fpm)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>100</td>
+<td>6.1 in.</td>
+<td>500</td>
+</tr>
+<tr>
+<td>200</td>
+<td>7.9 in.</td>
+<td>590</td>
+</tr>
+<tr>
+<td>400</td>
+<td>10.3 in.</td>
+<td>700</td>
+</tr>
+<tr>
+<td>1,000</td>
+<td>14.5 in.</td>
+<td>870</td>
+</tr>
+<tr>
+<td>2,000</td>
+<td>18.9 in.</td>
+<td>1,030</td>
+</tr>
+</tbody></table></div>
+<p>So in branches friction governs and velocity stays low. In trunks velocity eventually passes the limit, and the trunk has to be larger than the friction rate alone requires. At 0.08 in. w.c. per 100 ft the crossover with a 900 fpm limit is a little above 1,100 cfm.</p>
+<p>The limit depends on the duct&#39;s job and what is on the other side of the wall. ACCA Manual D gives residential limits, commonly cited as 900 fpm maximum for rigid supply trunks and 700 fpm for return trunks; confirm against the edition your jurisdiction uses. Commercial work sets velocity from the room&#39;s noise criterion: lower over quiet occupied spaces, higher in shafts and mechanical rooms.</p>
+<p>The reverse view, fixing velocity first, shows what it costs in static for 1,000 cfm in round duct:</p>
+<div class="table-wrap" tabindex="0" role="group" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Velocity (fpm)</th>
+<th>Round size</th>
+<th>Friction (in. w.c./100 ft)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>700</td>
+<td>16.2 in.</td>
+<td>0.047</td>
+</tr>
+<tr>
+<td>900</td>
+<td>14.3 in.</td>
+<td>0.088</td>
+</tr>
+<tr>
+<td>1,200</td>
+<td>12.4 in.</td>
+<td>0.18</td>
+</tr>
+<tr>
+<td>1,500</td>
+<td>11.1 in.</td>
+<td>0.32</td>
+</tr>
+</tbody></table></div>
+<h2 id="worked-example-what-size-duct-for-1-000-cfm">Worked example: what size duct for 1,000 cfm?</h2>
+<p>Supply trunk, 1,000 cfm, design friction rate 0.08 in. w.c. per 100 ft, velocity limit 900 fpm.</p>
+<ol>
+<li><strong>Exact diameter:</strong> d = (0.109136 × 1,000^1.9 ÷ 0.08)^(1/5.02) = <strong>14.5 in.</strong> (At 0.10 the answer is 13.9 in.)</li>
+<li><strong>Velocity at 14.5 in.:</strong> area = π × (14.5 ÷ 12)² ÷ 4 = 1.15 ft², so V = 1,000 ÷ 1.15 = <strong>about 870 fpm</strong>. Under the limit.</li>
+<li><strong>Pick a standard size:</strong></li>
+</ol>
+<div class="table-wrap" tabindex="0" role="group" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Round size</th>
+<th>Area (ft²)</th>
+<th>Velocity (fpm)</th>
+<th>Friction (in. w.c./100 ft)</th>
+<th>Velocity pressure (in. w.c.)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>12 in.</td>
+<td>0.785</td>
+<td>1,273</td>
+<td>0.209</td>
+<td>0.101</td>
+</tr>
+<tr>
+<td>14 in.</td>
+<td>1.069</td>
+<td>935</td>
+<td>0.097</td>
+<td>0.055</td>
+</tr>
+<tr>
+<td>16 in.</td>
+<td>1.396</td>
+<td>716</td>
+<td>0.049</td>
+<td>0.032</td>
+</tr>
+</tbody></table></div>
+<p>Velocity pressure is (V ÷ 4005)² for standard air.</p>
+<p>The 14 in. duct is over both limits: 0.097 against 0.08, and 935 fpm against 900. <strong>The 16 in. duct satisfies both.</strong> With a design rate of 0.10 and a trunk in a mechanical space, 14 in. would be acceptable.</p>
+<h2 id="how-do-you-convert-round-duct-to-rectangular">How do you convert round duct to rectangular?</h2>
+<p>With the equivalent diameter, which is the round size that has the same friction loss at the same airflow, not the same area:</p>
+<p><strong>De = 1.30 × (a × b)^0.625 ÷ (a + b)^0.25</strong>, with sides a and b in inches.</p>
+<p>Rectangular options near the 14.5 in. target for 1,000 cfm:</p>
+<div class="table-wrap" tabindex="0" role="group" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Size (in.)</th>
+<th>Aspect ratio</th>
+<th>Equivalent diameter</th>
+<th>Friction (in. w.c./100 ft)</th>
+<th>Velocity on actual area (fpm)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>14 × 12</td>
+<td>1.2</td>
+<td>14.2 in.</td>
+<td>0.091</td>
+<td>857</td>
+</tr>
+<tr>
+<td>18 × 10</td>
+<td>1.8</td>
+<td>14.5 in.</td>
+<td>0.081</td>
+<td>800</td>
+</tr>
+<tr>
+<td>24 × 8</td>
+<td>3.0</td>
+<td>14.6 in.</td>
+<td>0.078</td>
+<td>750</td>
+</tr>
+</tbody></table></div>
+<p>Two things to notice. A rectangular duct always needs more area than the round duct it matches: 24 × 8 is 1.33 ft² against 1.15 ft² for 14.5 in. round. And matching by area fails: 16 × 10 has 160 in², slightly more than a 14 in. round duct&#39;s 154 in², yet its equivalent diameter is 13.7 in. and its friction is 0.106 in. w.c. per 100 ft, worse than the round 14. Flatter ducts also use more sheet metal, so keep the aspect ratio low where the space allows.</p>
+<h2 id="does-elevation-change-duct-friction">Does elevation change duct friction?</h2>
+<p>Yes. The friction chart is drawn for standard air at 0.075 lb/ft³. Thinner air loses less pressure at the same cfm, roughly in proportion to density, but it also carries less heat per cfm, so the design airflow itself goes up. See <a href="/aircore/blog/altitude-correction-for-hvac-air-calculations/">altitude correction for HVAC air calculations</a> for the density ratio, and <a href="/aircore/blog/fan-laws-at-altitude/">fan laws at altitude</a> for what the fan does with it.</p>
+<h2 id="where-does-aircore-fit">Where does AirCore fit?</h2>
+<p><a href="/aircore/">AirCore: HVAC Calculator</a> sizes duct from a friction rate, at the site elevation set in its toolbar, in imperial or metric units. AirCore has no fitting library, so the total effective length and the available static pressure are yours to work out.</p>
+<h2 id="frequently-asked-questions">Frequently asked questions</h2>
+<h3 id="what-friction-rate-should-i-use-for-residential-ductwork">What friction rate should I use for residential ductwork?</h3>
+<p>The one your static budget gives: available static pressure × 100 ÷ total effective length. A figure such as 0.10 is a result, not a default.</p>
+<h3 id="is-0-10-in-w-c-per-100-ft-too-high">Is 0.10 in. w.c. per 100 ft too high?</h3>
+<p>Only if the system is long or the fan is weak. At 0.10 with 300 ft of total effective length the ducts consume 0.30 in. w.c., which the blower must have left after the coil and filter.</p>
+<h3 id="what-is-the-maximum-velocity-in-a-supply-duct">What is the maximum velocity in a supply duct?</h3>
+<p>It depends on noise. Residential rigid supply trunks are commonly held to 900 fpm.</p>
+<h3 id="why-is-my-flex-duct-larger-than-the-chart-says">Why is my flex duct larger than the chart says?</h3>
+<p>The curve fit and chart here are for galvanised steel. Flexible duct is rougher, and much worse if it is not pulled tight, so it needs its own friction data.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li>ASHRAE, <em>Handbook: Fundamentals</em>, chapter 21, Duct Design (friction chart, equivalent diameter of rectangular duct, equal-friction and static-regain methods).</li>
+<li>ACCA, <em>Manual D: Residential Duct Systems</em> (available static pressure, total effective length, friction rate, velocity limits).</li>
+<li>SMACNA, <em>HVAC Systems: Duct Design</em> (duct sizing procedures, aspect ratio).</li>
+</ul>
+</div><aside class="app-cta acc" style="--accent:#1e90d6" aria-label="About AirCore"><img class="app-cta__icon" src="/aircore/icon-160.webp" alt="" width="72" height="72" loading="lazy" decoding="async"/><div><h2 class="app-cta__name">AirCore</h2><p class="app-cta__text">The offline air-side HVAC calculator. On-device, no account, works offline.</p></div><div class="app-cta__actions"><a class="btn btn--appstore" href="https://apps.apple.com/app/id6799999307" target="_blank" rel="noreferrer" aria-label="Download AirCore on the App Store"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M16.365 1.43c0 1.14-.42 2.2-1.12 2.98-.85.94-2.24 1.66-3.4 1.57-.13-1.1.44-2.28 1.1-3.02.75-.85 2.06-1.5 3.42-1.53zM20.44 17.1c-.55 1.27-.82 1.84-1.53 2.97-.99 1.57-2.38 3.53-4.1 3.54-1.53.02-1.92-1-4-1-2.07 0-2.5.98-4.03 1.02-1.72.03-3.03-1.7-4.02-3.27-2.77-4.4-3.06-9.55-1.35-12.3 1.21-1.94 3.13-3.08 4.93-3.08 1.84 0 2.99 1.01 4.5 1.01 1.47 0 2.36-1.01 4.5-1.01 1.6 0 3.3.87 4.5 2.38-3.96 2.17-3.31 7.82.6 9.62z"></path></svg><span class="as-lines"><span class="as-top">Download on the</span><span class="as-big">App Store</span></span></a><a class="tlink" href="/aircore/">What AirCore does</a></div></aside><section class="related" aria-labelledby="related-title"><h2 class="h2" id="related-title">More AirCore guides</h2><ul class="posts posts--rows"><li><a class="post-card acc" href="/aircore/blog/fan-laws-at-altitude/" style="--accent:#1e90d6"><h3 class="post-card__title">How do the fan laws work at altitude?</h3><p class="post-card__desc">The three fan laws with their density terms, what a fan does at 5,280 ft compared with sea level, and a worked example speeding a fan up from 1,150 to 1,400 rpm.</p><span class="post-card__meta"><time dateTime="2026-12-08">December 8, 2026</time> · 6 min read</span></a></li><li><a class="post-card acc" href="/aircore/blog/how-to-read-a-psychrometric-chart/" style="--accent:#1e90d6"><h3 class="post-card__title">How do you read a psychrometric chart?</h3><p class="post-card__desc">The axes, saturation curve and five line families of a psychrometric chart, a worked 84 °F db / 60 °F wb example, and why the chart changes with elevation.</p><span class="post-card__meta"><time dateTime="2026-12-08">December 8, 2026</time> · 6 min read</span></a></li><li><a class="post-card acc" href="/aircore/blog/altitude-correction-for-hvac-air-calculations/" style="--accent:#1e90d6"><h3 class="post-card__title">Why does altitude change HVAC air calculations?</h3><p class="post-card__desc">The 1.08, 4840 and 4.5 factors assume sea-level air. Where they come from, how to correct them for elevation, and a worked airflow example at 5,000 ft.</p><span class="post-card__meta"><time dateTime="2026-11-24">November 24, 2026</time> · 5 min read</span></a></li></ul></section></article></div></main><footer class="site-footer"><div class="wrap"><div class="footer"><div><div class="footer__brand-row"><img src="/logo-96.webp" alt="" width="28" height="32"/><span>AISixteen</span></div><p>Small, private apps for iPhone, iPad, Mac and Apple Watch, made by one independent developer, and Fantastic, an open-source kernel of agents.</p><a class="btn btn--ghost btn--sm" href="mailto:info@aisixteen.com">info@aisixteen.com</a></div><nav aria-label="Apps"><h2>Apps</h2><ul class="footer__apps"><li><a href="/ephemeris-sky/">Ephemeris Sky</a></li><li><a href="/overtone-lab/">Overtone Lab</a></li><li><a href="/indox-text/">Indox Text</a></li><li><a href="/typing-mill/">Typing Mill</a></li><li><a href="/golden-ratio-calculator/">Golden Ratio Calculator</a></li><li><a href="/golden-ratio-calculator-lite/">Golden Ratio Calculator Lite</a></li><li><a href="/big-pink-cat/">Big Pink Cat</a></li><li><a href="/skyscraper-frog/">Skyscraper Frog</a></li><li><a href="/monstro-shooter/">Monstro Shooter</a></li><li><a href="/kerf-calc/">Kerf Calc</a></li><li><a href="/truecourse-e6b/">TrueCourse E6B</a></li><li><a href="/earth-around/">Earth Around</a></li><li><a href="/marine-nav/">Marine Nav</a></li><li><a href="/par/">Par</a></li><li><a href="/storypole/">Storypole</a></li><li><a href="/aircore/">AirCore</a></li></ul></nav><nav aria-label="More"><h2>Guides</h2><ul><li><a href="/ephemeris-sky/blog/">Ephemeris Sky guides</a></li><li><a href="/overtone-lab/blog/">Overtone Lab guides</a></li><li><a href="/indox-text/blog/">Indox Text guides</a></li><li><a href="/typing-mill/blog/">Typing Mill guides</a></li><li><a href="/golden-ratio-calculator/blog/">Golden Ratio Calculator guides</a></li><li><a href="/kerf-calc/blog/">Kerf Calc guides</a></li><li><a href="/truecourse-e6b/blog/">TrueCourse E6B guides</a></li><li><a href="/earth-around/blog/">Earth Around guides</a></li><li><a href="/marine-nav/blog/">Marine Nav guides</a></li><li><a href="/par/blog/">Par guides</a></li><li><a href="/storypole/blog/">Storypole guides</a></li><li><a href="/aircore/blog/">AirCore guides</a></li></ul><h2 style="margin-top:22px">AISixteen</h2><ul><li><a href="/about/">About AISixteen</a></li><li><a href="/fantastic/">Fantastic</a></li><li><a href="/#privacy">Privacy</a></li><li><button type="button" class="footer__linkbtn" data-consent-open="true">Cookie settings</button></li><li><a href="https://apps.apple.com/us/developer/koreniuk-oleksandr/id1563057206" target="_blank" rel="noreferrer">App Store developer page</a></li><li><a href="https://github.com/aisixteen" target="_blank" rel="noreferrer">GitHub</a></li></ul></nav></div><div class="footer__bottom"><span>© 2026 AISixteen</span><span>Apps: no accounts, no tracking.</span></div></div></footer></div>
+<script src="/assets/site.js?v=d9accff45b" defer></script>
+</body>
+</html>

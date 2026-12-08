@@ -2937,9 +2937,356 @@ Close enough that a 4" sphere cannot pass between them under the International R
 - NIST Voluntary Product Standard PS 20, *American Softwood Lumber Standard* (dressed sizes of lumber).
 - International Residential Code 2021, section R312.1.3, Opening limitations: [codes.iccsafe.org](https://codes.iccsafe.org/content/IRC2021P2/chapter-3-building-planning)
 
+### "Duct sizing: friction rate or velocity?"
+
+URL: https://aisixteen.com/aircore/blog/duct-sizing-friction-rate-vs-velocity/ · App: AirCore (https://aisixteen.com/aircore/) · Published: 2026-12-08
+
+Short answer: Size ducts by friction rate so the run fits the fan's available static pressure, then check velocity so it stays quiet. At 0.08 in. w.c. per 100 ft, 1,000 cfm needs a 14.5 in. round duct at about 870 fpm. In small ducts friction governs; above roughly 1,100 cfm at that rate, a 900 fpm velocity limit governs.
+
+Friction rate and velocity are two limits on the same duct, not two competing methods. Friction rate protects the static-pressure budget. Velocity protects against noise. Size by one, check the other, and use whichever asks for the larger duct. The example below is one trunk at 1,000 cfm (472 L/s).
+
+#### What is equal-friction duct sizing?
+
+Every section of the system is sized for the same pressure loss per unit length, commonly 0.08 to 0.10 in. w.c. per 100 ft (0.65 to 0.82 Pa/m) in low-pressure comfort systems. Given the airflow in a section and the design friction rate, the friction chart gives one round diameter.
+
+For round galvanised steel duct carrying standard air, the friction chart is closely matched by a curve fit that is widely used in duct calculators:
+
+**Δp per 100 ft = 0.109136 × cfm^1.9 ÷ d^5.02**, with d in inches and Δp in in. w.c.
+
+Solved for diameter: **d = (0.109136 × cfm^1.9 ÷ friction rate)^(1/5.02)**.
+
+The exponent on diameter is about 5, so going from 14 in. to 12 in. more than doubles the friction at the same airflow.
+
+#### Where does the friction rate come from?
+
+Not from habit. It comes from the static pressure the fan has left over for the ductwork:
+
+**Friction rate = available static pressure × 100 ÷ total effective length**
+
+Available static pressure is the fan's external static at design airflow minus the coil, filter, grilles, registers and dampers. Total effective length is the measured length of the longest supply run plus the longest return run, plus the equivalent length of every fitting in them.
+
+Example: 0.20 in. w.c. available and 250 ft total effective length gives 0.20 × 100 ÷ 250 = 0.08 in. w.c. per 100 ft. With the same 0.20 in. w.c. and 400 ft, the rate is 0.05 and every duct is larger.
+
+#### When does velocity govern instead of friction?
+
+When the equal-friction size produces a velocity that is too loud for the space. Velocity is **V = cfm ÷ area in ft²**. At a constant friction rate, velocity climbs with airflow:
+
+| Airflow (cfm) | Round size at 0.08 in. w.c./100 ft | Velocity (fpm) |
+|---|---|---|
+| 100 | 6.1 in. | 500 |
+| 200 | 7.9 in. | 590 |
+| 400 | 10.3 in. | 700 |
+| 1,000 | 14.5 in. | 870 |
+| 2,000 | 18.9 in. | 1,030 |
+
+So in branches friction governs and velocity stays low. In trunks velocity eventually passes the limit, and the trunk has to be larger than the friction rate alone requires. At 0.08 in. w.c. per 100 ft the crossover with a 900 fpm limit is a little above 1,100 cfm.
+
+The limit depends on the duct's job and what is on the other side of the wall. ACCA Manual D gives residential limits, commonly cited as 900 fpm maximum for rigid supply trunks and 700 fpm for return trunks; confirm against the edition your jurisdiction uses. Commercial work sets velocity from the room's noise criterion: lower over quiet occupied spaces, higher in shafts and mechanical rooms.
+
+The reverse view, fixing velocity first, shows what it costs in static for 1,000 cfm in round duct:
+
+| Velocity (fpm) | Round size | Friction (in. w.c./100 ft) |
+|---|---|---|
+| 700 | 16.2 in. | 0.047 |
+| 900 | 14.3 in. | 0.088 |
+| 1,200 | 12.4 in. | 0.18 |
+| 1,500 | 11.1 in. | 0.32 |
+
+#### Worked example: what size duct for 1,000 cfm?
+
+Supply trunk, 1,000 cfm, design friction rate 0.08 in. w.c. per 100 ft, velocity limit 900 fpm.
+
+1. **Exact diameter:** d = (0.109136 × 1,000^1.9 ÷ 0.08)^(1/5.02) = **14.5 in.** (At 0.10 the answer is 13.9 in.)
+2. **Velocity at 14.5 in.:** area = π × (14.5 ÷ 12)² ÷ 4 = 1.15 ft², so V = 1,000 ÷ 1.15 = **about 870 fpm**. Under the limit.
+3. **Pick a standard size:**
+
+| Round size | Area (ft²) | Velocity (fpm) | Friction (in. w.c./100 ft) | Velocity pressure (in. w.c.) |
+|---|---|---|---|---|
+| 12 in. | 0.785 | 1,273 | 0.209 | 0.101 |
+| 14 in. | 1.069 | 935 | 0.097 | 0.055 |
+| 16 in. | 1.396 | 716 | 0.049 | 0.032 |
+
+Velocity pressure is (V ÷ 4005)² for standard air.
+
+The 14 in. duct is over both limits: 0.097 against 0.08, and 935 fpm against 900. **The 16 in. duct satisfies both.** With a design rate of 0.10 and a trunk in a mechanical space, 14 in. would be acceptable.
+
+#### How do you convert round duct to rectangular?
+
+With the equivalent diameter, which is the round size that has the same friction loss at the same airflow, not the same area:
+
+**De = 1.30 × (a × b)^0.625 ÷ (a + b)^0.25**, with sides a and b in inches.
+
+Rectangular options near the 14.5 in. target for 1,000 cfm:
+
+| Size (in.) | Aspect ratio | Equivalent diameter | Friction (in. w.c./100 ft) | Velocity on actual area (fpm) |
+|---|---|---|---|---|
+| 14 × 12 | 1.2 | 14.2 in. | 0.091 | 857 |
+| 18 × 10 | 1.8 | 14.5 in. | 0.081 | 800 |
+| 24 × 8 | 3.0 | 14.6 in. | 0.078 | 750 |
+
+Two things to notice. A rectangular duct always needs more area than the round duct it matches: 24 × 8 is 1.33 ft² against 1.15 ft² for 14.5 in. round. And matching by area fails: 16 × 10 has 160 in², slightly more than a 14 in. round duct's 154 in², yet its equivalent diameter is 13.7 in. and its friction is 0.106 in. w.c. per 100 ft, worse than the round 14. Flatter ducts also use more sheet metal, so keep the aspect ratio low where the space allows.
+
+#### Does elevation change duct friction?
+
+Yes. The friction chart is drawn for standard air at 0.075 lb/ft³. Thinner air loses less pressure at the same cfm, roughly in proportion to density, but it also carries less heat per cfm, so the design airflow itself goes up. See [altitude correction for HVAC air calculations](https://aisixteen.com/aircore/blog/altitude-correction-for-hvac-air-calculations/) for the density ratio, and [fan laws at altitude](https://aisixteen.com/aircore/blog/fan-laws-at-altitude/) for what the fan does with it.
+
+#### Where does AirCore fit?
+
+[AirCore: HVAC Calculator](https://aisixteen.com/aircore/) sizes duct from a friction rate, at the site elevation set in its toolbar, in imperial or metric units. AirCore has no fitting library, so the total effective length and the available static pressure are yours to work out.
+
+#### Frequently asked questions
+
+##### What friction rate should I use for residential ductwork?
+
+The one your static budget gives: available static pressure × 100 ÷ total effective length. A figure such as 0.10 is a result, not a default.
+
+##### Is 0.10 in. w.c. per 100 ft too high?
+
+Only if the system is long or the fan is weak. At 0.10 with 300 ft of total effective length the ducts consume 0.30 in. w.c., which the blower must have left after the coil and filter.
+
+##### What is the maximum velocity in a supply duct?
+
+It depends on noise. Residential rigid supply trunks are commonly held to 900 fpm.
+
+##### Why is my flex duct larger than the chart says?
+
+The curve fit and chart here are for galvanised steel. Flexible duct is rougher, and much worse if it is not pulled tight, so it needs its own friction data.
+
+#### Sources
+
+- ASHRAE, *Handbook: Fundamentals*, chapter 21, Duct Design (friction chart, equivalent diameter of rectangular duct, equal-friction and static-regain methods).
+- ACCA, *Manual D: Residential Duct Systems* (available static pressure, total effective length, friction rate, velocity limits).
+- SMACNA, *HVAC Systems: Duct Design* (duct sizing procedures, aspect ratio).
+
+### How do the fan laws work at altitude?
+
+URL: https://aisixteen.com/aircore/blog/fan-laws-at-altitude/ · App: AirCore (https://aisixteen.com/aircore/) · Published: 2026-12-08
+
+Short answer: For one fan in one system, airflow varies with rpm, static pressure with rpm squared and power with rpm cubed. Pressure and power also vary directly with air density; airflow in cfm does not. At 5,280 ft the density ratio is 0.82, so a fan at the same rpm moves the same cfm with 18% less mass flow, static pressure and power.
+
+The fan laws predict how a fan behaves when its speed or the air density changes, as long as the fan and the duct system stay the same. This guide states them with the density terms, shows what changes at 5,280 ft (1,609 m), and works one speed change from 1,150 to 1,400 rpm.
+
+#### What are the three fan laws?
+
+For the same fan (same wheel diameter) on the same system, with subscript 1 for the known condition and 2 for the new one:
+
+| Law | Equation | In words |
+|---|---|---|
+| 1. Airflow | Q₂ = Q₁ × (N₂ ÷ N₁) | cfm is proportional to rpm |
+| 2. Pressure | P₂ = P₁ × (N₂ ÷ N₁)² × (ρ₂ ÷ ρ₁) | static, velocity and total pressure go with rpm squared and with density |
+| 3. Power | W₂ = W₁ × (N₂ ÷ N₁)³ × (ρ₂ ÷ ρ₁) | brake horsepower goes with rpm cubed and with density |
+
+Q is airflow in cfm, N is speed in rpm, P is pressure in in. w.c., W is brake horsepower and ρ is air density in lb/ft³.
+
+Density does not appear in the first law. A fan is a constant-volume machine: at a given speed on a given system it moves the same cubic feet per minute whether the air is dense or thin.
+
+#### What changes for a fan at 5,280 ft?
+
+Barometric pressure from the ASHRAE standard atmosphere is p = 14.696 × (1 − 6.8754 × 10⁻⁶ × Z)^5.2559. At Z = 5,280 ft that is 12.10 psia. At the same temperature, density is proportional to pressure, so the density ratio is 12.10 ÷ 14.696 = **0.823**, and standard air at 0.075 lb/ft³ becomes 0.0618 lb/ft³.
+
+At the same rpm on the same ductwork:
+
+| Quantity | Change at 5,280 ft | Why |
+|---|---|---|
+| Airflow (cfm) | none | first law has no density term |
+| Mass flow (lb/h) | × 0.823 | mass = cfm × density |
+| Static pressure | × 0.823 | second law |
+| Brake horsepower | × 0.823 | third law |
+
+The system does not fight this. Duct and coil pressure losses at a given cfm also fall in proportion to density, so the fan curve and the system curve drop together and still cross at the same cfm.
+
+| Elevation (ft) | Pressure (psia) | Density ratio |
+|---|---|---|
+| 0 | 14.70 | 1.000 |
+| 2,500 | 13.42 | 0.913 |
+| 5,000 | 12.23 | 0.832 |
+| 5,280 | 12.10 | 0.823 |
+| 7,500 | 11.13 | 0.757 |
+| 10,000 | 10.11 | 0.688 |
+
+A fan that reads correctly on a flow hood can still deliver 18% less heating or cooling than a sea-level design expects. The air-side heat factors that go with this are in [altitude correction for HVAC air calculations](https://aisixteen.com/aircore/blog/altitude-correction-for-hvac-air-calculations/).
+
+#### Worked example: what happens from 1,150 to 1,400 rpm?
+
+A supply fan is measured at **1,150 rpm, 4,000 cfm, 1.20 in. w.c. static pressure and 1.50 bhp** in standard air. The sheave is changed to give 1,400 rpm. Nothing else in the system changes.
+
+Speed ratio: 1,400 ÷ 1,150 = **1.2174**. Squared: 1.4820. Cubed: 1.8042.
+
+- **Airflow:** 4,000 × 1.2174 = **4,870 cfm**
+- **Static pressure:** 1.20 × 1.4820 = **1.78 in. w.c.**
+- **Power:** 1.50 × 1.8042 = **2.71 bhp**
+
+A 22% speed increase costs 80% more power. A 2 hp motor that carried 1.50 bhp is overloaded at 2.71 bhp.
+
+Now put the same fan and ductwork at 5,280 ft, density ratio 0.823. Mass flow is cfm × density × 60:
+
+| Condition | cfm | Static (in. w.c.) | bhp | Mass flow (lb/h) |
+|---|---|---|---|---|
+| Sea level, 1,150 rpm | 4,000 | 1.20 | 1.50 | 18,000 |
+| Sea level, 1,400 rpm | 4,870 | 1.78 | 2.71 | 21,910 |
+| 5,280 ft, 1,150 rpm | 4,000 | 0.99 | 1.24 | 14,820 |
+| 5,280 ft, 1,400 rpm | 4,870 | 1.46 | 2.23 | 18,040 |
+
+The working for the last row: static = 1.20 × 1.4820 × 0.823 = 1.46 in. w.c.; power = 1.50 × 1.8042 × 0.823 = 2.23 bhp; mass flow = 4,870 × 0.0618 × 60 = 18,040 lb/h.
+
+The first and last rows carry the same mass of air. Restoring sea-level mass flow needs the cfm raised by 1 ÷ 0.823 = 1.2145, and 1,150 × 1.2145 = 1,397 rpm. So at 5,280 ft this fan must turn about 1,400 rpm to carry the heat it carried at 1,150 rpm at sea level, and doing so takes 1.46 in. w.c. and 2.23 bhp instead of 1.20 in. w.c. and 1.50 bhp. Holding mass flow constant at altitude multiplies rpm by 1 ÷ ratio, static pressure by 1 ÷ ratio, and power by 1 ÷ ratio squared.
+
+#### How do you use a sea-level fan table at altitude?
+
+Manufacturer fan tables and curves are published for standard air, 0.075 lb/ft³. To select for a site at elevation:
+
+1. Keep the required cfm as it is. This should already be the altitude-corrected airflow.
+2. Divide the required actual static pressure by the density ratio. For 1.20 in. w.c. actual at 5,280 ft, enter the table at 1.20 ÷ 0.823 = 1.46 in. w.c.
+3. Read rpm and bhp at that point. The rpm is the real rpm.
+4. Multiply the table bhp by the density ratio to get the real bhp at the site.
+
+Power rises with density, so size the motor for the coldest air the fan will handle.
+
+#### When do the fan laws not apply?
+
+- When the system changes: a damper moves, a filter loads, a VAV box closes. The laws follow one system curve only.
+- When comparing different fans, or the same model in a different wheel diameter. That needs the diameter terms, which are left out here.
+- When the new speed is beyond the fan's rated maximum rpm.
+
+#### Where does AirCore fit?
+
+[AirCore: HVAC Calculator](https://aisixteen.com/aircore/) includes the fan laws as one of its tools. Site elevation is set in the toolbar of every screen and its numbers are corrected to it, so the density ratio above does not have to be carried by hand. AirCore does not hold manufacturer fan curves; the starting point is a measured or catalogue condition that you enter.
+
+Related: [duct sizing by friction rate or velocity](https://aisixteen.com/aircore/blog/duct-sizing-friction-rate-vs-velocity/) and [how to read a psychrometric chart](https://aisixteen.com/aircore/blog/how-to-read-a-psychrometric-chart/).
+
+#### Frequently asked questions
+
+##### Does a fan move less cfm at altitude?
+
+No. At the same rpm on the same system it moves the same cfm. It moves fewer pounds of air, so it carries less heat.
+
+##### How much does fan horsepower rise if I increase rpm by 10%?
+
+By 33%, because 1.10³ = 1.331. Static pressure rises 21% and airflow 10%.
+
+##### Do I need a bigger motor at altitude?
+
+At the same rpm, no: the fan draws less power in thin air. If the fan is sped up to restore mass flow, yes, possibly: power rises by 1 ÷ density ratio squared, about 48% at 5,280 ft.
+
+##### Does temperature change fan performance the same way?
+
+Yes. Density is what matters, whatever the cause. Use the ratio of actual density to 0.075 lb/ft³; for dry air that is (p ÷ 14.696) × (530 ÷ (t + 460)) with t in °F.
+
+#### Sources
+
+- ASHRAE, *Handbook: HVAC Systems and Equipment*, chapter 21, Fans (fan laws, effect of air density, system effect).
+- ASHRAE, *Handbook: Fundamentals*, chapter 1, Psychrometrics (standard atmosphere equation, density of standard air).
+- AMCA Publication 201, *Fans and Systems* (fan performance at non-standard density).
+
+### How do you read a psychrometric chart?
+
+URL: https://aisixteen.com/aircore/blog/how-to-read-a-psychrometric-chart/ · App: AirCore (https://aisixteen.com/aircore/) · Published: 2026-12-08
+
+Short answer: A psychrometric chart plots dry-bulb temperature along the bottom and humidity ratio up the right side. Any two known properties, such as dry bulb and wet bulb, cross at one point, and every other property is read at that point. Air at 84 °F dry bulb and 60 °F wet bulb at sea level is at about 22% relative humidity with a 42 °F dew point.
+
+A psychrometric chart is a graph of moist air at one barometric pressure. Each point on it is one air state. Find the point from the two properties you measured, then read the rest from the lines through it.
+
+![AirCore psychrometric screen with air-state inputs beside a psychrometric chart](https://aisixteen.com/aircore/screenshot-960.webp "AirCore: the air state as numbers and as a point on the chart.")
+
+#### What are the axes of a psychrometric chart?
+
+- **Horizontal axis: dry-bulb temperature**, in °F. It is what an ordinary thermometer reads. Lines of constant dry bulb run straight up from the axis (on ASHRAE charts they lean very slightly).
+- **Vertical axis, on the right: humidity ratio**, the mass of water vapour per mass of dry air, in lb/lb or grains per lb (7,000 grains = 1 lb). Lines of constant humidity ratio are horizontal.
+
+Moving left or right at one height is sensible heating or cooling: temperature changes, moisture does not. Moving up or down is humidifying or dehumidifying.
+
+#### What is the saturation curve?
+
+The curved upper-left edge is the saturation line, 100% relative humidity. Air on that curve holds all the vapour it can at that temperature. On the saturation curve, dry bulb, wet bulb and dew point are the same number, which is why its temperature scale is used to read both wet bulb and dew point.
+
+#### What do the other lines on the chart mean?
+
+| Line family | How it runs | Units (IP) | Used for |
+|---|---|---|---|
+| Relative humidity | Curves shaped like the saturation line, below it | % | Comfort, mould risk |
+| Wet bulb | Straight, sloping down to the right | °F | Psychrometer readings, cooling towers, evaporative cooling |
+| Enthalpy | Straight, sloping down to the right, nearly parallel to wet bulb; scale on a slanted ruler at upper left | Btu/lb of dry air | Total coil load |
+| Specific volume | Straight, steep, sloping down to the right | ft³/lb of dry air | Converting cfm to mass flow |
+| Dew point | The horizontal humidity-ratio line, read where it meets the saturation curve | °F | Condensation, coil surface temperature |
+
+#### How do you find an air state from two known values?
+
+1. Find the line for the first known property.
+2. Find the line for the second.
+3. Mark where they cross. That point is the air state.
+4. Read every other property from the line of each family through the point, interpolating between printed lines.
+
+The two properties must be independent. Dew point and humidity ratio do not work as a pair at a fixed pressure, because both lie on the same horizontal line and never cross.
+
+#### How do you read dew point and wet bulb from the chart?
+
+**Dew point:** from the state point, go horizontally left to the saturation curve. The temperature there is the dew point.
+
+**Wet bulb:** from the state point, follow the sloping wet-bulb line up and to the left to the saturation curve, and read the temperature there.
+
+#### Worked example: what is the air state at 84 °F dry bulb and 60 °F wet bulb?
+
+Sea level, 14.696 psia. On the chart: go up from 84 °F (28.9 °C) on the bottom axis, and down to the right along the 60 °F (15.6 °C) wet-bulb line from the saturation curve. They cross just above the 20% relative-humidity curve.
+
+The same point from the ASHRAE Fundamentals relations, so the readings can be checked:
+
+1. Saturation pressure of water at the 60 °F wet bulb (Hyland–Wexler): 0.2563 psia.
+2. Saturation humidity ratio at the wet bulb: Ws = 0.621945 × 0.2563 ÷ (14.696 − 0.2563) = 0.01104 lb/lb.
+3. Humidity ratio: W = [(1093 − 0.556 × 60) × 0.01104 − 0.240 × (84 − 60)] ÷ (1093 + 0.444 × 84 − 60) = (11.70 − 5.76) ÷ 1070.3 = **0.00555 lb/lb**, or 38.8 gr/lb.
+4. Vapour pressure: pw = 14.696 × 0.00555 ÷ (0.621945 + 0.00555) = 0.1300 psia.
+5. Relative humidity: saturation pressure at 84 °F is 0.5776 psia, so RH = 0.1300 ÷ 0.5776 = **22.5%**.
+6. Dew point: the temperature at which the saturation pressure equals 0.1300 psia, **41.7 °F**.
+7. Enthalpy: h = 0.240 × 84 + 0.00555 × (1061 + 0.444 × 84) = 20.16 + 6.10 = **26.26 Btu/lb**.
+8. Specific volume: v = 0.370486 × (84 + 459.67) × (1 + 1.607858 × 0.00555) ÷ 14.696 = **13.83 ft³/lb**.
+
+Note the enthalpy: saturated air at 60 °F has about 26.4 Btu/lb, and the state point on the same wet-bulb line has 26.26. That small gap is the enthalpy deviation some charts print as a correction.
+
+#### Why does the psychrometric chart change with elevation?
+
+Because the chart is drawn for one barometric pressure. Humidity ratio depends on the ratio of vapour pressure to total pressure, so when total pressure drops, every line except dry bulb moves. Barometric pressure from the standard atmosphere is p = 14.696 × (1 − 6.8754 × 10⁻⁶ × Z)^5.2559, which gives 12.10 psia at 5,280 ft (1,609 m).
+
+The same instrument readings, 84 °F dry bulb and 60 °F wet bulb, worked through the same eight steps at each pressure:
+
+| Property | Sea level (14.696 psia) | 5,280 ft (12.10 psia) |
+|---|---|---|
+| Humidity ratio | 38.8 gr/lb | 55.6 gr/lb |
+| Relative humidity | 22.5% | 26.4% |
+| Dew point | 41.7 °F | 45.9 °F |
+| Enthalpy | 26.26 Btu/lb | 28.89 Btu/lb |
+| Specific volume | 13.83 ft³/lb | 16.86 ft³/lb |
+
+Plotting Denver readings on a sea-level chart understates moisture by about 30% and specific volume by about 18%. ASHRAE publishes separate charts for 5,000 ft and 7,500 ft; otherwise use the equations with the site pressure. The effect on the 1.08 and 4.5 factors is covered in [altitude correction for HVAC air calculations](https://aisixteen.com/aircore/blog/altitude-correction-for-hvac-air-calculations/), and the effect on fans in [fan laws at altitude](https://aisixteen.com/aircore/blog/fan-laws-at-altitude/).
+
+#### Where does AirCore fit?
+
+[AirCore: HVAC Calculator](https://aisixteen.com/aircore/) solves the same problem numerically. You enter any two of dry bulb, wet bulb, dew point, relative humidity, humidity ratio, enthalpy or specific volume, and it solves the rest and places the point on a psychrometric chart; dragging the point changes the values. Site elevation is set in the toolbar and the state is computed at that pressure.
+
+#### Frequently asked questions
+
+##### Which two properties are easiest to measure in the field?
+
+Dry bulb and wet bulb with a psychrometer, or dry bulb and relative humidity with an electronic hygrometer.
+
+##### Is dew point the same as wet bulb?
+
+No. They are equal only at saturation. At 84 °F dry bulb and 60 °F wet bulb the dew point is 41.7 °F, more than 18 °F below the wet bulb.
+
+##### What is the difference between humidity ratio and relative humidity?
+
+Humidity ratio is the amount of water in the air, per pound of dry air. Relative humidity is how close the air is to saturation at its present temperature. Heating air lowers its relative humidity and leaves its humidity ratio unchanged.
+
+##### Can I use a sea-level chart at 2,500 ft?
+
+For rough work, yes. Pressure there is about 9% below sea level, and the errors are correspondingly smaller than the 5,280 ft column above. For coil selection, or at higher sites, use the site pressure.
+
+#### Sources
+
+- ASHRAE, *Handbook: Fundamentals*, chapter 1, Psychrometrics (Hyland–Wexler saturation pressure, humidity ratio from wet bulb, enthalpy, specific volume, standard atmosphere, psychrometric charts for sea level, 5,000 ft and 7,500 ft).
+- CoolProp, humid-air properties (HAPropsSI), an open reference implementation: [coolprop.org](http://www.coolprop.org/fluid_properties/HumidAir.html)
+
 ### Why does altitude change HVAC air calculations?
 
-URL: https://aisixteen.com/aircore/blog/altitude-correction-for-hvac-air-calculations/ · App: AirCore (https://aisixteen.com/aircore/) · Published: 2026-11-24
+URL: https://aisixteen.com/aircore/blog/altitude-correction-for-hvac-air-calculations/ · App: AirCore (https://aisixteen.com/aircore/) · Published: 2026-11-24 · Updated: 2026-12-08
 
 Short answer: The familiar air-side factors (1.08 for sensible heat, 0.68 or 4840 for latent, 4.5 for total) contain the density of standard sea-level air, 0.075 lb/ft³. Air is thinner at elevation, so each factor must be multiplied by the density ratio: about 0.83 at 5,000 ft, where 1.08 becomes 0.90.
 

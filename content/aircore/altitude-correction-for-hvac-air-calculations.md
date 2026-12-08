@@ -2,6 +2,7 @@
 title: Why does altitude change HVAC air calculations?
 description: The 1.08, 4840 and 4.5 factors assume sea-level air. Where they come from, how to correct them for elevation, and a worked airflow example at 5,000 ft.
 date: 2026-11-24
+updated: 2026-12-08
 answer: The familiar air-side factors (1.08 for sensible heat, 0.68 or 4840 for latent, 4.5 for total) contain the density of standard sea-level air, 0.075 lb/ft³. Air is thinner at elevation, so each factor must be multiplied by the density ratio: about 0.83 at 5,000 ft, where 1.08 becomes 0.90.
 ---
 

@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}(function(){var c=null;try{c=localStorage.getItem('aisixteen-consent')}catch(e){}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:c==='granted'?'granted':'denied'});gtag('set','ads_data_redaction',true);gtag('js',new Date());gtag('config','G-ERJCC9X0NY');window.aisApps={"1563057204":["appstore_skyscraper_frog","Skyscraper Frog"],"1570841203":["appstore_golden_ratio_calculator","Golden Ratio Calculator"],"1570956847":["appstore_golden_ratio_calculator_lite","Golden Ratio Calculator Lite"],"1603883417":["appstore_indox_text","Indox Text"],"1631148042":["appstore_typing_mill","Typing Mill"],"6782659268":["appstore_ephemeris_sky","Ephemeris Sky"],"6787524729":["appstore_overtone_lab","Overtone Lab"],"6497066161":["appstore_big_pink_cat","Big Pink Cat"],"6752858611":["appstore_monstro_shooter","Monstro Shooter"],"6788179502":["appstore_kerf_calc","Kerf Calc"],"6788926819":["appstore_truecourse_e6b","TrueCourse E6B"],"6794748918":["appstore_earth_around","Earth Around"],"6795571481":["appstore_marine_nav","Marine Nav"],"6795570043":["appstore_par","Par"],"6796056413":["appstore_storypole","Storypole"],"6799999307":["appstore_aircore","AirCore"]};if(location.hostname==='aisixteen.com'){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-ERJCC9X0NY';document.head.appendChild(s)}})()</script>
+<title>How do the fan laws work at altitude? | AirCore</title>
+<meta name="description" content="The three fan laws with their density terms, what a fan does at 5,280 ft compared with sea level, and a worked example speeding a fan up from 1,150 to 1,400 rpm.">
+<link rel="canonical" href="https://aisixteen.com/aircore/blog/fan-laws-at-altitude/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0b1020">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How do the fan laws work at altitude? | AirCore">
+<meta property="og:description" content="The three fan laws with their density terms, what a fan does at 5,280 ft compared with sea level, and a worked example speeding a fan up from 1,150 to 1,400 rpm.">
+<meta property="og:url" content="https://aisixteen.com/aircore/blog/fan-laws-at-altitude/">
+<meta property="og:site_name" content="AISixteen">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How do the fan laws work at altitude? | AirCore">
+<meta name="twitter:description" content="The three fan laws with their density terms, what a fan does at 5,280 ft compared with sea level, and a worked example speeding a fan up from 1,150 to 1,400 rpm.">
+<meta property="og:image" content="https://aisixteen.com/aircore/screenshot.png">
+<meta property="og:image:alt" content="AirCore screenshot">
+<meta name="twitter:image" content="https://aisixteen.com/aircore/screenshot.png">
+<meta name="apple-itunes-app" content="app-id=6799999307">
+<meta property="article:published_time" content="2026-12-08">
+<meta property="article:modified_time" content="2026-12-08">
+<meta name="author" content="AISixteen">
+<link rel="icon" type="image/png" href="/logo.png">
+<link rel="apple-touch-icon" href="/logo.png">
+<link rel="preload" href="/assets/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=d9accff45b">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://aisixteen.com/#organization","name":"AISixteen","url":"https://aisixteen.com/","logo":{"@type":"ImageObject","url":"https://aisixteen.com/logo.png","width":304,"height":348},"alternateName":"Koreniuk Oleksandr","description":"Independent, one-person developer of offline, buy-once apps for iPhone, iPad, Mac and Apple Watch, sold on the App Store as Koreniuk Oleksandr, and of Aisixteen Fantastic, an open-source kernel of agents.","email":"info@aisixteen.com","founder":{"@type":"Person","name":"Oleksandr Koreniuk","alternateName":"Koreniuk Oleksandr","sameAs":["https://apps.apple.com/us/developer/koreniuk-oleksandr/id1563057206"]},"sameAs":["https://apps.apple.com/us/developer/koreniuk-oleksandr/id1563057206","https://github.com/aisixteen"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://aisixteen.com/aircore/blog/fan-laws-at-altitude/#post","mainEntityOfPage":{"@type":"WebPage","@id":"https://aisixteen.com/aircore/blog/fan-laws-at-altitude/"},"headline":"How do the fan laws work at altitude?","description":"The three fan laws with their density terms, what a fan does at 5,280 ft compared with sea level, and a worked example speeding a fan up from 1,150 to 1,400 rpm.","datePublished":"2026-12-08","dateModified":"2026-12-08","inLanguage":"en","wordCount":1268,"image":["https://aisixteen.com/aircore/screenshot.png"],"author":{"@type":"Organization","@id":"https://aisixteen.com/#organization","name":"AISixteen","url":"https://aisixteen.com/"},"publisher":{"@type":"Organization","@id":"https://aisixteen.com/#organization","name":"AISixteen","url":"https://aisixteen.com/","logo":{"@type":"ImageObject","url":"https://aisixteen.com/logo.png","width":304,"height":348}},"isPartOf":{"@type":"Blog","@id":"https://aisixteen.com/aircore/blog/#blog","name":"AirCore guides"},"about":{"@type":"SoftwareApplication","@id":"https://aisixteen.com/aircore/#app","name":"AirCore: HVAC Calculator","alternateName":"AirCore","description":"The air-side calculator for HVAC technicians, designers and contractors. Enter any two of dry bulb, wet bulb, dew point, relative humidity, humidity ratio, enthalpy or specific volume and AirCore solves the rest, putting the point on a real psychrometric chart — type a value and the point moves, drag the point and the values follow. Site elevation sits in the toolbar of every screen and every number is corrected to it, so you are not quietly working at sea level. Imperial and metric switch freely without re-rounding, and the physics lives in independently tested modules checked against published reference data.","applicationCategory":"UtilitiesApplication","operatingSystem":"iOS, iPadOS, macOS, watchOS","url":"https://aisixteen.com/aircore/","installUrl":"https://apps.apple.com/app/id6799999307","image":"https://aisixteen.com/aircore/screenshot.png","sameAs":["https://apps.apple.com/app/id6799999307"],"publisher":{"@type":"Organization","@id":"https://aisixteen.com/#organization","name":"AISixteen","url":"https://aisixteen.com/"}}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://aisixteen.com/"},{"@type":"ListItem","position":2,"name":"AirCore","item":"https://aisixteen.com/aircore/"},{"@type":"ListItem","position":3,"name":"Guides","item":"https://aisixteen.com/aircore/blog/"},{"@type":"ListItem","position":4,"name":"How do the fan laws work at altitude?","item":"https://aisixteen.com/aircore/blog/fan-laws-at-altitude/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does a fan move less cfm at altitude?","acceptedAnswer":{"@type":"Answer","text":"No. At the same rpm on the same system it moves the same cfm. It moves fewer pounds of air, so it carries less heat."}},{"@type":"Question","name":"How much does fan horsepower rise if I increase rpm by 10%?","acceptedAnswer":{"@type":"Answer","text":"By 33%, because 1.10³ = 1.331. Static pressure rises 21% and airflow 10%."}},{"@type":"Question","name":"Do I need a bigger motor at altitude?","acceptedAnswer":{"@type":"Answer","text":"At the same rpm, no: the fan draws less power in thin air. If the fan is sped up to restore mass flow, yes, possibly: power rises by 1 ÷ density ratio squared, about 48% at 5,280 ft."}},{"@type":"Question","name":"Does temperature change fan performance the same way?","acceptedAnswer":{"@type":"Answer","text":"Yes. Density is what matters, whatever the cause. Use the ratio of actual density to 0.075 lb/ft³; for dry air that is (p ÷ 14.696) × (530 ÷ (t + 460)) with t in °F."}}]}</script>
+</head>
+<body>
+<div class="page acc" style="--accent:#1e90d6"><a class="skip" href="#main">Skip to content</a><header class="site-header"><div class="site-header__inner"><a class="brand" href="/" aria-label="AISixteen home"><img src="/logo-96.webp" alt="" width="28" height="32"/><span class="brand__name">AISixteen</span></a><nav class="nav" aria-label="Main"><a class="nav__link" href="/#apps">Apps</a><a class="nav__link" href="/#guides">Guides</a><a class="nav__link" href="/fantastic/">Fantastic</a><a class="nav__link" href="/about/">About</a><a class="btn btn--primary btn--sm nav__cta" href="mailto:info@aisixteen.com">Get in touch</a></nav></div></header><main id="main"><nav class="crumbs wrap" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/aircore/">AirCore</a></li><li><a href="/aircore/blog/">Guides</a></li><li><span aria-current="page">How do the fan laws work at altitude?</span></li></ol></nav><div class="wrap"><article class="article"><header class="article__head"><a class="byapp" href="/aircore/"><img src="/aircore/icon-160.webp" alt="" width="28" height="28"/>AirCore</a><h1 class="article__title">How do the fan laws work at altitude?</h1><p class="article__meta"><span>By AISixteen</span><span>Published <time dateTime="2026-12-08">December 8, 2026</time></span><span>6 min read</span></p><p class="answer"><b>Short answer</b>For one fan in one system, airflow varies with rpm, static pressure with rpm squared and power with rpm cubed. Pressure and power also vary directly with air density; airflow in cfm does not. At 5,280 ft the density ratio is 0.82, so a fan at the same rpm moves the same cfm with 18% less mass flow, static pressure and power.</p></header><nav class="toc" aria-labelledby="toc-title"><h2 id="toc-title">In this guide</h2><ol><li><a href="#what-are-the-three-fan-laws">What are the three fan laws?</a></li><li><a href="#what-changes-for-a-fan-at-5-280-ft">What changes for a fan at 5,280 ft?</a></li><li><a href="#worked-example-what-happens-from-1-150-to-1-400-rpm">Worked example: what happens from 1,150 to 1,400 rpm?</a></li><li><a href="#how-do-you-use-a-sea-level-fan-table-at-altitude">How do you use a sea-level fan table at altitude?</a></li><li><a href="#when-do-the-fan-laws-not-apply">When do the fan laws not apply?</a></li><li><a href="#where-does-aircore-fit">Where does AirCore fit?</a></li><li><a href="#frequently-asked-questions">Frequently asked questions</a></li><li><a href="#sources">Sources</a></li></ol></nav><div class="prose"><p>The fan laws predict how a fan behaves when its speed or the air density changes, as long as the fan and the duct system stay the same. This guide states them with the density terms, shows what changes at 5,280 ft (1,609 m), and works one speed change from 1,150 to 1,400 rpm.</p>
+<h2 id="what-are-the-three-fan-laws">What are the three fan laws?</h2>
+<p>For the same fan (same wheel diameter) on the same system, with subscript 1 for the known condition and 2 for the new one:</p>
+<div class="table-wrap" tabindex="0" role="group" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Law</th>
+<th>Equation</th>
+<th>In words</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1. Airflow</td>
+<td>Q₂ = Q₁ × (N₂ ÷ N₁)</td>
+<td>cfm is proportional to rpm</td>
+</tr>
+<tr>
+<td>2. Pressure</td>
+<td>P₂ = P₁ × (N₂ ÷ N₁)² × (ρ₂ ÷ ρ₁)</td>
+<td>static, velocity and total pressure go with rpm squared and with density</td>
+</tr>
+<tr>
+<td>3. Power</td>
+<td>W₂ = W₁ × (N₂ ÷ N₁)³ × (ρ₂ ÷ ρ₁)</td>
+<td>brake horsepower goes with rpm cubed and with density</td>
+</tr>
+</tbody></table></div>
+<p>Q is airflow in cfm, N is speed in rpm, P is pressure in in. w.c., W is brake horsepower and ρ is air density in lb/ft³.</p>
+<p>Density does not appear in the first law. A fan is a constant-volume machine: at a given speed on a given system it moves the same cubic feet per minute whether the air is dense or thin.</p>
+<h2 id="what-changes-for-a-fan-at-5-280-ft">What changes for a fan at 5,280 ft?</h2>
+<p>Barometric pressure from the ASHRAE standard atmosphere is p = 14.696 × (1 − 6.8754 × 10⁻⁶ × Z)^5.2559. At Z = 5,280 ft that is 12.10 psia. At the same temperature, density is proportional to pressure, so the density ratio is 12.10 ÷ 14.696 = <strong>0.823</strong>, and standard air at 0.075 lb/ft³ becomes 0.0618 lb/ft³.</p>
+<p>At the same rpm on the same ductwork:</p>
+<div class="table-wrap" tabindex="0" role="group" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Quantity</th>
+<th>Change at 5,280 ft</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Airflow (cfm)</td>
+<td>none</td>
+<td>first law has no density term</td>
+</tr>
+<tr>
+<td>Mass flow (lb/h)</td>
+<td>× 0.823</td>
+<td>mass = cfm × density</td>
+</tr>
+<tr>
+<td>Static pressure</td>
+<td>× 0.823</td>
+<td>second law</td>
+</tr>
+<tr>
+<td>Brake horsepower</td>
+<td>× 0.823</td>
+<td>third law</td>
+</tr>
+</tbody></table></div>
+<p>The system does not fight this. Duct and coil pressure losses at a given cfm also fall in proportion to density, so the fan curve and the system curve drop together and still cross at the same cfm.</p>
+<div class="table-wrap" tabindex="0" role="group" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Elevation (ft)</th>
+<th>Pressure (psia)</th>
+<th>Density ratio</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>0</td>
+<td>14.70</td>
+<td>1.000</td>
+</tr>
+<tr>
+<td>2,500</td>
+<td>13.42</td>
+<td>0.913</td>
+</tr>
+<tr>
+<td>5,000</td>
+<td>12.23</td>
+<td>0.832</td>
+</tr>
+<tr>
+<td>5,280</td>
+<td>12.10</td>
+<td>0.823</td>
+</tr>
+<tr>
+<td>7,500</td>
+<td>11.13</td>
+<td>0.757</td>
+</tr>
+<tr>
+<td>10,000</td>
+<td>10.11</td>
+<td>0.688</td>
+</tr>
+</tbody></table></div>
+<p>A fan that reads correctly on a flow hood can still deliver 18% less heating or cooling than a sea-level design expects. The air-side heat factors that go with this are in <a href="/aircore/blog/altitude-correction-for-hvac-air-calculations/">altitude correction for HVAC air calculations</a>.</p>
+<h2 id="worked-example-what-happens-from-1-150-to-1-400-rpm">Worked example: what happens from 1,150 to 1,400 rpm?</h2>
+<p>A supply fan is measured at <strong>1,150 rpm, 4,000 cfm, 1.20 in. w.c. static pressure and 1.50 bhp</strong> in standard air. The sheave is changed to give 1,400 rpm. Nothing else in the system changes.</p>
+<p>Speed ratio: 1,400 ÷ 1,150 = <strong>1.2174</strong>. Squared: 1.4820. Cubed: 1.8042.</p>
+<ul>
+<li><strong>Airflow:</strong> 4,000 × 1.2174 = <strong>4,870 cfm</strong></li>
+<li><strong>Static pressure:</strong> 1.20 × 1.4820 = <strong>1.78 in. w.c.</strong></li>
+<li><strong>Power:</strong> 1.50 × 1.8042 = <strong>2.71 bhp</strong></li>
+</ul>
+<p>A 22% speed increase costs 80% more power. A 2 hp motor that carried 1.50 bhp is overloaded at 2.71 bhp.</p>
+<p>Now put the same fan and ductwork at 5,280 ft, density ratio 0.823. Mass flow is cfm × density × 60:</p>
+<div class="table-wrap" tabindex="0" role="group" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Condition</th>
+<th>cfm</th>
+<th>Static (in. w.c.)</th>
+<th>bhp</th>
+<th>Mass flow (lb/h)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Sea level, 1,150 rpm</td>
+<td>4,000</td>
+<td>1.20</td>
+<td>1.50</td>
+<td>18,000</td>
+</tr>
+<tr>
+<td>Sea level, 1,400 rpm</td>
+<td>4,870</td>
+<td>1.78</td>
+<td>2.71</td>
+<td>21,910</td>
+</tr>
+<tr>
+<td>5,280 ft, 1,150 rpm</td>
+<td>4,000</td>
+<td>0.99</td>
+<td>1.24</td>
+<td>14,820</td>
+</tr>
+<tr>
+<td>5,280 ft, 1,400 rpm</td>
+<td>4,870</td>
+<td>1.46</td>
+<td>2.23</td>
+<td>18,040</td>
+</tr>
+</tbody></table></div>
+<p>The working for the last row: static = 1.20 × 1.4820 × 0.823 = 1.46 in. w.c.; power = 1.50 × 1.8042 × 0.823 = 2.23 bhp; mass flow = 4,870 × 0.0618 × 60 = 18,040 lb/h.</p>
+<p>The first and last rows carry the same mass of air. Restoring sea-level mass flow needs the cfm raised by 1 ÷ 0.823 = 1.2145, and 1,150 × 1.2145 = 1,397 rpm. So at 5,280 ft this fan must turn about 1,400 rpm to carry the heat it carried at 1,150 rpm at sea level, and doing so takes 1.46 in. w.c. and 2.23 bhp instead of 1.20 in. w.c. and 1.50 bhp. Holding mass flow constant at altitude multiplies rpm by 1 ÷ ratio, static pressure by 1 ÷ ratio, and power by 1 ÷ ratio squared.</p>
+<h2 id="how-do-you-use-a-sea-level-fan-table-at-altitude">How do you use a sea-level fan table at altitude?</h2>
+<p>Manufacturer fan tables and curves are published for standard air, 0.075 lb/ft³. To select for a site at elevation:</p>
+<ol>
+<li>Keep the required cfm as it is. This should already be the altitude-corrected airflow.</li>
+<li>Divide the required actual static pressure by the density ratio. For 1.20 in. w.c. actual at 5,280 ft, enter the table at 1.20 ÷ 0.823 = 1.46 in. w.c.</li>
+<li>Read rpm and bhp at that point. The rpm is the real rpm.</li>
+<li>Multiply the table bhp by the density ratio to get the real bhp at the site.</li>
+</ol>
+<p>Power rises with density, so size the motor for the coldest air the fan will handle.</p>
+<h2 id="when-do-the-fan-laws-not-apply">When do the fan laws not apply?</h2>
+<ul>
+<li>When the system changes: a damper moves, a filter loads, a VAV box closes. The laws follow one system curve only.</li>
+<li>When comparing different fans, or the same model in a different wheel diameter. That needs the diameter terms, which are left out here.</li>
+<li>When the new speed is beyond the fan&#39;s rated maximum rpm.</li>
+</ul>
+<h2 id="where-does-aircore-fit">Where does AirCore fit?</h2>
+<p><a href="/aircore/">AirCore: HVAC Calculator</a> includes the fan laws as one of its tools. Site elevation is set in the toolbar of every screen and its numbers are corrected to it, so the density ratio above does not have to be carried by hand. AirCore does not hold manufacturer fan curves; the starting point is a measured or catalogue condition that you enter.</p>
+<p>Related: <a href="/aircore/blog/duct-sizing-friction-rate-vs-velocity/">duct sizing by friction rate or velocity</a> and <a href="/aircore/blog/how-to-read-a-psychrometric-chart/">how to read a psychrometric chart</a>.</p>
+<h2 id="frequently-asked-questions">Frequently asked questions</h2>
+<h3 id="does-a-fan-move-less-cfm-at-altitude">Does a fan move less cfm at altitude?</h3>
+<p>No. At the same rpm on the same system it moves the same cfm. It moves fewer pounds of air, so it carries less heat.</p>
+<h3 id="how-much-does-fan-horsepower-rise-if-i-increase-rpm-by-10">How much does fan horsepower rise if I increase rpm by 10%?</h3>
+<p>By 33%, because 1.10³ = 1.331. Static pressure rises 21% and airflow 10%.</p>
+<h3 id="do-i-need-a-bigger-motor-at-altitude">Do I need a bigger motor at altitude?</h3>
+<p>At the same rpm, no: the fan draws less power in thin air. If the fan is sped up to restore mass flow, yes, possibly: power rises by 1 ÷ density ratio squared, about 48% at 5,280 ft.</p>
+<h3 id="does-temperature-change-fan-performance-the-same-way">Does temperature change fan performance the same way?</h3>
+<p>Yes. Density is what matters, whatever the cause. Use the ratio of actual density to 0.075 lb/ft³; for dry air that is (p ÷ 14.696) × (530 ÷ (t + 460)) with t in °F.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li>ASHRAE, <em>Handbook: HVAC Systems and Equipment</em>, chapter 21, Fans (fan laws, effect of air density, system effect).</li>
+<li>ASHRAE, <em>Handbook: Fundamentals</em>, chapter 1, Psychrometrics (standard atmosphere equation, density of standard air).</li>
+<li>AMCA Publication 201, <em>Fans and Systems</em> (fan performance at non-standard density).</li>
+</ul>
+</div><aside class="app-cta acc" style="--accent:#1e90d6" aria-label="About AirCore"><img class="app-cta__icon" src="/aircore/icon-160.webp" alt="" width="72" height="72" loading="lazy" decoding="async"/><div><h2 class="app-cta__name">AirCore</h2><p class="app-cta__text">The offline air-side HVAC calculator. On-device, no account, works offline.</p></div><div class="app-cta__actions"><a class="btn btn--appstore" href="https://apps.apple.com/app/id6799999307" target="_blank" rel="noreferrer" aria-label="Download AirCore on the App Store"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M16.365 1.43c0 1.14-.42 2.2-1.12 2.98-.85.94-2.24 1.66-3.4 1.57-.13-1.1.44-2.28 1.1-3.02.75-.85 2.06-1.5 3.42-1.53zM20.44 17.1c-.55 1.27-.82 1.84-1.53 2.97-.99 1.57-2.38 3.53-4.1 3.54-1.53.02-1.92-1-4-1-2.07 0-2.5.98-4.03 1.02-1.72.03-3.03-1.7-4.02-3.27-2.77-4.4-3.06-9.55-1.35-12.3 1.21-1.94 3.13-3.08 4.93-3.08 1.84 0 2.99 1.01 4.5 1.01 1.47 0 2.36-1.01 4.5-1.01 1.6 0 3.3.87 4.5 2.38-3.96 2.17-3.31 7.82.6 9.62z"></path></svg><span class="as-lines"><span class="as-top">Download on the</span><span class="as-big">App Store</span></span></a><a class="tlink" href="/aircore/">What AirCore does</a></div></aside><section class="related" aria-labelledby="related-title"><h2 class="h2" id="related-title">More AirCore guides</h2><ul class="posts posts--rows"><li><a class="post-card acc" href="/aircore/blog/duct-sizing-friction-rate-vs-velocity/" style="--accent:#1e90d6"><h3 class="post-card__title">&quot;Duct sizing: friction rate or velocity?&quot;</h3><p class="post-card__desc">Equal-friction duct sizing at 0.08 to 0.10 in. w.c. per 100 ft vs velocity limits, round and rectangular equivalent diameter, and a worked 1,000 cfm example.</p><span class="post-card__meta"><time dateTime="2026-12-08">December 8, 2026</time> · 6 min read</span></a></li><li><a class="post-card acc" href="/aircore/blog/how-to-read-a-psychrometric-chart/" style="--accent:#1e90d6"><h3 class="post-card__title">How do you read a psychrometric chart?</h3><p class="post-card__desc">The axes, saturation curve and five line families of a psychrometric chart, a worked 84 °F db / 60 °F wb example, and why the chart changes with elevation.</p><span class="post-card__meta"><time dateTime="2026-12-08">December 8, 2026</time> · 6 min read</span></a></li><li><a class="post-card acc" href="/aircore/blog/altitude-correction-for-hvac-air-calculations/" style="--accent:#1e90d6"><h3 class="post-card__title">Why does altitude change HVAC air calculations?</h3><p class="post-card__desc">The 1.08, 4840 and 4.5 factors assume sea-level air. Where they come from, how to correct them for elevation, and a worked airflow example at 5,000 ft.</p><span class="post-card__meta"><time dateTime="2026-11-24">November 24, 2026</time> · 5 min read</span></a></li></ul></section></article></div></main><footer class="site-footer"><div class="wrap"><div class="footer"><div><div class="footer__brand-row"><img src="/logo-96.webp" alt="" width="28" height="32"/><span>AISixteen</span></div><p>Small, private apps for iPhone, iPad, Mac and Apple Watch, made by one independent developer, and Fantastic, an open-source kernel of agents.</p><a class="btn btn--ghost btn--sm" href="mailto:info@aisixteen.com">info@aisixteen.com</a></div><nav aria-label="Apps"><h2>Apps</h2><ul class="footer__apps"><li><a href="/ephemeris-sky/">Ephemeris Sky</a></li><li><a href="/overtone-lab/">Overtone Lab</a></li><li><a href="/indox-text/">Indox Text</a></li><li><a href="/typing-mill/">Typing Mill</a></li><li><a href="/golden-ratio-calculator/">Golden Ratio Calculator</a></li><li><a href="/golden-ratio-calculator-lite/">Golden Ratio Calculator Lite</a></li><li><a href="/big-pink-cat/">Big Pink Cat</a></li><li><a href="/skyscraper-frog/">Skyscraper Frog</a></li><li><a href="/monstro-shooter/">Monstro Shooter</a></li><li><a href="/kerf-calc/">Kerf Calc</a></li><li><a href="/truecourse-e6b/">TrueCourse E6B</a></li><li><a href="/earth-around/">Earth Around</a></li><li><a href="/marine-nav/">Marine Nav</a></li><li><a href="/par/">Par</a></li><li><a href="/storypole/">Storypole</a></li><li><a href="/aircore/">AirCore</a></li></ul></nav><nav aria-label="More"><h2>Guides</h2><ul><li><a href="/ephemeris-sky/blog/">Ephemeris Sky guides</a></li><li><a href="/overtone-lab/blog/">Overtone Lab guides</a></li><li><a href="/indox-text/blog/">Indox Text guides</a></li><li><a href="/typing-mill/blog/">Typing Mill guides</a></li><li><a href="/golden-ratio-calculator/blog/">Golden Ratio Calculator guides</a></li><li><a href="/kerf-calc/blog/">Kerf Calc guides</a></li><li><a href="/truecourse-e6b/blog/">TrueCourse E6B guides</a></li><li><a href="/earth-around/blog/">Earth Around guides</a></li><li><a href="/marine-nav/blog/">Marine Nav guides</a></li><li><a href="/par/blog/">Par guides</a></li><li><a href="/storypole/blog/">Storypole guides</a></li><li><a href="/aircore/blog/">AirCore guides</a></li></ul><h2 style="margin-top:22px">AISixteen</h2><ul><li><a href="/about/">About AISixteen</a></li><li><a href="/fantastic/">Fantastic</a></li><li><a href="/#privacy">Privacy</a></li><li><button type="button" class="footer__linkbtn" data-consent-open="true">Cookie settings</button></li><li><a href="https://apps.apple.com/us/developer/koreniuk-oleksandr/id1563057206" target="_blank" rel="noreferrer">App Store developer page</a></li><li><a href="https://github.com/aisixteen" target="_blank" rel="noreferrer">GitHub</a></li></ul></nav></div><div class="footer__bottom"><span>© 2026 AISixteen</span><span>Apps: no accounts, no tracking.</span></div></div></footer></div>
+<script src="/assets/site.js?v=d9accff45b" defer></script>
+</body>
+</html>
