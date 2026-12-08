@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}(function(){var c=null;try{c=localStorage.getItem('aisixteen-consent')}catch(e){}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:c==='granted'?'granted':'denied'});gtag('set','ads_data_redaction',true);gtag('js',new Date());gtag('config','G-ERJCC9X0NY');window.aisApps={"1563057204":["appstore_skyscraper_frog","Skyscraper Frog"],"1570841203":["appstore_golden_ratio_calculator","Golden Ratio Calculator"],"1570956847":["appstore_golden_ratio_calculator_lite","Golden Ratio Calculator Lite"],"1603883417":["appstore_indox_text","Indox Text"],"1631148042":["appstore_typing_mill","Typing Mill"],"6782659268":["appstore_ephemeris_sky","Ephemeris Sky"],"6787524729":["appstore_overtone_lab","Overtone Lab"],"6497066161":["appstore_big_pink_cat","Big Pink Cat"],"6752858611":["appstore_monstro_shooter","Monstro Shooter"],"6788179502":["appstore_kerf_calc","Kerf Calc"],"6788926819":["appstore_truecourse_e6b","TrueCourse E6B"],"6794748918":["appstore_earth_around","Earth Around"],"6795571481":["appstore_marine_nav","Marine Nav"],"6795570043":["appstore_par","Par"],"6796056413":["appstore_storypole","Storypole"],"6799999307":["appstore_aircore","AirCore"]};if(location.hostname==='aisixteen.com'){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-ERJCC9X0NY';document.head.appendChild(s)}})()</script>
+<title>How do you convert a true course to magnetic? | Marine Nav</title>
+<meta name="description" content="The true-to-magnetic rule, variation versus deviation, why chart roses go stale, and worked WMM2025 examples for San Francisco, Boston and the agonic line.">
+<link rel="canonical" href="https://aisixteen.com/marine-nav/blog/true-to-magnetic-variation/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0b1020">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How do you convert a true course to magnetic? | Marine Nav">
+<meta property="og:description" content="The true-to-magnetic rule, variation versus deviation, why chart roses go stale, and worked WMM2025 examples for San Francisco, Boston and the agonic line.">
+<meta property="og:url" content="https://aisixteen.com/marine-nav/blog/true-to-magnetic-variation/">
+<meta property="og:site_name" content="AISixteen">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How do you convert a true course to magnetic? | Marine Nav">
+<meta name="twitter:description" content="The true-to-magnetic rule, variation versus deviation, why chart roses go stale, and worked WMM2025 examples for San Francisco, Boston and the agonic line.">
+<meta property="og:image" content="https://aisixteen.com/marinenav/screenshot.png">
+<meta property="og:image:alt" content="Marine Nav screenshot">
+<meta name="twitter:image" content="https://aisixteen.com/marinenav/screenshot.png">
+<meta name="apple-itunes-app" content="app-id=6795571481">
+<meta property="article:published_time" content="2026-12-08">
+<meta property="article:modified_time" content="2026-12-08">
+<meta name="author" content="AISixteen">
+<link rel="icon" type="image/png" href="/logo.png">
+<link rel="apple-touch-icon" href="/logo.png">
+<link rel="preload" href="/assets/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=d9accff45b">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://aisixteen.com/#organization","name":"AISixteen","url":"https://aisixteen.com/","logo":{"@type":"ImageObject","url":"https://aisixteen.com/logo.png","width":304,"height":348},"alternateName":"Koreniuk Oleksandr","description":"Independent, one-person developer of offline, buy-once apps for iPhone, iPad, Mac and Apple Watch, sold on the App Store as Koreniuk Oleksandr, and of Aisixteen Fantastic, an open-source kernel of agents.","email":"info@aisixteen.com","founder":{"@type":"Person","name":"Oleksandr Koreniuk","alternateName":"Koreniuk Oleksandr","sameAs":["https://apps.apple.com/us/developer/koreniuk-oleksandr/id1563057206"]},"sameAs":["https://apps.apple.com/us/developer/koreniuk-oleksandr/id1563057206","https://github.com/aisixteen"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://aisixteen.com/marine-nav/blog/true-to-magnetic-variation/#post","mainEntityOfPage":{"@type":"WebPage","@id":"https://aisixteen.com/marine-nav/blog/true-to-magnetic-variation/"},"headline":"How do you convert a true course to magnetic?","description":"The true-to-magnetic rule, variation versus deviation, why chart roses go stale, and worked WMM2025 examples for San Francisco, Boston and the agonic line.","datePublished":"2026-12-08","dateModified":"2026-12-08","inLanguage":"en","wordCount":1130,"image":["https://aisixteen.com/marinenav/screenshot.png","https://aisixteen.com/marinenav/ios/screenshot_04.webp"],"author":{"@type":"Organization","@id":"https://aisixteen.com/#organization","name":"AISixteen","url":"https://aisixteen.com/"},"publisher":{"@type":"Organization","@id":"https://aisixteen.com/#organization","name":"AISixteen","url":"https://aisixteen.com/","logo":{"@type":"ImageObject","url":"https://aisixteen.com/logo.png","width":304,"height":348}},"isPartOf":{"@type":"Blog","@id":"https://aisixteen.com/marine-nav/blog/#blog","name":"Marine Nav guides"},"about":{"@type":"SoftwareApplication","@id":"https://aisixteen.com/marine-nav/#app","name":"Marine Nav: Tides & Currents","alternateName":"Marine Nav","description":"An offline navigation toolkit for sailors and navigators. Predict tide heights and tidal currents — including slack water — work a celestial sight from sextant altitude to a fix, read magnetic declination from the World Magnetic Model, and solve great-circle distance and bearing. Everything is computed on your device from published data, so it keeps working with no signal at sea.","applicationCategory":"UtilitiesApplication","operatingSystem":"iOS, iPadOS, macOS, watchOS","url":"https://aisixteen.com/marine-nav/","installUrl":"https://apps.apple.com/app/id6795571481","image":"https://aisixteen.com/marinenav/screenshot.png","sameAs":["https://apps.apple.com/app/id6795571481"],"publisher":{"@type":"Organization","@id":"https://aisixteen.com/#organization","name":"AISixteen","url":"https://aisixteen.com/"}}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://aisixteen.com/"},{"@type":"ListItem","position":2,"name":"Marine Nav","item":"https://aisixteen.com/marine-nav/"},{"@type":"ListItem","position":3,"name":"Guides","item":"https://aisixteen.com/marine-nav/blog/"},{"@type":"ListItem","position":4,"name":"How do you convert a true course to magnetic?","item":"https://aisixteen.com/marine-nav/blog/true-to-magnetic-variation/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is magnetic declination the same as variation?","acceptedAnswer":{"@type":"Answer","text":"Yes. Navigators and charts say variation. Geomagnetic models and land navigators say declination. It is the same angle between true and magnetic north."}},{"@type":"Question","name":"Which do I apply first, variation or deviation?","acceptedAnswer":{"@type":"Answer","text":"Going from true to compass, apply variation first to get magnetic, then deviation for the heading you will steer. Going from compass to true, reverse the order: deviation first, then variation."}},{"@type":"Question","name":"How long is WMM2025 valid?","acceptedAnswer":{"@type":"Answer","text":"WMM2025 is valid from 2025 to 2030. After that a new edition replaces it, and software or tables based on the old one should be updated."}}]}</script>
+</head>
+<body>
+<div class="page acc" style="--accent:#2e9fe0"><a class="skip" href="#main">Skip to content</a><header class="site-header"><div class="site-header__inner"><a class="brand" href="/" aria-label="AISixteen home"><img src="/logo-96.webp" alt="" width="28" height="32"/><span class="brand__name">AISixteen</span></a><nav class="nav" aria-label="Main"><a class="nav__link" href="/#apps">Apps</a><a class="nav__link" href="/#guides">Guides</a><a class="nav__link" href="/fantastic/">Fantastic</a><a class="nav__link" href="/about/">About</a><a class="btn btn--primary btn--sm nav__cta" href="mailto:info@aisixteen.com">Get in touch</a></nav></div></header><main id="main"><nav class="crumbs wrap" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/marine-nav/">Marine Nav</a></li><li><a href="/marine-nav/blog/">Guides</a></li><li><span aria-current="page">How do you convert a true course to magnetic?</span></li></ol></nav><div class="wrap"><article class="article"><header class="article__head"><a class="byapp" href="/marine-nav/"><img src="/marinenav/icon-160.webp" alt="" width="28" height="28"/>Marine Nav</a><h1 class="article__title">How do you convert a true course to magnetic?</h1><p class="article__meta"><span>By AISixteen</span><span>Published <time dateTime="2026-12-08">December 8, 2026</time></span><span>5 min read</span></p><p class="answer"><b>Short answer</b>To convert a true course to magnetic, subtract easterly variation and add westerly variation. At the Golden Gate the World Magnetic Model 2025 gives 12.82° E for 15 January 2027, so 235 T becomes 222.2 M. Variation changes with place and with time, so take it from a current model or a recently corrected chart, then apply the vessel&#x27;s own deviation to get a compass course.</p></header><nav class="toc" aria-labelledby="toc-title"><h2 id="toc-title">In this guide</h2><ol><li><a href="#what-is-the-difference-between-variation-and-deviation">What is the difference between variation and deviation?</a></li><li><a href="#what-is-the-rule-for-true-to-magnetic">What is the rule for true to magnetic?</a></li><li><a href="#how-does-it-work-with-real-numbers">How does it work with real numbers?</a></li><li><a href="#why-do-chart-compass-roses-go-stale">Why do chart compass roses go stale?</a></li><li><a href="#what-is-the-world-magnetic-model">What is the World Magnetic Model?</a></li><li><a href="#what-is-the-agonic-line">What is the agonic line?</a></li><li><a href="#where-does-the-compass-stop-being-reliable">Where does the compass stop being reliable?</a></li><li><a href="#where-does-marine-nav-fit">Where does Marine Nav fit?</a></li><li><a href="#frequently-asked-questions">Frequently asked questions</a></li><li><a href="#sources">Sources</a></li></ol></nav><div class="prose"><p>To go from true to magnetic, subtract easterly variation and add westerly variation: &quot;east is least, west is best.&quot; Going from magnetic back to true, reverse the signs. The arithmetic is trivial. The work is in using a variation that is correct for your position and for the present year.</p>
+<figure class="figure"><img src="/marinenav/ios/screenshot_04.webp" alt="Marine Nav declination screen at San Francisco showing 12.84 degrees east variation from WMM2025" width="736" height="1599" loading="lazy" decoding="async"><figcaption>Marine Nav: magnetic variation from the World Magnetic Model 2025, computed on the device.</figcaption></figure>
+<h2 id="what-is-the-difference-between-variation-and-deviation">What is the difference between variation and deviation?</h2>
+<p><strong>Variation</strong> is the angle between true north and magnetic north at a given place and date. It is a property of the Earth&#39;s field and is the same for every vessel there. Geomagnetic sources call it <strong>declination</strong>, which is the same quantity under another name.</p>
+<p><strong>Deviation</strong> is the error of a particular compass caused by the vessel&#39;s own iron and electrical equipment. It changes with the vessel&#39;s heading and is read from that vessel&#39;s deviation card.</p>
+<p>The order of working is fixed. Apply variation to a true course to get magnetic. Apply deviation to the magnetic course to get the compass course. No chart or model can supply deviation.</p>
+<h2 id="what-is-the-rule-for-true-to-magnetic">What is the rule for true to magnetic?</h2>
+<p>Going from true to magnetic:</p>
+<ul>
+<li>Easterly variation: subtract.</li>
+<li>Westerly variation: add.</li>
+</ul>
+<p>Going from magnetic to true, do the opposite.</p>
+<p>Many sources sign variation with east positive and west negative. With that convention the rule becomes one line: magnetic = true − variation. A westerly value is negative, so subtracting it adds.</p>
+<p>If the result is below 000 or above 360, add or subtract 360.</p>
+<h2 id="how-does-it-work-with-real-numbers">How does it work with real numbers?</h2>
+<p>These values are from the World Magnetic Model 2025 for 15 January 2027.</p>
+<div class="table-wrap" tabindex="0" role="group" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Place</th>
+<th>Position</th>
+<th>Variation</th>
+<th>True</th>
+<th>Magnetic</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Golden Gate, San Francisco</td>
+<td>37°48.7′N 122°28.7′W</td>
+<td>12.82° E</td>
+<td>235 T</td>
+<td>222.2 M</td>
+</tr>
+<tr>
+<td>Boston Harbor</td>
+<td>42°21.5′N 071°03.0′W</td>
+<td>13.91° W</td>
+<td>095 T</td>
+<td>108.9 M</td>
+</tr>
+<tr>
+<td>Off Louisiana</td>
+<td>29°18.0′N 092°33.6′W</td>
+<td>0.00°</td>
+<td>any</td>
+<td>same</td>
+</tr>
+</tbody></table></div>
+<p><strong>Golden Gate.</strong> The ebb&#39;s set there is 235 T. Variation is 12.82° E, so subtract: 235 − 12.8 = 222.2 M. A helmsman stemming that ebb on a steering compass is working with 222, not 235.</p>
+<p><strong>Boston Harbor.</strong> Variation is 13.91° W, so add: 95 + 13.9 = 108.9 M. With the signed form, variation is −13.91°, and 95 − (−13.91) gives the same figure.</p>
+<p>The two harbors are on opposite sides of the zero line. Applying the wrong sign at either one puts the course wrong by twice the variation. At Boston that is 27.8°.</p>
+<h2 id="why-do-chart-compass-roses-go-stale">Why do chart compass roses go stale?</h2>
+<p>The Earth&#39;s field changes slowly and continuously. This is called secular change. A compass rose prints the variation for a stated year together with an annual rate of change. The printed variation is correct only for that year, and the rate is itself a forecast made when the chart was compiled.</p>
+<p>Applying the annual change across many years extends a prediction beyond what it was meant to cover. An old chart, or a chart image that has not been updated, can therefore carry a variation that no longer matches the field.</p>
+<p>The remedy is a current geomagnetic model evaluated for today&#39;s date and your actual position. Use the compass rose as a cross-check.</p>
+<h2 id="what-is-the-world-magnetic-model">What is the World Magnetic Model?</h2>
+<p>The World Magnetic Model (WMM) is the standard model of the Earth&#39;s main magnetic field for navigation. It is produced jointly by NOAA&#39;s National Centers for Environmental Information and the British Geological Survey. The current edition, WMM2025, is valid from 2025 to 2030, after which a new edition replaces it.</p>
+<p>For a latitude, longitude and date the model returns the full field, not only variation. For the Golden Gate position on 15 January 2027 it gives:</p>
+<ul>
+<li>Variation 12.82° E.</li>
+<li>Inclination (dip of the field below horizontal) 61.05°.</li>
+<li>Horizontal intensity H 22,895 nT.</li>
+<li>Total field 47,304 nT.</li>
+</ul>
+<p>These are consistent with each other. H is the total field multiplied by the cosine of the inclination. 47,304 nT × cos 61.05° comes to about 22,900 nT, which agrees with the model&#39;s 22,895 nT within the rounding of the inclination.</p>
+<p>H is the component that matters to a steering compass, because it is the horizontal part of the field that swings the card.</p>
+<h2 id="what-is-the-agonic-line">What is the agonic line?</h2>
+<p>The agonic line is the line along which variation is zero, so true and magnetic north agree. One such line crosses the Gulf coast of the United States.</p>
+<p>At 29°18.0′N 092°33.6′W, off Louisiana, WMM2025 gives a variation of 0.00° for 15 January 2027. More exactly it is −0.002°, which is two thousandths of a degree west. Move 0.1° of longitude east and the variation is 0.06° W.</p>
+<p>Variation is westerly east of the line and easterly west of it, which is why Boston adds and San Francisco subtracts. The line moves with secular change, so its position on an older chart is also out of date.</p>
+<h2 id="where-does-the-compass-stop-being-reliable">Where does the compass stop being reliable?</h2>
+<p>Near the magnetic poles the field points steeply downward and its horizontal component becomes weak. The compass card has little to align it and the heading wanders.</p>
+<p>The WMM documentation defines two zones by horizontal intensity:</p>
+<ul>
+<li><strong>Blackout zone:</strong> H below 2,000 nT. The compass should not be relied on.</li>
+<li><strong>Caution zone:</strong> H below 6,000 nT. The compass may be inaccurate and needs care.</li>
+</ul>
+<p>For comparison, the Golden Gate&#39;s H of 22,895 nT is far above both thresholds.</p>
+<h2 id="where-does-marine-nav-fit">Where does Marine Nav fit?</h2>
+<p><a href="/marine-nav/">Marine Nav: Tides &amp; Currents</a> has the World Magnetic Model 2025 built in and works without a connection. For a position and date it gives magnetic declination (variation) with inclination and field strength, converts a true heading to magnetic, and warns near the poles where the compass is unreliable. The figures in this article are WMM2025 values that the app reproduces. It also carries declination on its watch app. It does not know your vessel&#39;s deviation, which still comes from your own deviation card. It is an aid to planning, not a substitute for official tables, charts or prudent seamanship.</p>
+<h2 id="frequently-asked-questions">Frequently asked questions</h2>
+<h3 id="is-magnetic-declination-the-same-as-variation">Is magnetic declination the same as variation?</h3>
+<p>Yes. Navigators and charts say variation. Geomagnetic models and land navigators say declination. It is the same angle between true and magnetic north.</p>
+<h3 id="which-do-i-apply-first-variation-or-deviation">Which do I apply first, variation or deviation?</h3>
+<p>Going from true to compass, apply variation first to get magnetic, then deviation for the heading you will steer. Going from compass to true, reverse the order: deviation first, then variation.</p>
+<h3 id="how-long-is-wmm2025-valid">How long is WMM2025 valid?</h3>
+<p>WMM2025 is valid from 2025 to 2030. After that a new edition replaces it, and software or tables based on the old one should be updated.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://www.ncei.noaa.gov/products/world-magnetic-model" target="_blank" rel="noopener">NOAA NCEI World Magnetic Model</a></li>
+<li><a href="https://msi.nga.mil/Publications/APN" target="_blank" rel="noopener">Bowditch, American Practical Navigator (NGA Pub. 9)</a></li>
+</ul>
+</div><aside class="app-cta acc" style="--accent:#2e9fe0" aria-label="About Marine Nav"><img class="app-cta__icon" src="/marinenav/icon-160.webp" alt="" width="72" height="72" loading="lazy" decoding="async"/><div><h2 class="app-cta__name">Marine Nav</h2><p class="app-cta__text">Tides, currents and celestial navigation. On-device, no account, works offline.</p></div><div class="app-cta__actions"><a class="btn btn--appstore" href="https://apps.apple.com/app/id6795571481" target="_blank" rel="noreferrer" aria-label="Download Marine Nav on the App Store"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M16.365 1.43c0 1.14-.42 2.2-1.12 2.98-.85.94-2.24 1.66-3.4 1.57-.13-1.1.44-2.28 1.1-3.02.75-.85 2.06-1.5 3.42-1.53zM20.44 17.1c-.55 1.27-.82 1.84-1.53 2.97-.99 1.57-2.38 3.53-4.1 3.54-1.53.02-1.92-1-4-1-2.07 0-2.5.98-4.03 1.02-1.72.03-3.03-1.7-4.02-3.27-2.77-4.4-3.06-9.55-1.35-12.3 1.21-1.94 3.13-3.08 4.93-3.08 1.84 0 2.99 1.01 4.5 1.01 1.47 0 2.36-1.01 4.5-1.01 1.6 0 3.3.87 4.5 2.38-3.96 2.17-3.31 7.82.6 9.62z"></path></svg><span class="as-lines"><span class="as-top">Download on the</span><span class="as-big">App Store</span></span></a><a class="tlink" href="/marine-nav/">What Marine Nav does</a></div></aside><section class="related" aria-labelledby="related-title"><h2 class="h2" id="related-title">More Marine Nav guides</h2><ul class="posts posts--rows"><li><a class="post-card acc" href="/marine-nav/blog/sight-reduction-intercept-method/" style="--accent:#2e9fe0"><h3 class="post-card__title">How does sight reduction work? From sextant altitude to intercept</h3><p class="post-card__desc">The altitude-intercept method step by step, from sextant corrections through LHA, Hc and Zn to the plotted intercept, with a Vega sight and a Sun sight worked.</p><span class="post-card__meta"><time dateTime="2026-12-08">December 8, 2026</time> · 6 min read</span></a></li><li><a class="post-card acc" href="/marine-nav/blog/slack-water-and-tidal-gates/" style="--accent:#2e9fe0"><h3 class="post-card__title">What is slack water, and how do you time a tidal gate?</h3><p class="post-card__desc">Slack water is not high or low water. How to read current predictions and time a tidal gate, with Hell Gate and Pollock Rip worked examples.</p><span class="post-card__meta"><time dateTime="2026-12-08">December 8, 2026</time> · 6 min read</span></a></li><li><a class="post-card acc" href="/marine-nav/blog/offline-tide-apps-compared/" style="--accent:#2e9fe0"><h3 class="post-card__title">Which tide apps work offline? Ten iPhone tide apps compared</h3><p class="post-card__desc">Ten tide apps for iPhone compared from their own App Store listings: which work with no signal, which run on Apple Watch and Mac, and which need a subscription.</p><span class="post-card__meta"><time dateTime="2026-11-29">November 29, 2026</time> · 5 min read</span></a></li></ul></section></article></div></main><footer class="site-footer"><div class="wrap"><div class="footer"><div><div class="footer__brand-row"><img src="/logo-96.webp" alt="" width="28" height="32"/><span>AISixteen</span></div><p>Small, private apps for iPhone, iPad, Mac and Apple Watch, made by one independent developer, and Fantastic, an open-source kernel of agents.</p><a class="btn btn--ghost btn--sm" href="mailto:info@aisixteen.com">info@aisixteen.com</a></div><nav aria-label="Apps"><h2>Apps</h2><ul class="footer__apps"><li><a href="/ephemeris-sky/">Ephemeris Sky</a></li><li><a href="/overtone-lab/">Overtone Lab</a></li><li><a href="/indox-text/">Indox Text</a></li><li><a href="/typing-mill/">Typing Mill</a></li><li><a href="/golden-ratio-calculator/">Golden Ratio Calculator</a></li><li><a href="/golden-ratio-calculator-lite/">Golden Ratio Calculator Lite</a></li><li><a href="/big-pink-cat/">Big Pink Cat</a></li><li><a href="/skyscraper-frog/">Skyscraper Frog</a></li><li><a href="/monstro-shooter/">Monstro Shooter</a></li><li><a href="/kerf-calc/">Kerf Calc</a></li><li><a href="/truecourse-e6b/">TrueCourse E6B</a></li><li><a href="/earth-around/">Earth Around</a></li><li><a href="/marine-nav/">Marine Nav</a></li><li><a href="/par/">Par</a></li><li><a href="/storypole/">Storypole</a></li><li><a href="/aircore/">AirCore</a></li></ul></nav><nav aria-label="More"><h2>Guides</h2><ul><li><a href="/ephemeris-sky/blog/">Ephemeris Sky guides</a></li><li><a href="/overtone-lab/blog/">Overtone Lab guides</a></li><li><a href="/indox-text/blog/">Indox Text guides</a></li><li><a href="/typing-mill/blog/">Typing Mill guides</a></li><li><a href="/golden-ratio-calculator/blog/">Golden Ratio Calculator guides</a></li><li><a href="/kerf-calc/blog/">Kerf Calc guides</a></li><li><a href="/truecourse-e6b/blog/">TrueCourse E6B guides</a></li><li><a href="/earth-around/blog/">Earth Around guides</a></li><li><a href="/marine-nav/blog/">Marine Nav guides</a></li><li><a href="/par/blog/">Par guides</a></li><li><a href="/storypole/blog/">Storypole guides</a></li><li><a href="/aircore/blog/">AirCore guides</a></li></ul><h2 style="margin-top:22px">AISixteen</h2><ul><li><a href="/about/">About AISixteen</a></li><li><a href="/fantastic/">Fantastic</a></li><li><a href="/#privacy">Privacy</a></li><li><button type="button" class="footer__linkbtn" data-consent-open="true">Cookie settings</button></li><li><a href="https://apps.apple.com/us/developer/koreniuk-oleksandr/id1563057206" target="_blank" rel="noreferrer">App Store developer page</a></li><li><a href="https://github.com/aisixteen" target="_blank" rel="noreferrer">GitHub</a></li></ul></nav></div><div class="footer__bottom"><span>© 2026 AISixteen</span><span>Apps: no accounts, no tracking.</span></div></div></footer></div>
+<script src="/assets/site.js?v=d9accff45b" defer></script>
+</body>
+</html>

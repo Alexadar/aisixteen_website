@@ -2568,6 +2568,343 @@ Not directly. A flare's X-rays cause radio blackouts within minutes. Geomagnetic
 - Yamazaki et al., "Geomagnetic Activity Index Hpo", *Geophysical Research Letters*, 2022: [doi.org/10.1029/2022GL098860](https://doi.org/10.1029/2022GL098860)
 - Matzka et al., "The Geomagnetic Kp Index and Derived Indices of Geomagnetic Activity", *Space Weather*, 2021: [doi.org/10.1029/2020SW002641](https://doi.org/10.1029/2020SW002641)
 
+### How do you convert a true course to magnetic?
+
+URL: https://aisixteen.com/marine-nav/blog/true-to-magnetic-variation/ · App: Marine Nav (https://aisixteen.com/marine-nav/) · Published: 2026-12-08
+
+Short answer: To convert a true course to magnetic, subtract easterly variation and add westerly variation. At the Golden Gate the World Magnetic Model 2025 gives 12.82° E for 15 January 2027, so 235 T becomes 222.2 M. Variation changes with place and with time, so take it from a current model or a recently corrected chart, then apply the vessel's own deviation to get a compass course.
+
+To go from true to magnetic, subtract easterly variation and add westerly variation: "east is least, west is best." Going from magnetic back to true, reverse the signs. The arithmetic is trivial. The work is in using a variation that is correct for your position and for the present year.
+
+![Marine Nav declination screen at San Francisco showing 12.84 degrees east variation from WMM2025](https://aisixteen.com/marinenav/ios/screenshot_04.webp "Marine Nav: magnetic variation from the World Magnetic Model 2025, computed on the device.")
+
+#### What is the difference between variation and deviation?
+
+**Variation** is the angle between true north and magnetic north at a given place and date. It is a property of the Earth's field and is the same for every vessel there. Geomagnetic sources call it **declination**, which is the same quantity under another name.
+
+**Deviation** is the error of a particular compass caused by the vessel's own iron and electrical equipment. It changes with the vessel's heading and is read from that vessel's deviation card.
+
+The order of working is fixed. Apply variation to a true course to get magnetic. Apply deviation to the magnetic course to get the compass course. No chart or model can supply deviation.
+
+#### What is the rule for true to magnetic?
+
+Going from true to magnetic:
+
+- Easterly variation: subtract.
+- Westerly variation: add.
+
+Going from magnetic to true, do the opposite.
+
+Many sources sign variation with east positive and west negative. With that convention the rule becomes one line: magnetic = true − variation. A westerly value is negative, so subtracting it adds.
+
+If the result is below 000 or above 360, add or subtract 360.
+
+#### How does it work with real numbers?
+
+These values are from the World Magnetic Model 2025 for 15 January 2027.
+
+| Place | Position | Variation | True | Magnetic |
+|---|---|---|---|---|
+| Golden Gate, San Francisco | 37°48.7′N 122°28.7′W | 12.82° E | 235 T | 222.2 M |
+| Boston Harbor | 42°21.5′N 071°03.0′W | 13.91° W | 095 T | 108.9 M |
+| Off Louisiana | 29°18.0′N 092°33.6′W | 0.00° | any | same |
+
+**Golden Gate.** The ebb's set there is 235 T. Variation is 12.82° E, so subtract: 235 − 12.8 = 222.2 M. A helmsman stemming that ebb on a steering compass is working with 222, not 235.
+
+**Boston Harbor.** Variation is 13.91° W, so add: 95 + 13.9 = 108.9 M. With the signed form, variation is −13.91°, and 95 − (−13.91) gives the same figure.
+
+The two harbors are on opposite sides of the zero line. Applying the wrong sign at either one puts the course wrong by twice the variation. At Boston that is 27.8°.
+
+#### Why do chart compass roses go stale?
+
+The Earth's field changes slowly and continuously. This is called secular change. A compass rose prints the variation for a stated year together with an annual rate of change. The printed variation is correct only for that year, and the rate is itself a forecast made when the chart was compiled.
+
+Applying the annual change across many years extends a prediction beyond what it was meant to cover. An old chart, or a chart image that has not been updated, can therefore carry a variation that no longer matches the field.
+
+The remedy is a current geomagnetic model evaluated for today's date and your actual position. Use the compass rose as a cross-check.
+
+#### What is the World Magnetic Model?
+
+The World Magnetic Model (WMM) is the standard model of the Earth's main magnetic field for navigation. It is produced jointly by NOAA's National Centers for Environmental Information and the British Geological Survey. The current edition, WMM2025, is valid from 2025 to 2030, after which a new edition replaces it.
+
+For a latitude, longitude and date the model returns the full field, not only variation. For the Golden Gate position on 15 January 2027 it gives:
+
+- Variation 12.82° E.
+- Inclination (dip of the field below horizontal) 61.05°.
+- Horizontal intensity H 22,895 nT.
+- Total field 47,304 nT.
+
+These are consistent with each other. H is the total field multiplied by the cosine of the inclination. 47,304 nT × cos 61.05° comes to about 22,900 nT, which agrees with the model's 22,895 nT within the rounding of the inclination.
+
+H is the component that matters to a steering compass, because it is the horizontal part of the field that swings the card.
+
+#### What is the agonic line?
+
+The agonic line is the line along which variation is zero, so true and magnetic north agree. One such line crosses the Gulf coast of the United States.
+
+At 29°18.0′N 092°33.6′W, off Louisiana, WMM2025 gives a variation of 0.00° for 15 January 2027. More exactly it is −0.002°, which is two thousandths of a degree west. Move 0.1° of longitude east and the variation is 0.06° W.
+
+Variation is westerly east of the line and easterly west of it, which is why Boston adds and San Francisco subtracts. The line moves with secular change, so its position on an older chart is also out of date.
+
+#### Where does the compass stop being reliable?
+
+Near the magnetic poles the field points steeply downward and its horizontal component becomes weak. The compass card has little to align it and the heading wanders.
+
+The WMM documentation defines two zones by horizontal intensity:
+
+- **Blackout zone:** H below 2,000 nT. The compass should not be relied on.
+- **Caution zone:** H below 6,000 nT. The compass may be inaccurate and needs care.
+
+For comparison, the Golden Gate's H of 22,895 nT is far above both thresholds.
+
+#### Where does Marine Nav fit?
+
+[Marine Nav: Tides & Currents](https://aisixteen.com/marine-nav/) has the World Magnetic Model 2025 built in and works without a connection. For a position and date it gives magnetic declination (variation) with inclination and field strength, converts a true heading to magnetic, and warns near the poles where the compass is unreliable. The figures in this article are WMM2025 values that the app reproduces. It also carries declination on its watch app. It does not know your vessel's deviation, which still comes from your own deviation card. It is an aid to planning, not a substitute for official tables, charts or prudent seamanship.
+
+#### Frequently asked questions
+
+##### Is magnetic declination the same as variation?
+
+Yes. Navigators and charts say variation. Geomagnetic models and land navigators say declination. It is the same angle between true and magnetic north.
+
+##### Which do I apply first, variation or deviation?
+
+Going from true to compass, apply variation first to get magnetic, then deviation for the heading you will steer. Going from compass to true, reverse the order: deviation first, then variation.
+
+##### How long is WMM2025 valid?
+
+WMM2025 is valid from 2025 to 2030. After that a new edition replaces it, and software or tables based on the old one should be updated.
+
+#### Sources
+
+- [NOAA NCEI World Magnetic Model](https://www.ncei.noaa.gov/products/world-magnetic-model)
+- [Bowditch, American Practical Navigator (NGA Pub. 9)](https://msi.nga.mil/Publications/APN)
+
+### How does sight reduction work? From sextant altitude to intercept
+
+URL: https://aisixteen.com/marine-nav/blog/sight-reduction-intercept-method/ · App: Marine Nav (https://aisixteen.com/marine-nav/) · Published: 2026-12-08
+
+Short answer: Sight reduction compares the altitude you observed (Ho) with the altitude you would have observed at an assumed position (Hc). The difference in minutes of arc is the intercept in nautical miles, plotted toward the body if Ho is greater. For a Vega sight worked here, Ho 34°34.1′ against Hc 34°27.9′ gives an intercept of 6.2 nautical miles toward, on azimuth 064.8°.
+
+Sight reduction turns one sextant altitude into one line of position. You correct the sextant reading to an observed altitude, compute the altitude and azimuth the body would have from an assumed position, and plot the difference between the two as a distance along the azimuth. This is the altitude-intercept method, also called Marcq St Hilaire.
+
+![Marine Nav sight reduction worksheet with sextant altitude, index error, height of eye, limb and the corrections to observed altitude](https://aisixteen.com/marinenav/ios/screenshot_06.webp "Marine Nav: the sight reduction worksheet, from Hs to Ho and the intercept.")
+
+#### What is the altitude-intercept method?
+
+Everyone who sees a body at the same altitude at the same instant stands on one circle centered on the point directly beneath it. Near your position, a short piece of that circle is effectively a straight line at right angles to the body's bearing.
+
+The method finds that line in four steps:
+
+1. Correct the sextant altitude Hs to the observed altitude Ho.
+2. Choose an assumed position (AP) and compute the altitude Hc and azimuth Zn the body would have from there.
+3. Take the intercept: Ho − Hc, in minutes of arc. One minute is one nautical mile.
+4. Plot from the AP along Zn, TOWARD the body if Ho is greater than Hc and AWAY if it is less. Draw the line of position at right angles through that point.
+
+Bowditch (American Practical Navigator, NGA Pub. 9) is the standard reference for the method.
+
+#### What corrections turn Hs into Ho, and in what order?
+
+Apply them in this order.
+
+- **Index error.** If the error is on the arc, subtract it. If it is off the arc, add it.
+- **Dip.** The visible horizon lies below the true horizontal because your eye is above the sea. Dip is about 1.76′ × √(height of eye in meters), and it is always subtracted. Hs with index error and dip applied is the apparent altitude, ha.
+- **Refraction.** The atmosphere bends light and raises the body's apparent position. The correction is always subtracted and is taken for the apparent altitude.
+- **Semi-diameter and parallax, for the Sun.** You observe a limb, not the center. For the lower limb add the semi-diameter, and for the upper limb subtract it. Add the Sun's small parallax. Stars and planets are reduced here as points, with no semi-diameter.
+
+The result is Ho.
+
+#### How do you get LHA from GHA?
+
+The almanac gives the body's Greenwich hour angle (GHA) and declination for the time of the sight. The local hour angle is measured westward from your meridian:
+
+- LHA = GHA + east longitude
+- LHA = GHA − west longitude
+
+Add or subtract 360° to bring the result between 0° and 360°. An LHA greater than 180° means the body is east of your meridian and still rising.
+
+#### How are Hc and Zn computed?
+
+With latitude L, declination d and LHA, the computed altitude comes from one formula:
+
+sin Hc = sin L sin d + cos L cos d cos LHA
+
+Treat declination of the opposite name to latitude as negative.
+
+For the azimuth angle Z, use:
+
+cos Z = (sin d − sin L sin Hc) / (cos L cos Hc)
+
+In north latitude, Zn = Z when LHA is greater than 180°, and Zn = 360° − Z when it is less.
+
+Direct computation removes the need for a whole-degree LHA or latitude, so the assumed position can be any convenient point near the DR.
+
+#### How does a complete sight work out?
+
+Two sights from a yacht south of Nantucket follow. Height of eye is 9 ft and index error is 1.5′ on the arc. Both use the assumed position 38°20.0′N 070°15.0′W.
+
+- **Vega** at 00:50 UTC on 16 June 2027, in evening twilight. That is still the evening of 15 June by the ship's clock.
+- **Sun, lower limb** at 12:30 UTC on 16 June 2027.
+
+**Dip.** 9 ft is 2.74 m. √2.74 is 1.66, and 1.76′ × 1.66 = 2.9′.
+
+| Step | Vega | Sun, lower limb |
+|---|---|---|
+| Hs | 34°40.0′ | 34°56.4′ |
+| Index error (on the arc) | −1.5′ | −1.5′ |
+| Dip | −2.9′ | −2.9′ |
+| ha | 34°35.6′ | 34°52.0′ |
+| Refraction | −1.4′ | −1.4′ |
+| Semi-diameter | none | +15.7′ |
+| Parallax | none | +0.1′ |
+| **Ho** | **34°34.1′** | **35°06.4′** |
+| GHA | 357°06.1′ | 7°19.7′ |
+| Declination | 38°48.5′ N | 23°20.9′ N |
+| LHA | 286.9° | 297.1° |
+| Hc | 34°27.9′ | 35°00.3′ |
+| Zn | 064.8° | 086.4° |
+| **Intercept** | **6.2 nm TOWARD** | **6.1 nm TOWARD** |
+
+**A note on rounding.** For Vega the tabulated corrections, each rounded to 0.1′, sum to 34°34.2′. The reduction is carried unrounded and gives Ho 34°34.1′. A tenth of a minute of this kind is normal when checking any hand reduction against a computed one.
+
+**LHA.** The longitude is west, so subtract. For Vega, 357°06.1′ − 70°15.0′ = 286°51.1′, or 286.9°. For the Sun, 7°19.7′ − 70°15.0′ is negative, so add 360°: 297°04.7′, or 297.1°. Both exceed 180°, so both bodies are east of the meridian and Zn = Z.
+
+**Hc for Vega.** With L 38°20.0′, d 38°48.5′ and LHA 286.9°, sin L sin d is 0.3887 and cos L cos d cos LHA is 0.1772. The sum is 0.5659, the sine of 34°27.9′.
+
+**Intercept.** For Vega, 34°34.1′ − 34°27.9′ = 6.2′, and Ho is greater, so 6.2 nm TOWARD. For the Sun, 35°06.4′ − 35°00.3′ = 6.1′, so 6.1 nm TOWARD.
+
+#### How do you plot the line of position?
+
+For the Vega sight:
+
+1. Mark the assumed position, 38°20.0′N 070°15.0′W.
+2. Draw a line from it on 064.8° T.
+3. Measure 6.2 nm along that line, toward the body.
+4. Draw the line of position through that point at right angles to the azimuth.
+
+The yacht was somewhere on that line at the time of the sight. One line is not a fix.
+
+The two sights above do not make a fix as they stand. They are 11 h 40 m apart, so the earlier line would have to be advanced for the run between them. Their azimuths also differ by only 21.6°, which is a narrow cut. For a fix, a navigator wants bodies well spread in azimuth, taken close together in time or advanced to a common time.
+
+#### Where does Marine Nav fit?
+
+[Marine Nav: Tides & Currents](https://aisixteen.com/marine-nav/) includes a sight reduction worksheet that follows the sequence above. You enter Hs, index error on or off the arc, height of eye and the limb (star or planet, Sun lower, Sun upper). It applies dip, refraction and semi-diameter and shows Ho. You type GHA and declination from your almanac and enter the assumed position. It returns LHA, Hc, Zn and the intercept, labelled TOWARD or AWAY. It reproduces both sights worked here. Its watch app can mark the time of a sight. It does not contain an almanac and does not plot the line for you. It is an aid to planning, not a substitute for official tables, charts or prudent seamanship.
+
+#### Frequently asked questions
+
+##### Does the assumed position have to be my DR position?
+
+No. Any position near enough for the line of position to be treated as straight will do. With direct computation there is no need to pick a position that yields whole degrees, as the precomputed tables require.
+
+##### Which way do I plot the intercept?
+
+Along the azimuth Zn from the assumed position. Plot toward the body when Ho is greater than Hc, and away from it, on the reciprocal, when Ho is less.
+
+##### Why is the Sun's correction so much larger than a star's?
+
+Because you measure the Sun's limb, not its center. In the example the lower-limb semi-diameter adds 15.7′, where the Vega sight has only index error, dip and refraction to apply.
+
+#### Sources
+
+- [Bowditch, American Practical Navigator (NGA Pub. 9)](https://msi.nga.mil/Publications/APN)
+- [U.S. Naval Observatory, Astronomical Applications](https://aa.usno.navy.mil/)
+
+### What is slack water, and how do you time a tidal gate?
+
+URL: https://aisixteen.com/marine-nav/blog/slack-water-and-tidal-gates/ · App: Marine Nav (https://aisixteen.com/marine-nav/) · Published: 2026-12-08
+
+Short answer: Slack water is the moment a tidal current falls to zero as it reverses between flood and ebb. It is not the same event as high or low water, and the two can be far apart in time. To time a tidal gate, use the current predictions for the gate itself, not the tide table of a nearby port. At Hell Gate, New York, on 15 January 2027 the stream is slack at 09:09 EST and is flooding at 2.52 knots by 11:44.
+
+Slack water is the instant the tidal stream stops before it reverses. It belongs to the current, not to the water level, so it does not have to coincide with high or low water. To time a tidal gate, take the slack and maximum times from the current predictions for that exact station, in that station's time zone.
+
+![Marine Nav currents screen for the Golden Gate Bridge: speed now, ebbing set, and the day's slack and maximum times](https://aisixteen.com/marinenav/ios/screenshot_03.webp "Marine Nav: tidal current along the station's major axis, with slack and maximum times.")
+
+#### Is slack water the same as high or low water?
+
+No. High and low water are events in the height of the tide. Slack water is an event in the horizontal flow. In a simple basin the two might coincide, but in straits, river mouths and channels that join two bodies of water, the stream can keep running long after the level has started to fall or rise.
+
+A tide table tells you how much water is under the keel. It does not tell you when the stream turns. For that you need tidal current predictions, which NOAA publishes separately, station by station.
+
+The stand of the tide is a third thing. It is the short period near high or low water when the height is not changing. It is not slack water either.
+
+#### What do flood, ebb, set and maximum current mean in a current table?
+
+A current station is described by two directions and a sequence of events.
+
+- **Flood and ebb set.** NOAA gives a mean flood direction and a mean ebb direction, in degrees true, as the direction the water flows toward. At Hell Gate (NOAA NYH1924) the flood sets 050 T and the ebb 232 T. At Pollock Rip Channel, Butler Hole (NOAA ACT1616), the flood sets 037 T and the ebb 226 T.
+- **Slack.** The time the speed along that axis passes through zero.
+- **Maximum flood and maximum ebb.** The time and speed of the strongest flow in each direction.
+
+The two sets are not exact reciprocals. The reciprocal of 050 T is 230 T, and Hell Gate ebbs toward 232 T. The reciprocal of 037 T is 217 T, and Pollock Rip ebbs toward 226 T, a 9° difference. Lay off the stream using the published set for each direction, not a single line and its reverse.
+
+#### Why does the stream turn at different times in different places?
+
+The turn depends on local geometry: the shape and depth of the channel, and the timing of the tide at each end of it. Where a channel connects two bodies of water with different tidal timing, the stream is driven by the difference in level between the ends, not by the level at either one.
+
+So each station has its own schedule, and slack at one place says little about slack a few miles away. The duration of flood and ebb is not symmetrical either. On 20 January 2027 at Pollock Rip, the flood that begins at 00:26 lasts until 06:51, which is 6 h 25 m. The ebb that follows ends at 12:49, after 5 h 58 m. The next flood runs to 19:42, a full 6 h 53 m.
+
+#### How do you plan a passage through a tidal gate?
+
+Start from the gate's own current predictions for the day. These are NOAA's predictions for Hell Gate, East River, on 15 January 2027, in Eastern Standard Time.
+
+| Time (EST) | Event | Speed | Set |
+|---|---|---|---|
+| 02:33 | Slack, ebb begins | 0 | |
+| 05:25 | Maximum ebb | 3.43 kn | 232 T |
+| 09:09 | Slack, flood begins | 0 | |
+| 11:44 | Maximum flood | 2.52 kn | 050 T |
+| 15:00 | Slack, ebb begins | 0 | |
+| 17:51 | Maximum ebb | 3.38 kn | 232 T |
+| 21:36 | Slack | 0 | |
+
+A boat bound toward 050 T wants the flood. If she is at the gate for the 09:09 slack, she has a fair stream until 15:00, a window of 5 h 51 m, with the strongest push of 2.52 kn at 11:44.
+
+A boat bound toward 232 T wants the ebb. Her daylight choice is the 15:00 slack, which gives a fair stream until 21:36 and a peak of 3.38 kn at 17:51.
+
+Consider what a late arrival costs. A boat bound toward 050 T that reaches the gate at 05:55, half an hour after maximum ebb, meets 3.31 kn setting 232 T. The stream has eased only 0.12 kn from its 3.43 kn peak in that half hour. The next slack is at 09:09, 3 h 14 m away. She can wait, or punch a foul stream that takes 3.31 kn off her speed over the ground.
+
+Then check the next gate separately. At Pollock Rip on 20 January 2027 the stream turns to ebb at 06:51 and reaches its 1.66 kn maximum at 09:37, 2 h 46 m later. That schedule comes from that station alone.
+
+#### How wide is the window around slack?
+
+There is no universal figure. It depends on how much stream the boat and the conditions can tolerate, and on how fast the stream builds at that station.
+
+The predictions show the build. At Hell Gate the morning ebb goes from zero at 02:33 to 3.43 kn at 05:25. That is 2 h 52 m, an average build of about 1.2 kn per hour. The change is quickest near slack and slowest near the maximum, as the 05:55 figure shows. Slack at a strong gate is therefore brief.
+
+Maximum does not sit midway between slacks. The 05:25 maximum ebb comes 2 h 52 m after the preceding slack and 3 h 44 m before the next. Read the actual times and do not interpolate from a rule.
+
+#### Why must the times be in the station's time zone?
+
+A gate is timed in minutes, and an hour's error puts you in a strong stream instead of slack. Three habits prevent it.
+
+- Read predictions in the station's own zone and confirm the label. The figures above are EST.
+- If your device or watch is set to a different zone, convert before comparing.
+- On the days when daylight saving time begins or ends, check whether the table is in standard or daylight time, and whether your clock agrees.
+
+#### Where does Marine Nav fit?
+
+[Marine Nav: Tides & Currents](https://aisixteen.com/marine-nav/) computes tide and tidal-current predictions on the device from NOAA's published harmonic constants, with no connection needed, and its results are validated against NOAA's own predictions, including the Hell Gate and Pollock Rip figures above. Times are shown in the station's own time zone and labelled. Currents are given along the station's major axis, with flood and ebb sets taken from NOAA's mean directions. Slack and maximum times come with a countdown to the next event, such as "next slack 09:09 in 3 h 14 m" at 05:55 in the example. The predictions are astronomical tide only, with no wind or surge. It is an aid to planning, not a substitute for official tables, charts or prudent seamanship.
+
+#### Frequently asked questions
+
+##### Can I estimate slack from the time of high water?
+
+Not reliably. The offset between high or low water and slack is different at every station. Use the current predictions for the gate itself.
+
+##### Do current predictions include wind and river flow?
+
+No. Predictions from harmonic constants are the astronomical tide only. Strong wind, surge or heavy runoff can shift both the time of slack and the speed of the stream.
+
+##### How precise are published current predictions?
+
+NOAA prints current tables to the minute and to 0.1 kn. The two-decimal speeds quoted here are as computed. Treat the second decimal as arithmetic, not as observed precision.
+
+#### Sources
+
+- [NOAA CO-OPS Tides and Currents](https://tidesandcurrents.noaa.gov/)
+- [NOAA Tidal Current Predictions](https://tidesandcurrents.noaa.gov/noaacurrents/)
+- [Bowditch, American Practical Navigator (NGA Pub. 9)](https://msi.nga.mil/Publications/APN)
+
 ### Which tide apps work offline? Ten iPhone tide apps compared
 
 URL: https://aisixteen.com/marine-nav/blog/offline-tide-apps-compared/ · App: Marine Nav (https://aisixteen.com/marine-nav/) · Published: 2026-11-29

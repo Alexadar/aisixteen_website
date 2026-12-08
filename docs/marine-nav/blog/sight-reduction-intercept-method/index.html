@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}(function(){var c=null;try{c=localStorage.getItem('aisixteen-consent')}catch(e){}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:c==='granted'?'granted':'denied'});gtag('set','ads_data_redaction',true);gtag('js',new Date());gtag('config','G-ERJCC9X0NY');window.aisApps={"1563057204":["appstore_skyscraper_frog","Skyscraper Frog"],"1570841203":["appstore_golden_ratio_calculator","Golden Ratio Calculator"],"1570956847":["appstore_golden_ratio_calculator_lite","Golden Ratio Calculator Lite"],"1603883417":["appstore_indox_text","Indox Text"],"1631148042":["appstore_typing_mill","Typing Mill"],"6782659268":["appstore_ephemeris_sky","Ephemeris Sky"],"6787524729":["appstore_overtone_lab","Overtone Lab"],"6497066161":["appstore_big_pink_cat","Big Pink Cat"],"6752858611":["appstore_monstro_shooter","Monstro Shooter"],"6788179502":["appstore_kerf_calc","Kerf Calc"],"6788926819":["appstore_truecourse_e6b","TrueCourse E6B"],"6794748918":["appstore_earth_around","Earth Around"],"6795571481":["appstore_marine_nav","Marine Nav"],"6795570043":["appstore_par","Par"],"6796056413":["appstore_storypole","Storypole"],"6799999307":["appstore_aircore","AirCore"]};if(location.hostname==='aisixteen.com'){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-ERJCC9X0NY';document.head.appendChild(s)}})()</script>
+<title>How does sight reduction work? From sextant altitude to intercept</title>
+<meta name="description" content="The altitude-intercept method step by step, from sextant corrections through LHA, Hc and Zn to the plotted intercept, with a Vega sight and a Sun sight worked.">
+<link rel="canonical" href="https://aisixteen.com/marine-nav/blog/sight-reduction-intercept-method/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0b1020">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How does sight reduction work? From sextant altitude to intercept">
+<meta property="og:description" content="The altitude-intercept method step by step, from sextant corrections through LHA, Hc and Zn to the plotted intercept, with a Vega sight and a Sun sight worked.">
+<meta property="og:url" content="https://aisixteen.com/marine-nav/blog/sight-reduction-intercept-method/">
+<meta property="og:site_name" content="AISixteen">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How does sight reduction work? From sextant altitude to intercept">
+<meta name="twitter:description" content="The altitude-intercept method step by step, from sextant corrections through LHA, Hc and Zn to the plotted intercept, with a Vega sight and a Sun sight worked.">
+<meta property="og:image" content="https://aisixteen.com/marinenav/screenshot.png">
+<meta property="og:image:alt" content="Marine Nav screenshot">
+<meta name="twitter:image" content="https://aisixteen.com/marinenav/screenshot.png">
+<meta name="apple-itunes-app" content="app-id=6795571481">
+<meta property="article:published_time" content="2026-12-08">
+<meta property="article:modified_time" content="2026-12-08">
+<meta name="author" content="AISixteen">
+<link rel="icon" type="image/png" href="/logo.png">
+<link rel="apple-touch-icon" href="/logo.png">
+<link rel="preload" href="/assets/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=d9accff45b">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://aisixteen.com/#organization","name":"AISixteen","url":"https://aisixteen.com/","logo":{"@type":"ImageObject","url":"https://aisixteen.com/logo.png","width":304,"height":348},"alternateName":"Koreniuk Oleksandr","description":"Independent, one-person developer of offline, buy-once apps for iPhone, iPad, Mac and Apple Watch, sold on the App Store as Koreniuk Oleksandr, and of Aisixteen Fantastic, an open-source kernel of agents.","email":"info@aisixteen.com","founder":{"@type":"Person","name":"Oleksandr Koreniuk","alternateName":"Koreniuk Oleksandr","sameAs":["https://apps.apple.com/us/developer/koreniuk-oleksandr/id1563057206"]},"sameAs":["https://apps.apple.com/us/developer/koreniuk-oleksandr/id1563057206","https://github.com/aisixteen"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://aisixteen.com/marine-nav/blog/sight-reduction-intercept-method/#post","mainEntityOfPage":{"@type":"WebPage","@id":"https://aisixteen.com/marine-nav/blog/sight-reduction-intercept-method/"},"headline":"How does sight reduction work? From sextant altitude to intercept","description":"The altitude-intercept method step by step, from sextant corrections through LHA, Hc and Zn to the plotted intercept, with a Vega sight and a Sun sight worked.","datePublished":"2026-12-08","dateModified":"2026-12-08","inLanguage":"en","wordCount":1308,"image":["https://aisixteen.com/marinenav/screenshot.png","https://aisixteen.com/marinenav/ios/screenshot_06.webp"],"author":{"@type":"Organization","@id":"https://aisixteen.com/#organization","name":"AISixteen","url":"https://aisixteen.com/"},"publisher":{"@type":"Organization","@id":"https://aisixteen.com/#organization","name":"AISixteen","url":"https://aisixteen.com/","logo":{"@type":"ImageObject","url":"https://aisixteen.com/logo.png","width":304,"height":348}},"isPartOf":{"@type":"Blog","@id":"https://aisixteen.com/marine-nav/blog/#blog","name":"Marine Nav guides"},"about":{"@type":"SoftwareApplication","@id":"https://aisixteen.com/marine-nav/#app","name":"Marine Nav: Tides & Currents","alternateName":"Marine Nav","description":"An offline navigation toolkit for sailors and navigators. Predict tide heights and tidal currents — including slack water — work a celestial sight from sextant altitude to a fix, read magnetic declination from the World Magnetic Model, and solve great-circle distance and bearing. Everything is computed on your device from published data, so it keeps working with no signal at sea.","applicationCategory":"UtilitiesApplication","operatingSystem":"iOS, iPadOS, macOS, watchOS","url":"https://aisixteen.com/marine-nav/","installUrl":"https://apps.apple.com/app/id6795571481","image":"https://aisixteen.com/marinenav/screenshot.png","sameAs":["https://apps.apple.com/app/id6795571481"],"publisher":{"@type":"Organization","@id":"https://aisixteen.com/#organization","name":"AISixteen","url":"https://aisixteen.com/"}}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://aisixteen.com/"},{"@type":"ListItem","position":2,"name":"Marine Nav","item":"https://aisixteen.com/marine-nav/"},{"@type":"ListItem","position":3,"name":"Guides","item":"https://aisixteen.com/marine-nav/blog/"},{"@type":"ListItem","position":4,"name":"How does sight reduction work? From sextant altitude to intercept","item":"https://aisixteen.com/marine-nav/blog/sight-reduction-intercept-method/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does the assumed position have to be my DR position?","acceptedAnswer":{"@type":"Answer","text":"No. Any position near enough for the line of position to be treated as straight will do. With direct computation there is no need to pick a position that yields whole degrees, as the precomputed tables require."}},{"@type":"Question","name":"Which way do I plot the intercept?","acceptedAnswer":{"@type":"Answer","text":"Along the azimuth Zn from the assumed position. Plot toward the body when Ho is greater than Hc, and away from it, on the reciprocal, when Ho is less."}},{"@type":"Question","name":"Why is the Sun's correction so much larger than a star's?","acceptedAnswer":{"@type":"Answer","text":"Because you measure the Sun's limb, not its center. In the example the lower-limb semi-diameter adds 15.7′, where the Vega sight has only index error, dip and refraction to apply."}}]}</script>
+</head>
+<body>
+<div class="page acc" style="--accent:#2e9fe0"><a class="skip" href="#main">Skip to content</a><header class="site-header"><div class="site-header__inner"><a class="brand" href="/" aria-label="AISixteen home"><img src="/logo-96.webp" alt="" width="28" height="32"/><span class="brand__name">AISixteen</span></a><nav class="nav" aria-label="Main"><a class="nav__link" href="/#apps">Apps</a><a class="nav__link" href="/#guides">Guides</a><a class="nav__link" href="/fantastic/">Fantastic</a><a class="nav__link" href="/about/">About</a><a class="btn btn--primary btn--sm nav__cta" href="mailto:info@aisixteen.com">Get in touch</a></nav></div></header><main id="main"><nav class="crumbs wrap" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/marine-nav/">Marine Nav</a></li><li><a href="/marine-nav/blog/">Guides</a></li><li><span aria-current="page">How does sight reduction work? From sextant altitude to intercept</span></li></ol></nav><div class="wrap"><article class="article"><header class="article__head"><a class="byapp" href="/marine-nav/"><img src="/marinenav/icon-160.webp" alt="" width="28" height="28"/>Marine Nav</a><h1 class="article__title">How does sight reduction work? From sextant altitude to intercept</h1><p class="article__meta"><span>By AISixteen</span><span>Published <time dateTime="2026-12-08">December 8, 2026</time></span><span>6 min read</span></p><p class="answer"><b>Short answer</b>Sight reduction compares the altitude you observed (Ho) with the altitude you would have observed at an assumed position (Hc). The difference in minutes of arc is the intercept in nautical miles, plotted toward the body if Ho is greater. For a Vega sight worked here, Ho 34°34.1′ against Hc 34°27.9′ gives an intercept of 6.2 nautical miles toward, on azimuth 064.8°.</p></header><nav class="toc" aria-labelledby="toc-title"><h2 id="toc-title">In this guide</h2><ol><li><a href="#what-is-the-altitude-intercept-method">What is the altitude-intercept method?</a></li><li><a href="#what-corrections-turn-hs-into-ho-and-in-what-order">What corrections turn Hs into Ho, and in what order?</a></li><li><a href="#how-do-you-get-lha-from-gha">How do you get LHA from GHA?</a></li><li><a href="#how-are-hc-and-zn-computed">How are Hc and Zn computed?</a></li><li><a href="#how-does-a-complete-sight-work-out">How does a complete sight work out?</a></li><li><a href="#how-do-you-plot-the-line-of-position">How do you plot the line of position?</a></li><li><a href="#where-does-marine-nav-fit">Where does Marine Nav fit?</a></li><li><a href="#frequently-asked-questions">Frequently asked questions</a></li><li><a href="#sources">Sources</a></li></ol></nav><div class="prose"><p>Sight reduction turns one sextant altitude into one line of position. You correct the sextant reading to an observed altitude, compute the altitude and azimuth the body would have from an assumed position, and plot the difference between the two as a distance along the azimuth. This is the altitude-intercept method, also called Marcq St Hilaire.</p>
+<figure class="figure"><img src="/marinenav/ios/screenshot_06.webp" alt="Marine Nav sight reduction worksheet with sextant altitude, index error, height of eye, limb and the corrections to observed altitude" width="736" height="1599" loading="lazy" decoding="async"><figcaption>Marine Nav: the sight reduction worksheet, from Hs to Ho and the intercept.</figcaption></figure>
+<h2 id="what-is-the-altitude-intercept-method">What is the altitude-intercept method?</h2>
+<p>Everyone who sees a body at the same altitude at the same instant stands on one circle centered on the point directly beneath it. Near your position, a short piece of that circle is effectively a straight line at right angles to the body&#39;s bearing.</p>
+<p>The method finds that line in four steps:</p>
+<ol>
+<li>Correct the sextant altitude Hs to the observed altitude Ho.</li>
+<li>Choose an assumed position (AP) and compute the altitude Hc and azimuth Zn the body would have from there.</li>
+<li>Take the intercept: Ho − Hc, in minutes of arc. One minute is one nautical mile.</li>
+<li>Plot from the AP along Zn, TOWARD the body if Ho is greater than Hc and AWAY if it is less. Draw the line of position at right angles through that point.</li>
+</ol>
+<p>Bowditch (American Practical Navigator, NGA Pub. 9) is the standard reference for the method.</p>
+<h2 id="what-corrections-turn-hs-into-ho-and-in-what-order">What corrections turn Hs into Ho, and in what order?</h2>
+<p>Apply them in this order.</p>
+<ul>
+<li><strong>Index error.</strong> If the error is on the arc, subtract it. If it is off the arc, add it.</li>
+<li><strong>Dip.</strong> The visible horizon lies below the true horizontal because your eye is above the sea. Dip is about 1.76′ × √(height of eye in meters), and it is always subtracted. Hs with index error and dip applied is the apparent altitude, ha.</li>
+<li><strong>Refraction.</strong> The atmosphere bends light and raises the body&#39;s apparent position. The correction is always subtracted and is taken for the apparent altitude.</li>
+<li><strong>Semi-diameter and parallax, for the Sun.</strong> You observe a limb, not the center. For the lower limb add the semi-diameter, and for the upper limb subtract it. Add the Sun&#39;s small parallax. Stars and planets are reduced here as points, with no semi-diameter.</li>
+</ul>
+<p>The result is Ho.</p>
+<h2 id="how-do-you-get-lha-from-gha">How do you get LHA from GHA?</h2>
+<p>The almanac gives the body&#39;s Greenwich hour angle (GHA) and declination for the time of the sight. The local hour angle is measured westward from your meridian:</p>
+<ul>
+<li>LHA = GHA + east longitude</li>
+<li>LHA = GHA − west longitude</li>
+</ul>
+<p>Add or subtract 360° to bring the result between 0° and 360°. An LHA greater than 180° means the body is east of your meridian and still rising.</p>
+<h2 id="how-are-hc-and-zn-computed">How are Hc and Zn computed?</h2>
+<p>With latitude L, declination d and LHA, the computed altitude comes from one formula:</p>
+<p>sin Hc = sin L sin d + cos L cos d cos LHA</p>
+<p>Treat declination of the opposite name to latitude as negative.</p>
+<p>For the azimuth angle Z, use:</p>
+<p>cos Z = (sin d − sin L sin Hc) / (cos L cos Hc)</p>
+<p>In north latitude, Zn = Z when LHA is greater than 180°, and Zn = 360° − Z when it is less.</p>
+<p>Direct computation removes the need for a whole-degree LHA or latitude, so the assumed position can be any convenient point near the DR.</p>
+<h2 id="how-does-a-complete-sight-work-out">How does a complete sight work out?</h2>
+<p>Two sights from a yacht south of Nantucket follow. Height of eye is 9 ft and index error is 1.5′ on the arc. Both use the assumed position 38°20.0′N 070°15.0′W.</p>
+<ul>
+<li><strong>Vega</strong> at 00:50 UTC on 16 June 2027, in evening twilight. That is still the evening of 15 June by the ship&#39;s clock.</li>
+<li><strong>Sun, lower limb</strong> at 12:30 UTC on 16 June 2027.</li>
+</ul>
+<p><strong>Dip.</strong> 9 ft is 2.74 m. √2.74 is 1.66, and 1.76′ × 1.66 = 2.9′.</p>
+<div class="table-wrap" tabindex="0" role="group" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Vega</th>
+<th>Sun, lower limb</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Hs</td>
+<td>34°40.0′</td>
+<td>34°56.4′</td>
+</tr>
+<tr>
+<td>Index error (on the arc)</td>
+<td>−1.5′</td>
+<td>−1.5′</td>
+</tr>
+<tr>
+<td>Dip</td>
+<td>−2.9′</td>
+<td>−2.9′</td>
+</tr>
+<tr>
+<td>ha</td>
+<td>34°35.6′</td>
+<td>34°52.0′</td>
+</tr>
+<tr>
+<td>Refraction</td>
+<td>−1.4′</td>
+<td>−1.4′</td>
+</tr>
+<tr>
+<td>Semi-diameter</td>
+<td>none</td>
+<td>+15.7′</td>
+</tr>
+<tr>
+<td>Parallax</td>
+<td>none</td>
+<td>+0.1′</td>
+</tr>
+<tr>
+<td><strong>Ho</strong></td>
+<td><strong>34°34.1′</strong></td>
+<td><strong>35°06.4′</strong></td>
+</tr>
+<tr>
+<td>GHA</td>
+<td>357°06.1′</td>
+<td>7°19.7′</td>
+</tr>
+<tr>
+<td>Declination</td>
+<td>38°48.5′ N</td>
+<td>23°20.9′ N</td>
+</tr>
+<tr>
+<td>LHA</td>
+<td>286.9°</td>
+<td>297.1°</td>
+</tr>
+<tr>
+<td>Hc</td>
+<td>34°27.9′</td>
+<td>35°00.3′</td>
+</tr>
+<tr>
+<td>Zn</td>
+<td>064.8°</td>
+<td>086.4°</td>
+</tr>
+<tr>
+<td><strong>Intercept</strong></td>
+<td><strong>6.2 nm TOWARD</strong></td>
+<td><strong>6.1 nm TOWARD</strong></td>
+</tr>
+</tbody></table></div>
+<p><strong>A note on rounding.</strong> For Vega the tabulated corrections, each rounded to 0.1′, sum to 34°34.2′. The reduction is carried unrounded and gives Ho 34°34.1′. A tenth of a minute of this kind is normal when checking any hand reduction against a computed one.</p>
+<p><strong>LHA.</strong> The longitude is west, so subtract. For Vega, 357°06.1′ − 70°15.0′ = 286°51.1′, or 286.9°. For the Sun, 7°19.7′ − 70°15.0′ is negative, so add 360°: 297°04.7′, or 297.1°. Both exceed 180°, so both bodies are east of the meridian and Zn = Z.</p>
+<p><strong>Hc for Vega.</strong> With L 38°20.0′, d 38°48.5′ and LHA 286.9°, sin L sin d is 0.3887 and cos L cos d cos LHA is 0.1772. The sum is 0.5659, the sine of 34°27.9′.</p>
+<p><strong>Intercept.</strong> For Vega, 34°34.1′ − 34°27.9′ = 6.2′, and Ho is greater, so 6.2 nm TOWARD. For the Sun, 35°06.4′ − 35°00.3′ = 6.1′, so 6.1 nm TOWARD.</p>
+<h2 id="how-do-you-plot-the-line-of-position">How do you plot the line of position?</h2>
+<p>For the Vega sight:</p>
+<ol>
+<li>Mark the assumed position, 38°20.0′N 070°15.0′W.</li>
+<li>Draw a line from it on 064.8° T.</li>
+<li>Measure 6.2 nm along that line, toward the body.</li>
+<li>Draw the line of position through that point at right angles to the azimuth.</li>
+</ol>
+<p>The yacht was somewhere on that line at the time of the sight. One line is not a fix.</p>
+<p>The two sights above do not make a fix as they stand. They are 11 h 40 m apart, so the earlier line would have to be advanced for the run between them. Their azimuths also differ by only 21.6°, which is a narrow cut. For a fix, a navigator wants bodies well spread in azimuth, taken close together in time or advanced to a common time.</p>
+<h2 id="where-does-marine-nav-fit">Where does Marine Nav fit?</h2>
+<p><a href="/marine-nav/">Marine Nav: Tides &amp; Currents</a> includes a sight reduction worksheet that follows the sequence above. You enter Hs, index error on or off the arc, height of eye and the limb (star or planet, Sun lower, Sun upper). It applies dip, refraction and semi-diameter and shows Ho. You type GHA and declination from your almanac and enter the assumed position. It returns LHA, Hc, Zn and the intercept, labelled TOWARD or AWAY. It reproduces both sights worked here. Its watch app can mark the time of a sight. It does not contain an almanac and does not plot the line for you. It is an aid to planning, not a substitute for official tables, charts or prudent seamanship.</p>
+<h2 id="frequently-asked-questions">Frequently asked questions</h2>
+<h3 id="does-the-assumed-position-have-to-be-my-dr-position">Does the assumed position have to be my DR position?</h3>
+<p>No. Any position near enough for the line of position to be treated as straight will do. With direct computation there is no need to pick a position that yields whole degrees, as the precomputed tables require.</p>
+<h3 id="which-way-do-i-plot-the-intercept">Which way do I plot the intercept?</h3>
+<p>Along the azimuth Zn from the assumed position. Plot toward the body when Ho is greater than Hc, and away from it, on the reciprocal, when Ho is less.</p>
+<h3 id="why-is-the-sun-39-s-correction-so-much-larger-than-a-star-39-s">Why is the Sun&#39;s correction so much larger than a star&#39;s?</h3>
+<p>Because you measure the Sun&#39;s limb, not its center. In the example the lower-limb semi-diameter adds 15.7′, where the Vega sight has only index error, dip and refraction to apply.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://msi.nga.mil/Publications/APN" target="_blank" rel="noopener">Bowditch, American Practical Navigator (NGA Pub. 9)</a></li>
+<li><a href="https://aa.usno.navy.mil/" target="_blank" rel="noopener">U.S. Naval Observatory, Astronomical Applications</a></li>
+</ul>
+</div><aside class="app-cta acc" style="--accent:#2e9fe0" aria-label="About Marine Nav"><img class="app-cta__icon" src="/marinenav/icon-160.webp" alt="" width="72" height="72" loading="lazy" decoding="async"/><div><h2 class="app-cta__name">Marine Nav</h2><p class="app-cta__text">Tides, currents and celestial navigation. On-device, no account, works offline.</p></div><div class="app-cta__actions"><a class="btn btn--appstore" href="https://apps.apple.com/app/id6795571481" target="_blank" rel="noreferrer" aria-label="Download Marine Nav on the App Store"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M16.365 1.43c0 1.14-.42 2.2-1.12 2.98-.85.94-2.24 1.66-3.4 1.57-.13-1.1.44-2.28 1.1-3.02.75-.85 2.06-1.5 3.42-1.53zM20.44 17.1c-.55 1.27-.82 1.84-1.53 2.97-.99 1.57-2.38 3.53-4.1 3.54-1.53.02-1.92-1-4-1-2.07 0-2.5.98-4.03 1.02-1.72.03-3.03-1.7-4.02-3.27-2.77-4.4-3.06-9.55-1.35-12.3 1.21-1.94 3.13-3.08 4.93-3.08 1.84 0 2.99 1.01 4.5 1.01 1.47 0 2.36-1.01 4.5-1.01 1.6 0 3.3.87 4.5 2.38-3.96 2.17-3.31 7.82.6 9.62z"></path></svg><span class="as-lines"><span class="as-top">Download on the</span><span class="as-big">App Store</span></span></a><a class="tlink" href="/marine-nav/">What Marine Nav does</a></div></aside><section class="related" aria-labelledby="related-title"><h2 class="h2" id="related-title">More Marine Nav guides</h2><ul class="posts posts--rows"><li><a class="post-card acc" href="/marine-nav/blog/true-to-magnetic-variation/" style="--accent:#2e9fe0"><h3 class="post-card__title">How do you convert a true course to magnetic?</h3><p class="post-card__desc">The true-to-magnetic rule, variation versus deviation, why chart roses go stale, and worked WMM2025 examples for San Francisco, Boston and the agonic line.</p><span class="post-card__meta"><time dateTime="2026-12-08">December 8, 2026</time> · 5 min read</span></a></li><li><a class="post-card acc" href="/marine-nav/blog/slack-water-and-tidal-gates/" style="--accent:#2e9fe0"><h3 class="post-card__title">What is slack water, and how do you time a tidal gate?</h3><p class="post-card__desc">Slack water is not high or low water. How to read current predictions and time a tidal gate, with Hell Gate and Pollock Rip worked examples.</p><span class="post-card__meta"><time dateTime="2026-12-08">December 8, 2026</time> · 6 min read</span></a></li><li><a class="post-card acc" href="/marine-nav/blog/offline-tide-apps-compared/" style="--accent:#2e9fe0"><h3 class="post-card__title">Which tide apps work offline? Ten iPhone tide apps compared</h3><p class="post-card__desc">Ten tide apps for iPhone compared from their own App Store listings: which work with no signal, which run on Apple Watch and Mac, and which need a subscription.</p><span class="post-card__meta"><time dateTime="2026-11-29">November 29, 2026</time> · 5 min read</span></a></li></ul></section></article></div></main><footer class="site-footer"><div class="wrap"><div class="footer"><div><div class="footer__brand-row"><img src="/logo-96.webp" alt="" width="28" height="32"/><span>AISixteen</span></div><p>Small, private apps for iPhone, iPad, Mac and Apple Watch, made by one independent developer, and Fantastic, an open-source kernel of agents.</p><a class="btn btn--ghost btn--sm" href="mailto:info@aisixteen.com">info@aisixteen.com</a></div><nav aria-label="Apps"><h2>Apps</h2><ul class="footer__apps"><li><a href="/ephemeris-sky/">Ephemeris Sky</a></li><li><a href="/overtone-lab/">Overtone Lab</a></li><li><a href="/indox-text/">Indox Text</a></li><li><a href="/typing-mill/">Typing Mill</a></li><li><a href="/golden-ratio-calculator/">Golden Ratio Calculator</a></li><li><a href="/golden-ratio-calculator-lite/">Golden Ratio Calculator Lite</a></li><li><a href="/big-pink-cat/">Big Pink Cat</a></li><li><a href="/skyscraper-frog/">Skyscraper Frog</a></li><li><a href="/monstro-shooter/">Monstro Shooter</a></li><li><a href="/kerf-calc/">Kerf Calc</a></li><li><a href="/truecourse-e6b/">TrueCourse E6B</a></li><li><a href="/earth-around/">Earth Around</a></li><li><a href="/marine-nav/">Marine Nav</a></li><li><a href="/par/">Par</a></li><li><a href="/storypole/">Storypole</a></li><li><a href="/aircore/">AirCore</a></li></ul></nav><nav aria-label="More"><h2>Guides</h2><ul><li><a href="/ephemeris-sky/blog/">Ephemeris Sky guides</a></li><li><a href="/overtone-lab/blog/">Overtone Lab guides</a></li><li><a href="/indox-text/blog/">Indox Text guides</a></li><li><a href="/typing-mill/blog/">Typing Mill guides</a></li><li><a href="/golden-ratio-calculator/blog/">Golden Ratio Calculator guides</a></li><li><a href="/kerf-calc/blog/">Kerf Calc guides</a></li><li><a href="/truecourse-e6b/blog/">TrueCourse E6B guides</a></li><li><a href="/earth-around/blog/">Earth Around guides</a></li><li><a href="/marine-nav/blog/">Marine Nav guides</a></li><li><a href="/par/blog/">Par guides</a></li><li><a href="/storypole/blog/">Storypole guides</a></li><li><a href="/aircore/blog/">AirCore guides</a></li></ul><h2 style="margin-top:22px">AISixteen</h2><ul><li><a href="/about/">About AISixteen</a></li><li><a href="/fantastic/">Fantastic</a></li><li><a href="/#privacy">Privacy</a></li><li><button type="button" class="footer__linkbtn" data-consent-open="true">Cookie settings</button></li><li><a href="https://apps.apple.com/us/developer/koreniuk-oleksandr/id1563057206" target="_blank" rel="noreferrer">App Store developer page</a></li><li><a href="https://github.com/aisixteen" target="_blank" rel="noreferrer">GitHub</a></li></ul></nav></div><div class="footer__bottom"><span>© 2026 AISixteen</span><span>Apps: no accounts, no tracking.</span></div></div></footer></div>
+<script src="/assets/site.js?v=d9accff45b" defer></script>
+</body>
+</html>
