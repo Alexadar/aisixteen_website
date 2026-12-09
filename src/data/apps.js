@@ -267,6 +267,8 @@ export const apps = [
     appStoreId: '6795571481',
     icon: 'marinenav/icon.png',
     screenshot: 'marinenav/screenshot.png',
+    // The App Store promise line, shown first on the app page (#247). Only claims verified in the app's code.
+    promise: 'Pay once. No subscription. No account. Works offline.',
     tagline: 'Tides, currents and celestial navigation.',
     short: 'Offline tide and tidal-current predictions, sight reduction, and magnetic declination.',
     blurb: 'An offline navigation toolkit for sailors and navigators. Predict tide heights and tidal currents — including slack water — work a celestial sight from sextant altitude to a fix, read magnetic declination from the World Magnetic Model, and solve great-circle distance and bearing. Everything is computed on your device from published data, so it keeps working with no signal at sea.',
@@ -363,7 +365,7 @@ const META = {
   'kerf-calc': { storeName: 'Kerf Construction Calculator', title: 'Kerf Construction Calculator – offline feet-inch-fraction calculator, iPhone, iPad & Mac', appCategory: 'UtilitiesApplication', updated: '2026-11-29', related: ['storypole', 'aircore', 'par'] },
   'truecourse-e6b': { storeName: 'TrueCourse E6B Flight Computer', title: 'TrueCourse E6B Flight Computer – wind triangle, density altitude and W&B app', appCategory: 'UtilitiesApplication', updated: '2026-11-29', related: ['marine-nav', 'earth-around', 'aircore'] },
   'earth-around': { storeName: 'Earth Around: Space Weather', title: 'Earth Around: Space Weather – Kp index, aurora oval, solar wind and flares, live', appCategory: 'ReferenceApplication', updated: '2026-11-29', related: ['ephemeris-sky', 'marine-nav', 'truecourse-e6b'] },
-  'marine-nav': { storeName: 'Marine Nav: Tides & Currents', title: 'Marine Nav: Tides & Currents – offline tide and current predictions app', appCategory: 'UtilitiesApplication', updated: '2026-11-29', related: ['truecourse-e6b', 'earth-around', 'ephemeris-sky'] },
+  'marine-nav': { storeName: 'Marine Nav: Tides & Currents', title: 'Marine Nav: Tides & Currents – offline tide and current predictions app', appCategory: 'UtilitiesApplication', updated: '2026-12-08', related: ['truecourse-e6b', 'earth-around', 'ephemeris-sky'] },
   par: { storeName: 'Par: Loan Financial Calculator', title: 'Par: Loan Financial Calculator – offline TVM, amortization and bond calculator', appCategory: 'FinanceApplication', updated: '2026-11-29', related: ['kerf-calc', 'aircore', 'storypole'] },
   storypole: { storeName: 'Storypole Feet Inch Calculator', title: 'Storypole Feet Inch Calculator – tape math, stud layout and board feet, offline', appCategory: 'UtilitiesApplication', updated: '2026-11-29', related: ['kerf-calc', 'aircore', 'par'] },
   aircore: { storeName: 'AirCore: HVAC Calculator', title: 'AirCore: HVAC Calculator – psychrometric chart, duct, fan and pipe sizing, offline', appCategory: 'UtilitiesApplication', updated: '2026-11-29', related: ['kerf-calc', 'storypole', 'overtone-lab'] },
