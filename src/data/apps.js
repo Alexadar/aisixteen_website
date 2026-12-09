@@ -37,6 +37,8 @@ export const apps = [
     appStoreId: '6787524729',
     icon: 'overtonelab/icon.png',
     screenshot: 'overtonelab/screenshot.png',
+    // The App Store promise line, shown first on the app page (#247). Only claims verified in the app's code.
+    promise: 'Pay once. No subscription. No account. Works offline.',
     tagline: 'Measure the room. Trust the number.',
     short: 'Seven live audio meters and 26 exact calculators for audio engineers, musicians and instrument builders.',
     blurb: 'Overtone Lab measures and calculates sound. Seven live meters run on the microphone: an SPL meter with A, C and Z weighting, Leq and L10 / L50 / L90; a spectrum analyzer with octave and 1/3-octave RTA, FFT and spectrogram; an RT60 meter that reads reverberation time per octave band from a clap or a sweep; a chromatic tuner and a drum tuner; frequency response with THD; and delay and polarity. The Bench shows level, spectrum, EBU R128 short-term loudness with true peak, and the tuner on one screen. Every reading says how far to trust it, and a meter shows no number when it cannot measure. Alongside them are 26 reference-validated calculators, from Sabine reverberation and room modes to crossovers, SMPTE timecode, string tension and Thiele-Small boxes, also on Apple Watch.',
@@ -331,6 +333,8 @@ export const apps = [
     appStoreId: '6799999307',
     icon: 'aircore/icon.png',
     screenshot: 'aircore/screenshot.png',
+    // The App Store promise line, shown first on the app page (#247). Only claims verified in the app's code.
+    promise: 'Pay once. No subscription. No account. Works offline.',
     tagline: 'The offline air-side HVAC calculator.',
     short: 'Psychrometrics, duct, fan and pipe in one app — corrected for your site elevation, not sea level.',
     blurb: 'The air-side calculator for HVAC technicians, designers and contractors. Enter any two of dry bulb, wet bulb, dew point, relative humidity, humidity ratio, enthalpy or specific volume and AirCore solves the rest, putting the point on a real psychrometric chart — type a value and the point moves, drag the point and the values follow. Site elevation sits in the toolbar of every screen and every number is corrected to it, so you are not quietly working at sea level. Imperial and metric switch freely without re-rounding, and the physics lives in independently tested modules checked against published reference data.',
@@ -354,7 +358,7 @@ export const featuredSlug = 'ephemeris-sky'
 //   related     — the apps shown under "Related apps", most related first.
 const META = {
   'ephemeris-sky': { storeName: 'Ephemeris Sky: Astrology Chart', title: 'Ephemeris Sky: Astrology Chart – natal chart, transits and synastry calculator', appCategory: 'LifestyleApplication', updated: '2026-11-29', related: ['earth-around', 'marine-nav', 'golden-ratio-calculator'] },
-  'overtone-lab': { storeName: 'Overtone Lab: Acoustics & RT60', title: 'Overtone Lab: Acoustics & RT60 – SPL meter, RTA and RT60 app for iPhone & Mac', appCategory: 'MultimediaApplication', updated: '2026-11-29', related: ['golden-ratio-calculator', 'aircore', 'kerf-calc'] },
+  'overtone-lab': { storeName: 'Overtone Lab: Acoustics & RT60', title: 'Overtone Lab: Acoustics & RT60 – SPL meter, RTA and RT60 app for iPhone & Mac', appCategory: 'MultimediaApplication', updated: '2026-12-08', related: ['golden-ratio-calculator', 'aircore', 'kerf-calc'] },
   'indox-text': { storeName: 'Indox Text', title: 'Indox Text – summarize articles and PDFs on-device, offline, on iPhone, iPad & Mac', appCategory: 'UtilitiesApplication', updated: '2026-11-29', related: ['typing-mill', 'par'] },
   'typing-mill': { storeName: 'Typing Mill: Type Tutor', title: 'Typing Mill: Type Tutor – touch typing game for Mac, iPad and iPhone', appCategory: 'EducationalApplication', updated: '2026-11-29', related: ['indox-text', 'skyscraper-frog', 'monstro-shooter'] },
   'golden-ratio-calculator': { storeName: 'Golden Ratio Tech Calculator', title: 'Golden Ratio Tech Calculator – golden ratio calculator for designers, iPhone, iPad & Mac', appCategory: 'EducationalApplication', updated: '2026-11-29', related: ['golden-ratio-calculator-lite', 'kerf-calc', 'overtone-lab'] },
@@ -368,7 +372,7 @@ const META = {
   'marine-nav': { storeName: 'Marine Nav: Tides & Currents', title: 'Marine Nav: Tides & Currents – offline tide and current predictions app', appCategory: 'UtilitiesApplication', updated: '2026-12-08', related: ['truecourse-e6b', 'earth-around', 'ephemeris-sky'] },
   par: { storeName: 'Par: Loan Financial Calculator', title: 'Par: Loan Financial Calculator – offline TVM, amortization and bond calculator', appCategory: 'FinanceApplication', updated: '2026-11-29', related: ['kerf-calc', 'aircore', 'storypole'] },
   storypole: { storeName: 'Storypole Feet Inch Calculator', title: 'Storypole Feet Inch Calculator – tape math, stud layout and board feet, offline', appCategory: 'UtilitiesApplication', updated: '2026-11-29', related: ['kerf-calc', 'aircore', 'par'] },
-  aircore: { storeName: 'AirCore: HVAC Calculator', title: 'AirCore: HVAC Calculator – psychrometric chart, duct, fan and pipe sizing, offline', appCategory: 'UtilitiesApplication', updated: '2026-11-29', related: ['kerf-calc', 'storypole', 'overtone-lab'] },
+  aircore: { storeName: 'AirCore: HVAC Calculator', title: 'AirCore: HVAC Calculator – psychrometric chart, duct, fan and pipe sizing, offline', appCategory: 'UtilitiesApplication', updated: '2026-12-08', related: ['kerf-calc', 'storypole', 'overtone-lab'] },
 }
 apps.forEach((a) => Object.assign(a, META[a.slug]))
 

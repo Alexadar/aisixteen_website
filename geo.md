@@ -73,7 +73,7 @@ workflow.
 - Old media-folder URLs (`/eartharound/`, `/ephemeris_sky/`, …) get noindex pages that forward to
   the app page, so old links don't split the signals.
 
-## 5. Content (27 articles in `content/<app>/`)
+## 5. Content (30 articles in `content/<app>/`)
 
 Every post: a direct answer box under the title, question-shaped headings, a FAQ section (becomes
 `FAQPage`), a Sources section. Facts checked against the app and a cited source; no prices, no
@@ -81,7 +81,7 @@ ratings, nothing the app doesn't do, no predictive claims for the astrology app.
 
 | App | Articles |
 |---|---|
-| AirCore | altitude correction for HVAC air calculations |
+| AirCore | altitude correction for HVAC air calculations; how to read a psychrometric chart; duct sizing, friction rate vs velocity; fan laws at altitude |
 | Earth Around | Kp and NOAA G-scale; will the aurora be visible tonight; Hp30 vs Kp; Bz, solar wind and aurora; space weather and aurora apps compared |
 | Ephemeris Sky | how to read an ephemeris; house systems compared |
 | Golden Ratio | how to calculate the golden ratio |
