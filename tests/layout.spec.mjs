@@ -20,7 +20,16 @@ const PLANNED = TREE.filter((n) => n.status === 'planned')
 const READING = [FD, ...PUBLISHED.map(urlOf)] // previous/next order
 const FOUNDATIONS = READING
 const REDIRECTS = Object.entries(REG.redirects || {}).map(([from, to]) => [`${FD}${from}/`, `${FD}${to}/`])
-const PAGES = ['/', '/fantastic/', ...FOUNDATIONS, ...PLANNED.slice(0, 1).map(urlOf), '/aircore/', '/404.html']
+// The width sweep and the scroll-through run on a sample of the Foundations pages: all share one
+// template, so 55 pages x 5 browsers x 7 widths found nothing the sample does not and took CI past
+// 30 minutes. Sample: the hub, the first pillar, the first section (a page with a parent and children)
+// and the longest article (largest data file). The cheap checks below still cover every page.
+const articleSize = (n) => { try { return fs.statSync(new URL(`../src/data/foundations/articles/${n.key}.js`, import.meta.url)).size } catch { return 0 } }
+const PILLAR = PUBLISHED.find((n) => n.parent == null)
+const SECTION = PUBLISHED.find((n) => n.parent != null && kidsOf(n).length)
+const LONGEST = [...PUBLISHED].sort((a, b) => articleSize(b) - articleSize(a))[0]
+const FD_SAMPLE = [...new Set([FD, ...[PILLAR, SECTION, LONGEST].filter(Boolean).map(urlOf)])]
+const PAGES = ['/', '/fantastic/', ...FD_SAMPLE, ...PLANNED.slice(0, 1).map(urlOf), '/aircore/', '/404.html']
 const isMobile = (info) => info.project.name.startsWith('mobile')
 const widthsFor = (info) => (isMobile(info) ? [360, 390, 430] : [360, 390, 768, 1024, 1280, 1440, 1920])
 
@@ -72,7 +81,7 @@ test.describe('no sideways scroll', () => {
 })
 
 test.describe('nothing moves after load', () => {
-  for (const path of ['/', '/fantastic/', ...FOUNDATIONS]) {
+  for (const path of ['/', '/fantastic/', ...FD_SAMPLE]) {
     test(path, async ({ page }, info) => {
       for (const width of isMobile(info) ? [390] : [390, 1440]) {
         await page.setViewportSize({ width, height: 900 })
