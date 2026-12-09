@@ -1,6 +1,7 @@
 import { createHash } from 'node:crypto'
 import { robotsTxt, llmsFullTxt, llmsPosts } from './ai-files.mjs'
 import { loadPosts } from './posts.mjs'
+import { loadFoundations } from './foundations-data.mjs'
 // Static site generator: pre-renders the home page + one real HTML page per app
 // into docs/ so every app gets its own crawlable URL on GitHub Pages (no server).
 // React is used only here, at build time, as the template engine.
@@ -33,6 +34,9 @@ const R = await import(pathToFileURL(bundlePath).href)
 const { apps, featuredSlug } = await import(pathToFileURL(join(siteSrc, '..', 'data', 'apps.js')).href)
 const { fantastic: fantasticData } = await import(pathToFileURL(join(siteSrc, '..', 'data', 'fantastic.js')).href)
 const { SITE, platformsOf } = await import(pathToFileURL(join(siteSrc, 'theme.js')).href)
+// Foundations: the #443 tree (src/data/foundations/registry.json) and each article's own data
+// file and clip manifest. Throws, listing every problem, on a missing file, caption or render.
+const F = await loadFoundations(root)
 
 // Intrinsic size of a PNG or WebP in media/, so every <img> carries width and height and
 // nothing shifts while images load.
@@ -83,6 +87,8 @@ const decorated = apps.map((a) => {
 const fantastic = { ...fantasticData, iconSm: small(fantasticData.icon, 'icon-160.webp') }
 const featured = decorated.find((a) => a.slug === featuredSlug) || decorated[0]
 const year = new Date().getFullYear()
+// The build date: dateModified of the Foundations pages.
+const buildDate = new Date().toISOString().slice(0, 10)
 
 // Posts: content/<app-slug>/<post-slug>.md, newest first, attached to their app.
 const posts = loadPosts({ contentDir: join(root, 'content'), apps: decorated, origin: SITE.origin, imageSize })
@@ -133,6 +139,13 @@ for (const app of decorated) if (app.folder !== app.slug) page(`${app.folder}/in
 // /tarot/ was an app page until 2026-08-28; the others were only ever linked from outside.
 const RETIRED = { tarot: ['Tarot', '/'], studio: ['Studio', '/'], enterprise: ['Enterprise', '/'], faq: ['FAQ', '/'] }
 for (const [path, [name, to]] of Object.entries(RETIRED)) page(`${path}/index.html`, R.renderForward(name, to))
+// Foundations: hub, published pages (lastmod = hub.updated, the day the series last changed),
+// noindex coming-soon pages, and redirect stubs for moved URLs.
+const fdOpts = { year, modified: F.hub.updated }
+page('fantastic/foundations/index.html', R.renderFoundationsIndex(F, fdOpts), F.hub.updated)
+for (const n of F.published) page(`${n.url.slice(1)}index.html`, R.renderFoundationsPage(F, n, fdOpts), F.hub.updated)
+for (const n of F.planned) page(`${n.url.slice(1)}index.html`, R.renderFoundationsComing(F, n, fdOpts))
+for (const r of F.redirects) page(`${r.from.slice(1)}index.html`, R.renderMoved(r.to.url, r.to.title))
 
 // 4) Shared cached assets (one copy each).
 fs.mkdirSync(join(docs, 'assets', 'fonts'), { recursive: true })
@@ -152,6 +165,8 @@ for (const app of decorated) {
 }
 posts.forEach((p) => p.images.forEach(copyMedia))
 ;[fantastic.icon, fantastic.iconSm, fantastic.video.src, fantastic.video.poster, 'logo.png', 'logo-96.webp'].forEach(copyMedia)
+// Foundations: every clip a published page shows (webm, webp poster) and each og.jpg.
+F.mediaFiles.forEach(copyMedia)
 
 // Sitemap of every indexable page (redirect stubs and 404 excluded), with <lastmod>.
 fs.writeFileSync(join(docs, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
@@ -162,7 +177,7 @@ ${indexable.map((p) => `  <url><loc>${SITE.origin}/${p.path}</loc><lastmod>${p.l
 fs.writeFileSync(join(docs, 'robots.txt'), robotsTxt())
 // AI-crawler summaries: the hand-written index plus the posts, and the whole site as text.
 fs.writeFileSync(join(docs, 'llms.txt'), fs.readFileSync(join(siteSrc, 'llms.txt'), 'utf8') + llmsPosts({ apps: decorated }))
-fs.writeFileSync(join(docs, 'llms-full.txt'), llmsFullTxt({ apps: decorated, fantastic }))
+fs.writeFileSync(join(docs, 'llms-full.txt'), llmsFullTxt({ apps: decorated, fantastic, foundations: F }))
 // IndexNow (Bing, Yandex, Seznam…; Bing's index feeds ChatGPT search and Copilot):
 // the key file must be served at the site root. Ping with `npm run indexnow` after a deploy.
 const indexNowKey = fs.readFileSync(join(root, 'indexnow-key.txt'), 'utf8').trim()

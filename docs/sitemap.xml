@@ -64,4 +64,52 @@
   <url><loc>https://aisixteen.com/aircore/blog/altitude-correction-for-hvac-air-calculations/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://aisixteen.com/fantastic/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://aisixteen.com/about/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://aisixteen.com/fantastic/foundations/</loc><lastmod>2026-10-27</lastmod></url>
+  <url><loc>https://aisixteen.com/fantastic/foundations/protocol/</loc><lastmod>2026-10-27</lastmod></url>
+  <url><loc>https://aisixteen.com/fantastic/foundations/protocol/idea/</loc><lastmod>2026-10-27</lastmod></url>
+  <url><loc>https://aisixteen.com/fantastic/foundations/protocol/messages/</loc><lastmod>2026-10-27</lastmod></url>
+  <url><loc>https://aisixteen.com/fantastic/foundations/protocol/call-gate/</loc><lastmod>2026-10-27</lastmod></url>
+  <url><loc>https://aisixteen.com/fantastic/foundations/protocol/security/</loc><lastmod>2026-10-27</lastmod></url>
+  <url><loc>https://aisixteen.com/fantastic/foundations/protocol/refusals/</loc><lastmod>2026-10-27</lastmod></url>
+  <url><loc>https://aisixteen.com/fantastic/foundations/protocol/ledger/</loc><lastmod>2026-10-27</lastmod></url>
+  <url><loc>https://aisixteen.com/fantastic/foundations/protocol/transports/</loc><lastmod>2026-10-27</lastmod></url>
+  <url><loc>https://aisixteen.com/fantastic/foundations/protocol/contract/</loc><lastmod>2026-10-27</lastmod></url>
+  <url><loc>https://aisixteen.com/fantastic/foundations/kernel/</loc><lastmod>2026-10-27</lastmod></url>
+  <url><loc>https://aisixteen.com/fantastic/foundations/kernel/records/</loc><lastmod>2026-10-27</lastmod></url>
+  <url><loc>https://aisixteen.com/fantastic/foundations/kernel/lifecycle/</loc><lastmod>2026-10-27</lastmod></url>
+  <url><loc>https://aisixteen.com/fantastic/foundations/kernel/bundles/</loc><lastmod>2026-10-27</lastmod></url>
+  <url><loc>https://aisixteen.com/fantastic/foundations/kernel/tasks/</loc><lastmod>2026-10-27</lastmod></url>
+  <url><loc>https://aisixteen.com/fantastic/foundations/kernel/state/</loc><lastmod>2026-10-27</lastmod></url>
+  <url><loc>https://aisixteen.com/fantastic/foundations/agents/</loc><lastmod>2026-10-27</lastmod></url>
+  <url><loc>https://aisixteen.com/fantastic/foundations/agents/ai-agent/</loc><lastmod>2026-10-27</lastmod></url>
+  <url><loc>https://aisixteen.com/fantastic/foundations/agents/ai-agent/context-folding/</loc><lastmod>2026-10-27</lastmod></url>
+  <url><loc>https://aisixteen.com/fantastic/foundations/agents/ai-agent/forking/</loc><lastmod>2026-10-27</lastmod></url>
+  <url><loc>https://aisixteen.com/fantastic/foundations/agents/ai-agent/backends/</loc><lastmod>2026-10-27</lastmod></url>
+  <url><loc>https://aisixteen.com/fantastic/foundations/agents/memory-stores/</loc><lastmod>2026-10-27</lastmod></url>
+  <url><loc>https://aisixteen.com/fantastic/foundations/agents/credential-store/</loc><lastmod>2026-10-27</lastmod></url>
+  <url><loc>https://aisixteen.com/fantastic/foundations/agents/exec-bridge/</loc><lastmod>2026-10-27</lastmod></url>
+  <url><loc>https://aisixteen.com/fantastic/foundations/agents/file/</loc><lastmod>2026-10-27</lastmod></url>
+  <url><loc>https://aisixteen.com/fantastic/foundations/agents/mcp-client/</loc><lastmod>2026-10-27</lastmod></url>
+  <url><loc>https://aisixteen.com/fantastic/foundations/agents/web/</loc><lastmod>2026-10-27</lastmod></url>
+  <url><loc>https://aisixteen.com/fantastic/foundations/agents/bridge/</loc><lastmod>2026-10-27</lastmod></url>
+  <url><loc>https://aisixteen.com/fantastic/foundations/agents/scheduler/</loc><lastmod>2026-10-27</lastmod></url>
+  <url><loc>https://aisixteen.com/fantastic/foundations/agents/program-agents/</loc><lastmod>2026-10-27</lastmod></url>
+  <url><loc>https://aisixteen.com/fantastic/foundations/agents/static-loader/</loc><lastmod>2026-10-27</lastmod></url>
+  <url><loc>https://aisixteen.com/fantastic/foundations/agents/agentic-resources/</loc><lastmod>2026-10-27</lastmod></url>
+  <url><loc>https://aisixteen.com/fantastic/foundations/canvas/</loc><lastmod>2026-10-27</lastmod></url>
+  <url><loc>https://aisixteen.com/fantastic/foundations/canvas/user/</loc><lastmod>2026-10-27</lastmod></url>
+  <url><loc>https://aisixteen.com/fantastic/foundations/canvas/canvas/</loc><lastmod>2026-10-27</lastmod></url>
+  <url><loc>https://aisixteen.com/fantastic/foundations/canvas/views/</loc><lastmod>2026-10-27</lastmod></url>
+  <url><loc>https://aisixteen.com/fantastic/foundations/canvas/html-gl/</loc><lastmod>2026-10-27</lastmod></url>
+  <url><loc>https://aisixteen.com/fantastic/foundations/canvas/skin/</loc><lastmod>2026-10-27</lastmod></url>
+  <url><loc>https://aisixteen.com/fantastic/foundations/canvas/cabinet/</loc><lastmod>2026-10-27</lastmod></url>
+  <url><loc>https://aisixteen.com/fantastic/foundations/canvas/web-mcp/</loc><lastmod>2026-10-27</lastmod></url>
+  <url><loc>https://aisixteen.com/fantastic/foundations/canvas/home-store/</loc><lastmod>2026-10-27</lastmod></url>
+  <url><loc>https://aisixteen.com/fantastic/foundations/canvas/page/</loc><lastmod>2026-10-27</lastmod></url>
+  <url><loc>https://aisixteen.com/fantastic/foundations/canvas/system/</loc><lastmod>2026-10-27</lastmod></url>
+  <url><loc>https://aisixteen.com/fantastic/foundations/build/</loc><lastmod>2026-10-27</lastmod></url>
+  <url><loc>https://aisixteen.com/fantastic/foundations/build/bundle/</loc><lastmod>2026-10-27</lastmod></url>
+  <url><loc>https://aisixteen.com/fantastic/foundations/build/program-agent/</loc><lastmod>2026-10-27</lastmod></url>
+  <url><loc>https://aisixteen.com/fantastic/foundations/build/view/</loc><lastmod>2026-10-27</lastmod></url>
+  <url><loc>https://aisixteen.com/fantastic/foundations/build/team/</loc><lastmod>2026-10-27</lastmod></url>
 </urlset>

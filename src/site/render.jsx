@@ -1,6 +1,7 @@
 import React from 'react'
 import { renderToStaticMarkup } from 'react-dom/server'
 import { Home, Landing, NotFound, FantasticPage, BlogIndex, Article, About, ctx } from './components.jsx'
+import { FoundationsIndex, FoundationsPage, FoundationsComing, BASE } from './foundations.jsx'
 import { SITE, appStoreUrl, faqsOf, claimOf, osOf, platformsOf } from './theme.js'
 
 export const setContext = ({ apps, posts }) => { ctx.apps = apps; ctx.posts = posts }
@@ -315,8 +316,162 @@ export function renderNotFound({ year }) {
   })
 }
 
+/* ---------------- /fantastic/foundations/ ---------------- */
+// Every published page is a TechArticle with a BreadcrumbList (the full tree path) and a
+// VideoObject per Manim clip, referenced from the article by @id. Every value mirrors text
+// visible on the page. Planned pages are noindex placeholders; old URLs get a redirect page.
+
+const ORIGIN = SITE.origin
+const FOUNDATIONS_URL = `${ORIGIN}${BASE}`
+const isoDuration = (s) => { const t = Math.round(s); return `PT${t >= 60 ? `${Math.floor(t / 60)}M` : ''}${t % 60}S` }
+const crumbs = (items) => ({
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: items.map(([name, item], i) => ({ '@type': 'ListItem', position: i + 1, name, item })),
+})
+const crumbPath = (n) => [['AISixteen', `${ORIGIN}/`], ['Fantastic', `${ORIGIN}/fantastic/`], ['Foundations', FOUNDATIONS_URL],
+  ...n.ancestors.map((a) => [a.title, `${ORIGIN}${a.url}`]), [n.title, `${ORIGIN}${n.url}`]]
+const publisher = { '@type': 'Organization', name: SITE.name, url: ORIGIN, logo: { '@type': 'ImageObject', url: `${ORIGIN}/logo.png` } }
+const videoId = (c) => `${ORIGIN}${c.files.webm}#video`
+
+function videoLd(c, uploadDate) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'VideoObject',
+    '@id': videoId(c),
+    name: c.title,
+    description: c.caption,
+    thumbnailUrl: `${ORIGIN}${c.files.poster}`,
+    contentUrl: `${ORIGIN}${c.files.webm}`,
+    encodingFormat: 'video/webm',
+    uploadDate,
+    duration: isoDuration(c.meta.duration),
+    width: c.meta.width,
+    height: c.meta.height,
+    isFamilyFriendly: true,
+    inLanguage: 'en',
+    publisher,
+  }
+}
+
+export function renderFoundationsIndex(F, { year, modified }) {
+  const collection = {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: F.hub.headline,
+    description: F.hub.description,
+    url: FOUNDATIONS_URL,
+    inLanguage: 'en',
+    isPartOf: { '@type': 'WebSite', name: SITE.name, url: ORIGIN },
+    about: { '@type': 'SoftwareApplication', name: 'Aisixteen Fantastic', url: `${ORIGIN}/fantastic/` },
+    dateModified: modified,
+    hasPart: F.published.map((n) => ({ '@type': 'TechArticle', headline: n.article.headline, url: `${ORIGIN}${n.url}` })),
+  }
+  return doc({
+    title: 'Foundations — how Aisixteen Fantastic works | AISixteen',
+    description: F.hub.description,
+    canonical: FOUNDATIONS_URL,
+    ogImage: `${ORIGIN}${F.hub.og}`,
+    jsonld: [ORG, collection, crumbs([['AISixteen', `${ORIGIN}/`], ['Fantastic', `${ORIGIN}/fantastic/`], ['Foundations', FOUNDATIONS_URL]])],
+    css: ['site.css', 'fantastic.css'],
+    body: renderToStaticMarkup(<FoundationsIndex F={F} year={year} />),
+  })
+}
+
+export function renderFoundationsPage(F, n, { year, modified }) {
+  const a = n.article
+  const url = `${ORIGIN}${n.url}`
+  const published = `${F.hub.published}T00:00:00+00:00`
+  const parent = n.ancestors[n.ancestors.length - 1]
+  const article = {
+    '@context': 'https://schema.org',
+    '@type': 'TechArticle',
+    headline: a.headline,
+    name: n.title,
+    description: a.description,
+    url,
+    mainEntityOfPage: { '@type': 'WebPage', '@id': url },
+    image: `${ORIGIN}${n.og}`,
+    datePublished: F.hub.published,
+    dateModified: modified,
+    author: { '@type': 'Organization', name: SITE.name, url: ORIGIN },
+    publisher,
+    inLanguage: 'en',
+    isPartOf: parent
+      ? { '@type': 'WebPage', name: parent.title, url: `${ORIGIN}${parent.url}` }
+      : { '@type': 'CollectionPage', name: F.hub.headline, url: FOUNDATIONS_URL },
+    about: a.about.map((name) => ({ '@type': 'Thing', name })),
+    video: n.clips.map((c) => ({ '@id': videoId(c) })),
+  }
+  const seen = new Set()
+  const clips = n.clips.filter((c) => !seen.has(c.key) && seen.add(c.key)).map((c) => videoLd(c, published))
+  return doc({
+    title: `${n.title} — Foundations of Aisixteen Fantastic | AISixteen`,
+    description: a.description,
+    canonical: url,
+    ogImage: `${ORIGIN}${n.og}`,
+    ogType: 'article',
+    extraHead: `\n<meta property="article:published_time" content="${F.hub.published}">\n<meta property="article:modified_time" content="${modified}">\n<meta property="article:section" content="Foundations">`,
+    jsonld: [ORG, article, crumbs(crumbPath(n)), ...clips],
+    css: ['site.css', 'fantastic.css'],
+    body: renderToStaticMarkup(<FoundationsPage F={F} n={n} year={year} modified={modified} />),
+  })
+}
+
+export function renderFoundationsComing(F, n, { year }) {
+  return doc({
+    title: `${n.title} (coming) — Foundations of Aisixteen Fantastic | AISixteen`,
+    description: `${n.title}: a planned page of Foundations, the series on how Aisixteen Fantastic works. Not written yet.`,
+    canonical: `${ORIGIN}${n.url}`,
+    ogImage: `${ORIGIN}${n.pillar.og || F.hub.og}`,
+    robots: 'noindex, follow',
+    jsonld: [ORG, crumbs(crumbPath(n))],
+    css: ['site.css', 'fantastic.css'],
+    body: renderToStaticMarkup(<FoundationsComing F={F} n={n} year={year} />),
+  })
+}
+
+// An old URL: a static redirect page (meta refresh, canonical to the new place, noindex).
+export function renderMoved(to, title) {
+  const href = `${ORIGIN}${to}`
+  return `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moved: ${esc(title)} | AISixteen</title>
+<link rel="canonical" href="${href}">
+<meta name="robots" content="noindex, follow">
+<meta http-equiv="refresh" content="0; url=${to}">
+<style>body{margin:0;padding:40px 20px;background:#0b1020;color:#e6e9f2;font:16px/1.6 system-ui,sans-serif}a{color:#55d3ff}</style>
+</head>
+<body>
+<p>This page has moved to <a href="${to}">${esc(title)}</a>.</p>
+</body>
+</html>
+`
+}
+
 // A media folder that shares its name with an old app URL (/eartharound/, /ephemeris_sky/…)
 // gets a tiny page that sends visitors and crawlers to the app page, instead of a 404.
+export function renderRedirect(app) {
+  const to = `${SITE.origin}/${app.slug}/`
+  return `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(app.name)} | AISixteen</title>
+<link rel="canonical" href="${to}">
+<meta name="robots" content="noindex, follow">
+<meta http-equiv="refresh" content="0; url=/${app.slug}/">
+</head>
+<body>
+<p><a href="/${app.slug}/">${esc(app.name)} has moved here.</a></p>
+</body>
+</html>`
+}
+
 // A retired URL (no app page of its own any more): a noindex stub that forwards to `toPath`.
 export function renderForward(name, toPath) {
   return `<!DOCTYPE html>
@@ -336,20 +491,3 @@ export function renderForward(name, toPath) {
 `
 }
 
-export function renderRedirect(app) {
-  const to = `${SITE.origin}/${app.slug}/`
-  return `<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${esc(app.name)} | AISixteen</title>
-<link rel="canonical" href="${to}">
-<meta name="robots" content="noindex, follow">
-<meta http-equiv="refresh" content="0; url=/${app.slug}/">
-</head>
-<body>
-<p><a href="/${app.slug}/">${esc(app.name)} has moved here.</a></p>
-</body>
-</html>`
-}
