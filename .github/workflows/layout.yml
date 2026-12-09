@@ -1,4 +1,4 @@
-# Cross-browser layout tests (Chromium, Firefox, WebKit; desktop and phone) on every PR.
+# Cross-browser layout tests (Chromium, Firefox, WebKit; desktop and phone) on every PR, one job per browser.
 # Builds the site first, so a PR whose build breaks fails here too. Deploys nothing.
 name: Layout tests
 on:
@@ -11,9 +11,20 @@ concurrency:
   cancel-in-progress: true
 jobs:
   layout:
+    # One job per browser project, side by side.
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { project: chromium, browser: chromium }
+          - { project: firefox, browser: firefox }
+          - { project: webkit, browser: webkit }
+          - { project: mobile-chrome, browser: chromium }
+          - { project: mobile-safari, browser: webkit }
+    name: layout (${{ matrix.project }})
     # Pinned: Playwright 1.56.1 cannot install browsers on ubuntu-latest (26.04).
     runs-on: ubuntu-24.04
-    timeout-minutes: 30
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -22,11 +33,11 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run build
-      - run: npx playwright install --with-deps chromium firefox webkit
-      - run: npx playwright test
+      - run: npx playwright install --with-deps ${{ matrix.browser }}
+      - run: npx playwright test --project=${{ matrix.project }}
       - uses: actions/upload-artifact@v4
         if: ${{ !cancelled() }}
         with:
-          name: playwright-report
+          name: playwright-report-${{ matrix.project }}
           path: playwright-report/
           retention-days: 7

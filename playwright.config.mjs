@@ -11,7 +11,10 @@ export default defineConfig({
   fullyParallel: true,
   forbidOnly: !!process.env.CI,
   retries: process.env.CI ? 1 : 0,
-  reporter: process.env.CI ? [['github'], ['html', { open: 'never' }]] : [['list']],
+  // CI: 4 workers (the runner has 4 vCPUs; the default is half), and `list` so a run shows progress
+  // and per-test times as it goes, not only at the end.
+  workers: process.env.CI ? 4 : undefined,
+  reporter: process.env.CI ? [['list'], ['github'], ['html', { open: 'never' }]] : [['list']],
   use: { baseURL: `http://127.0.0.1:${PORT}`, trace: 'retain-on-failure', screenshot: 'only-on-failure' },
   webServer: { command: 'node scripts/serve-docs.mjs', url: `http://127.0.0.1:${PORT}/`, reuseExistingServer: !process.env.CI, env: { PORT: String(PORT) } },
   projects: [
