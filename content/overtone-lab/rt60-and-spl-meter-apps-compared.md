@@ -2,6 +2,7 @@
 title: Which iPhone apps measure RT60, SPL and RTA? Eight acoustics apps compared
 description: RT60, SPL meter and RTA apps for iPhone compared from their own App Store listings: what each measures, where it runs, and one-time purchase or subscription.
 date: 2026-11-29
+updated: 2027-01-01
 answer: For RT60, Studio Six's RT60 app (pink noise through a speaker, ISO 3382 T20/T30), ClapIR (a hand clap) and Overtone Lab (a clap, a sweep or interrupted noise) measure reverberation per their listings. For SPL, NIOSH SLM is the no-cost choice and Decibel X has a watch app. For an RTA, Smaart RTA and AudioTools are the professional names. Overtone Lab puts SPL, RTA, RT60 and loudness in one app bought once.
 ---
 
@@ -11,7 +12,7 @@ Phone acoustics apps fall into three jobs: a sound level meter (SPL), a real-tim
 
 | App | SPL | RTA / spectrum | RT60 | Platforms (listing compatibility) | Apple Watch | How you pay (per its listing) |
 |---|---|---|---|---|---|---|
-| [Overtone Lab: Acoustics & RT60](https://apps.apple.com/us/app/id6787524729) | Yes, A/C/Z, Leq, L10/L50/L90 | Yes, octave and 1/3-octave, FFT, spectrogram | Yes, per octave band, clap or sweep | iPhone, iPad, Mac | Calculators only | One-time purchase, no in-app purchases |
+| [Overtone Lab: Acoustics & RT60](https://apps.apple.com/us/app/id6787524729) | Yes, A/C/Z, Leq, L10/L50/L90 | Yes, octave and 1/3-octave, FFT, spectrogram | Yes, octave and 1/3-octave bands, clap, sweep or file | iPhone, iPad, Mac | Calculators only | One-time purchase, no in-app purchases |
 | [AudioTools](https://apps.apple.com/us/app/audiotools-db-sound-audio/id325307477) (Studio Six Digital) | Yes | Yes, RTA and FFT | Not in the base app (an Impulse Response module is sold separately) | iPhone, iPad, Mac | No | Paid app; optional modules as in-app purchases |
 | [RT60](https://apps.apple.com/us/app/rt60/id298840320) (Studio Six Digital) | No | Per-band levels while measuring | Yes, 63 Hz to 4 kHz, T20 or T30, pink noise through an amplifier and speaker | iPhone, iPad, Mac | No | One-time purchase, no in-app purchases |
 | [SPL Meter](https://apps.apple.com/us/app/spl-meter/id309206756) (Studio Six Digital) | Yes, modelled on an analog meter | No | No | iPhone, iPad, Mac | No | Paid app; "Controls & Ad-Free" in-app purchase |
@@ -31,7 +32,7 @@ Phone acoustics apps fall into three jobs: a sound level meter (SPL), a real-tim
 
 ## Where does Overtone Lab fit?
 
-[Overtone Lab: Acoustics & RT60](/overtone-lab/) has seven live meters on the microphone: an SPL meter with A, C and Z weighting, Leq and L10 / L50 / L90; a spectrum analyzer with octave and 1/3-octave RTA, FFT and spectrogram; an RT60 meter that reads reverberation per octave band from a clap or a sweep and reports EDT, T20 and T30; chromatic and drum tuners; frequency response with THD; and delay and polarity. The Bench shows EBU R128 short-term loudness with true peak. A meter that cannot measure shows no number, and an uncalibrated SPL reading is labelled Uncalibrated. Next to the meters are 26 calculators, from Sabine reverberation and room modes to crossovers and Thiele-Small boxes, so you can predict a room and then measure it. It is bought once and works offline.
+[Overtone Lab: Acoustics & RT60](/overtone-lab/) has seven live meters on the microphone: an SPL meter with A, C and Z weighting, Leq and L10 / L50 / L90; a spectrum analyzer with octave and 1/3-octave RTA, FFT and spectrogram; an RT60 meter that reads reverberation in octave or 1/3-octave bands from a clap, a sweep or an impulse response file and reports EDT, T20 and T30; chromatic and drum tuners; frequency response with THD; and delay and polarity. The Bench shows EBU R128 short-term loudness with true peak. A meter that cannot measure shows no number, and an uncalibrated SPL reading is labelled Uncalibrated. Next to the meters are 26 calculators, from Sabine reverberation and room modes to crossovers and Thiele-Small boxes, so you can predict a room and then measure it. It is bought once and works offline.
 
 ## When is another app the better pick?
 

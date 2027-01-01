@@ -2,6 +2,7 @@
 title: What does Bz mean for the aurora?
 description: Bz is the north–south part of the solar wind's magnetic field. Why southward Bz opens Earth's shield, how speed multiplies it, and the numbers that mean a storm.
 date: 2026-11-28
+updated: 2027-01-01
 answer: Bz is the north–south component of the magnetic field the solar wind carries, measured upstream of Earth. When it points south (negative), it connects with Earth's field and energy flows in; when it points north, little gets through, however fast the wind. Around −5 nT held for an hour drives aurora at high latitudes; −10 nT or lower for several hours, especially in a fast wind, drives storms.
 ---
 
@@ -69,7 +70,7 @@ Pressure sets where Earth's shield stands. The Shue et al. (1998) model puts the
 
 [Earth Around: Space Weather](/earth-around/) shows Bz with its direction ("nT south" or "nT north"), Bt, speed, density, dynamic pressure and the southward electric field from NOAA's real-time solar wind feeds, with three flags: Southward Bz, Fast stream (500 km/s and up) and Geoeffective (southward Bz while the wind is elevated). Its 3D Earth draws the solar wind at the measured speed and density and places the nose of the magnetic shield with the Shue 1998 model, so you can watch the shield move in as the pressure rises; its short guide calls Bz "the door". It needs a connection for live readings and has no account and no tracking.
 
-![Earth Around on iPad, Earth panel at its third size: solar wind 620 km/s, Bz −8.5 nT south, Bt 12.0 nT, dynamic pressure 2.7 nPa, E-field 5.3 mV/m, and the Southward Bz, Fast stream and Geoeffective flags lit](/eartharound/ipad/screenshot_05.webp "More numbers: the solar wind's speed, Bz and Bt, pressure and the southward electric field.")
+![Earth Around on iPad, Earth panel at its third size: solar wind 620 km/s, Bz −8.5 nT south, Bt 12.0 nT, dynamic pressure 2.7 nPa, E-field 5.3 mV/m, and the Southward Bz, Fast stream and Geoeffective flags lit](/eartharound/ipad/guide_solar_wind.webp "More numbers: the solar wind's speed, Bz and Bt, pressure and the southward electric field.")
 
 ## Frequently asked questions
 

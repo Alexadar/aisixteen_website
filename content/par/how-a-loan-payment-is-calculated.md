@@ -7,7 +7,7 @@ answer: A fixed loan payment is PMT = P × i ÷ (1 − (1 + i)^−n), where P is
 
 Every fixed-rate loan, from a car loan to a 30-year mortgage, is priced with one equation. Financial calculators call its five variables N, I/Y, PV, PMT and FV. This guide works the equation by hand so you can check any number a calculator or a lender gives you.
 
-![Par time-value-of-money screen with a running tape of calculations beside it](/par/screenshot-960.webp "Par: the calculation on the left, the tape of every solve on the right.")
+![Par time-value-of-money screen with the payment, its chart and the inputs](/par/screenshot-960.webp "Par: the answer and its chart on the left, the inputs on the right.")
 
 ## What is the loan payment formula?
 
@@ -76,7 +76,7 @@ On 1,000,000 at 6% for a 31-day month, 30/360 accrues 5,000.00, Actual/360 accru
 
 ## Where does Par fit?
 
-[Par: Loan Financial Calculator](/par/) is an offline financial calculator with ten tools: time value of money, amortization, bonds, cash flow, day count, depreciation, percent, rate conversion, real estate and statistics. Each displayed result names the authority its method follows, such as CFPB Regulation Z and Regulation DD, the US Treasury, the IRS or NIST, and a running tape keeps every calculation so you can review it. It uses no network and has no account. It is a calculator, not financial advice, and it does not replace a lender's official disclosures.
+[Par: Loan Financial Calculator](/par/) is an offline financial calculator with ten tools: time value of money, amortization, bonds, cash flow, day count, depreciation, percent, rate conversion, real estate and statistics. Par names the source or the definition behind each answer, such as CFPB Regulation Z and Regulation DD, the US Treasury, the IRS or NIST, and any answer can go onto a tape you can name, save and print. It uses no network and has no account. It is a calculator, not financial advice, and it does not replace a lender's official disclosures.
 
 ## Frequently asked questions
 

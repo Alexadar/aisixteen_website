@@ -7,7 +7,7 @@ answer: Hook the tape on the end of the plate, mark 15-1/4", then every 16" afte
 
 "On center" means the distance from the middle of one framing member to the middle of the next. The whole system exists so that 4 × 8 sheet goods always break on a stud. Once you see that, the odd numbers on a tape measure make sense.
 
-![Storypole tape calculator showing 8 feet 10-1/4 inches on a draggable tape blade](/storypole/screenshot-960.webp "Storypole: the answer lands on a tape you can drag.")
+![Storypole tape calculator showing 7 feet 9-1/2 inches on a draggable tape blade](/storypole/screenshot-960.webp "Storypole: the answer lands on a tape you can drag.")
 
 ## Why 16 inches, and why is the first mark at 15-1/4?
 
@@ -77,7 +77,7 @@ Every layout number in this article depends on the 1-1/2" figure. With full-dime
 
 ## Where does Storypole fit?
 
-[Storypole Feet Inch Calculator](/storypole/) is a job-site calculator for carpenters, framers and remodelers. Its layout tools give on-center marks at 16", 19.2" and 24" with the odd last bay stated, and equal spacing as the full list of marks to pull rather than only a count. It also does feet-inch-fraction tape math in exact fractions, board feet and dressed lumber sizes, roof pitch and rafters, miters and bevels, concrete in cubic yards and wire gauge. It names the standard behind each sourced value and labels 19.2" as derived (96 ÷ 5) rather than sourced. It runs offline on iPhone, iPad, Mac and Apple Watch.
+[Storypole Feet Inch Calculator](/storypole/) is a job-site calculator for carpenters, framers and remodelers. Its layout tools give on-center marks at 12", 16", 19.2" and 24", with the end stud counted and the odd last bay stated, and equal spacing as the full list of marks to pull rather than only a count. It also does feet-inch-fraction tape math in exact fractions, board feet and dressed lumber sizes, roof pitch and rafters, miters and bevels, concrete in cubic yards and wire gauge. It names the standard behind each sourced value and labels 19.2" as derived (96 ÷ 5) rather than sourced. It runs offline on iPhone, iPad, Mac and Apple Watch.
 
 It does not measure: there is no camera and no AR ruler. It does the math on a measurement you already took with a tape.
 

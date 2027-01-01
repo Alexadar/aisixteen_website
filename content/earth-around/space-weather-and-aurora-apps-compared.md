@@ -2,6 +2,7 @@
 title: Which space weather and aurora apps are worth it? Nine apps compared
 description: Space weather and aurora apps for iPhone compared from their own App Store listings: what each shows, Apple Watch, Mac, one-time purchase or subscription.
 date: 2026-11-29
+updated: 2027-01-01
 answer: Aurora apps answer "can I see it from here?"; space-weather apps show the Sun and the geomagnetic field behind it. By their listings, Aurora Forecast., Hello Aurora and Aurora Now focus on local aurora alerts and sightings, SpaceWeatherLive and Solar Activity on solar data, and AuroraWatch UK on UK magnetometers. Earth Around shows both sides with Hp30 and the NOAA scales, on Apple Watch, bought once.
 ---
 
@@ -32,11 +33,11 @@ Every app in this group reads the same public sources: NOAA's Space Weather Pred
 
 ## Where does Earth Around fit?
 
-[Earth Around: Space Weather](/earth-around/) shows space weather as it happens, for the whole Earth. A 3D scene draws the Sun with its flares, sunspot regions and CMEs, and the Earth with the solar wind, its magnetic shield and the aurora ovals sized for the current Kp. A glass panel answers first in plain words: the storm level on the NOAA G, R and S scales and what a flare does to radio. Under it are GFZ's Hp30 every 30 minutes, Kp with NOAA's 3-day forecast, GOES X-ray flux, Bz and Bt, density and pressure, and a timeline that replays the past week. Opt-in alerts cover storm onset, M-class and stronger flares and a high aurora chance. It runs on iPhone, iPad, Mac and Apple Watch, with widgets and complications, and is bought once.
+[Earth Around: Space Weather](/earth-around/) shows space weather as it happens, for the whole Earth and for a place you choose. A 3D scene draws the Sun with its flares, sunspot regions and CMEs, and the Earth with the solar wind, its magnetic shield and the aurora ovals sized for the current Kp. A glass panel answers first in plain words: the storm level on the NOAA G, R and S scales and what a flare does to radio. Under it are GFZ's Hp30 every 30 minutes, Kp with NOAA's 3-day forecast, GOES X-ray flux, Bz and Bt, density and pressure, and a timeline that replays the past week. Opt-in alerts cover storm onset, M-class and stronger flares and a high aurora chance, for your place if you set one. It runs on iPhone, iPad, Mac and Apple Watch, with widgets and complications, and is bought once.
 
 ## When is another app the better pick?
 
-- **You want a score for your own spot tonight:** Earth Around shows the aurora for the whole Earth, not for one place. Aurora Forecast. and Aurora Now give a probability for your location, and Aurora Forecast. adds cloud cover and moon phase.
+- **You want clouds and moonlight in the score:** Earth Around gives NOAA's aurora chance for a city or coordinates you choose, without cloud cover or daylight. Aurora Forecast. and Aurora Now give a probability for your location, and Aurora Forecast. adds cloud cover and moon phase.
 - **You want to hear when people nearby see it:** Hello Aurora and Aurora Forecast. alert you to sightings reported close to you.
 - **You live in the UK:** AuroraWatch UK's alerts come from ground magnetometers across the country, run by scientists at Lancaster University.
 - **You want it at no cost:** My Aurora Forecast & Alerts has no in-app purchases and free push alerts; SpaceWeatherLive is free with ads.

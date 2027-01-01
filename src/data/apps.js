@@ -17,13 +17,13 @@ export const apps = [
     // The App Store promise line, shown first on the app page (#247). Only claims verified in the app's code.
     promise: 'Pay once. No subscription. No account. Works offline.',
     tagline: 'The sky, computed for any moment.',
-    short: 'Natal charts, transits, synastry and returns — computed on your device.',
-    blurb: 'Turn any moment into a precise picture of the solar system. Ephemeris Sky computes real geocentric planetary positions, the aspects between them, and a live chart wheel for any date and time. Save your natal chart and read today’s sky against it, compare two charts with synastry that ranks every contact, score dignities and see the balance of a chart, and get the next solar or lunar return to the minute. Choose your house system — Placidus, Koch, Whole Sign and more — and follow an event timeline of ingresses, lunations and aspects.',
+    short: 'Natal charts, transits, synastry, progressions and returns — computed on your device.',
+    blurb: 'Turn any moment into a precise picture of the solar system. Ephemeris Sky computes real geocentric planetary positions, the aspects between them, and a live chart wheel for any date and time. Enter a birth place from 70,000 towns, each with its own time zone and its historical clock rules, save the natal chart and read today’s sky against it. Compare two charts with synastry that ranks every contact, or put progressions, a return or another chart on the outer ring. Lunar nodes, Part of Fortune, Vertex, Lilith, Chiron and declination are there, with essential dignities and your own orbs. Choose from six house systems — Placidus, Koch, Whole Sign and three more — and follow a timeline of stations, ingresses, lunations and synodic events.',
     features: [
-      'Your natal chart, saved in your own iCloud, with today’s transits',
-      'Synastry — two charts, every contact ranked',
-      'Dignities and balance, scored and ranked, with the shape of the chart',
-      'Solar and lunar returns to the minute, plus an event timeline'
+      'Natal charts from 70,000 towns with their time zones, saved in your own iCloud',
+      'Transits, synastry, composite, progressions, solar and lunar returns',
+      'Lunar nodes, Part of Fortune, Vertex, Lilith, Chiron, declination',
+      'Astrocartography map, Moon calendar with eclipses, event timeline'
     ]
   },
   {
@@ -41,12 +41,12 @@ export const apps = [
     promise: 'Pay once. No subscription. No account. Works offline.',
     tagline: 'Measure the room. Trust the number.',
     short: 'Seven live audio meters and 26 exact calculators for audio engineers, musicians and instrument builders.',
-    blurb: 'Overtone Lab measures and calculates sound. Seven live meters run on the microphone: an SPL meter with A, C and Z weighting, Leq and L10 / L50 / L90; a spectrum analyzer with octave and 1/3-octave RTA, FFT and spectrogram; an RT60 meter that reads reverberation time per octave band from a clap or a sweep; a chromatic tuner and a drum tuner; frequency response with THD; and delay and polarity. The Bench shows level, spectrum, EBU R128 short-term loudness with true peak, and the tuner on one screen. Every reading says how far to trust it, and a meter shows no number when it cannot measure. Alongside them are 26 reference-validated calculators, from Sabine reverberation and room modes to crossovers, SMPTE timecode, string tension and Thiele-Small boxes, also on Apple Watch.',
+    blurb: 'Overtone Lab measures and calculates sound. Seven live meters run on the microphone: an SPL meter with A, C and Z weighting, Leq and L10 / L50 / L90; a spectrum analyzer with octave and 1/3-octave RTA, FFT and spectrogram; an RT60 meter that reads reverberation time in octave or 1/3-octave bands from a clap, a sweep or an impulse response file; a chromatic tuner and a drum tuner; frequency response with THD; and delay and polarity. The Bench shows level, spectrum, EBU R128 short-term loudness with true peak, and the tuner on one screen. Load the correction file of your microphone; every reading says how far to trust it, and a meter shows no number when it cannot measure. Alongside them are 26 reference-validated calculators, from Sabine reverberation and room modes to crossovers, SMPTE timecode, string tension and Thiele-Small boxes, in metric or US units, also on Apple Watch.',
     features: [
-      'SPL meter, 1/3-octave RTA and spectrogram, RT60 per octave band',
+      'SPL meter, 1/3-octave RTA and spectrogram, RT60 from a clap, a sweep or a file',
       'EBU R128 loudness (LUFS) with true peak to ITU-R BS.1770',
       'Chromatic and drum tuners, frequency response with THD',
-      '26 reference-validated calculators · also on Apple Watch'
+      '26 reference-validated calculators, metric or US units · also on Apple Watch'
     ]
   },
   {
@@ -60,13 +60,15 @@ export const apps = [
     appStoreId: '1603883417',
     icon: 'indoxtext/icon.jpg',
     screenshot: 'indoxtext/screenshot.png',
-    tagline: 'Summarize anything, fully on-device.',
-    short: 'Turn long articles and documents into quick, digestible summaries.',
-    blurb: 'Transform lengthy articles, documents, and web pages into quick, digestible summaries — on iPhone, iPad, Mac, and Safari. Powered entirely by your device’s CPU and Neural Engine, Indox Text works offline and keeps your data private. No cloud, no servers, just fast AI summarization at your fingertips.',
+    promise: 'Pay once. No subscription. No account. Works offline.',
+    tagline: 'The most important sentences, word for word.',
+    short: 'Shortens a long English text to its most important sentences, on your device.',
+    blurb: 'Indox Text shortens a long English text to its most important sentences. Every sentence in the summary is word for word from your text: nothing is rewritten and nothing is invented. Paste or type text, open a PDF, Word, RTF or plain text file, or use the Safari extension on the page you are reading. Choose Short, Medium or Long, share the result, and find earlier summaries again in the History. Everything runs on your iPhone, iPad or Mac; your texts, files and web pages are never uploaded.',
     features: [
-      'On-device AI — CPU & Neural Engine',
-      'Works offline, nothing leaves your device',
-      'iPhone, iPad, Mac & a Safari extension'
+      'Short, Medium or Long, every sentence word for word',
+      'PDF, Word (.docx), RTF and plain text files',
+      'Safari extension: the whole article, or only the part you select',
+      'History on your device, which you can turn off or delete'
     ]
   },
   {
@@ -107,13 +109,16 @@ export const apps = [
     appStoreId: '1570841203',
     icon: 'goldencalc/icon.png',
     screenshot: 'goldencalc/screenshot.png',
-    tagline: 'Precise golden-ratio math, instantly.',
-    short: 'For designers, architects, and mathematicians who need exact figures.',
-    blurb: 'Calculate any part of the golden ratio instantly. Perfect for designers, architects, and mathematicians who need precise golden ratio calculations. Enter any value to reactively calculate the lesser, greater, and whole parts with professional precision.',
+    // The App Store promise line, shown first on the app page (#247). Only claims verified in the app's code.
+    promise: 'Pay once. No subscription. No account. Works offline.',
+    tagline: 'Golden ratio math, from any part.',
+    short: 'For designers, architects, woodworkers and developers: your unit, your digits, and a rectangle drawn to scale.',
+    blurb: 'Enter the greater part, the lesser part or the whole, and the other two appear as you type. Type 100 as the whole and read 61.8034 and 38.1966; type 16 as the lesser part and the greater part is 25.8885, the next text size up. Work in px, pt, mm, cm or inches, or with no unit at all. In pixels you also see whole numbers that add up, in inches the nearest sixteenth. Choose 4 to 15 significant digits, tap a value to copy it, and see the golden rectangle with its spiral drawn from your lengths.',
     features: [
-      'Reactively calculates lesser, greater & whole parts',
-      'Professional precision',
-      'Built for designers, architects & mathematicians'
+      'Start from the greater part, the lesser part or the whole',
+      'px, pt, mm, cm or inches, and inch fractions such as 28 1/4',
+      'Whole pixels that add up, and the nearest sixteenth of an inch',
+      '4, 6, 8, 10 or 15 significant digits, every one of them right'
     ]
   },
   {
@@ -126,13 +131,16 @@ export const apps = [
     appStoreId: '1570956847',
     icon: 'goldencalclite/icon.png',
     screenshot: 'goldencalclite/screenshot.png',
-    tagline: 'The golden ratio, simplified.',
-    short: 'A quick, streamlined calculator for everyday design work.',
-    blurb: 'A simple, easy-to-use golden ratio calculator. Perfect for quick calculations when you need the golden ratio for your designs. Just enter any value and instantly see the lesser, greater, and whole parts. Streamlined and accessible for everyone.',
+    // The App Store promise line, shown first on the app page (#247). Only claims verified in the app's code.
+    promise: 'Pay once. No subscription. No account. Works offline.',
+    tagline: 'One length in, two golden parts out.',
+    short: 'Type a length and read its two golden-ratio parts. Tap one to copy it.',
+    blurb: 'Type the whole and get its two golden-ratio parts, 61.8% and 38.2%, as you type: 1080 is 667.48 and 412.52. The unit is yours, and inches can be typed as you read them, 28 1/4 or 28.25. Tap either part to copy it. Behind the numbers the whole becomes a golden rectangle, drawn to scale with its squares, its spiral and a ruler. The formula and the rounding are on the screen, and text that is not a number gets a message, never a wrong answer.',
     features: [
-      'Enter a value, instantly see every part',
-      'Streamlined and accessible',
-      'Quick and lightweight'
+      'Type one length, read its greater and lesser part',
+      'Tap a part to copy it',
+      'Golden rectangle and spiral drawn to scale',
+      'Reads 1.5, 1,5 and inch fractions such as 28 1/4'
     ]
   },
   {
@@ -166,12 +174,13 @@ export const apps = [
     icon: 'froggo/icon.png',
     screenshot: 'froggo/screenshot.png',
     tagline: '8-bit leaping across the rooftops.',
-    short: 'Guide the bravest frog over the tallest skyscrapers.',
-    blurb: 'You and the bravest frog ever will experience a journey like no other. In this 8-bit style game, help choose the frog’s path across the roofs of the tallest skyscrapers. When the fly comes and goes, don’t miss your chance — eat it for a vital boost!',
+    short: 'Pull back, let go and land on the next roof. A free 8-bit arcade game.',
+    blurb: 'Pull back, aim and let go: Freddy the frog leaps from rooftop to rooftop, high above the city. A short pull is a hop, a long pull is a leap. Catch a fly in mid-air and the next jump is half as strong again. After 30 roofs the gaps grow wider and the roofs narrower. Your best score unlocks five costumes: bee, dart frog, ninja, movie star and king. The game is free, without ads; five special looks — pirate, wizard, skeleton, astronaut and robot — can be tried on and bought together. On a Mac, play with the mouse, the trackpad or the arrow keys and Space.',
     features: [
-      'Retro 8-bit style',
-      'Choose the frog’s path across the rooftops',
-      'Catch the fly for a vital boost'
+      'One gesture: pull back, aim, let go',
+      'Catch a fly for a stronger jump; the city gets harder after 30 roofs',
+      'Five costumes to unlock with your best score, five special looks to buy together',
+      'Free, no ads, no account, works offline · keyboard play on Mac'
     ]
   },
   {
@@ -204,14 +213,15 @@ export const apps = [
     appStoreId: '6788179502',
     icon: 'kerfcalc/icon.png',
     screenshot: 'kerfcalc/screenshot.png',
+    promise: 'Pay once. No subscription. No account. Works offline.',
     tagline: 'The field calculator that shows its work.',
-    short: 'Feet-inch-fraction math plus framing, concrete, and materials — offline.',
-    blurb: 'Kerf Calc is the offline construction field calculator that just works — no account, no subscription. Punch feet-inch-fraction dimensions like a tape, then run rafters, stairs to code, concrete, rebar, roofing, drywall and more — each tool shows the exact formula and the code it cites (IRC, ASTM, NIST, ACI).',
+    short: 'Feet-inch-fraction math plus 22 trade calculators, each with its formula and source.',
+    blurb: 'A construction calculator for contractors, carpenters, framers, concrete crews and plumbers on US job sites. Enter dimensions the way you read them off the tape, then run rafters, stairs checked against IRC 2021, IRC 2024 or the IBC, studs and joists, concrete, rebar, roofing, masonry and pipe offsets. Every calculator shows its formula, a worked example and its source. Save results to a cut list, set quantities and check off what is done. In English and Spanish, and all 22 calculators are on Apple Watch too, in a shorter form.',
     features: [
-      'Feet-inch-fraction tape math, down to 1/64',
-      'Framing: rafters, stairs to IRC/IBC code & pitch',
-      'Concrete, rebar, roofing, drywall & materials',
-      'Shows the formula and the code it cites · 100% offline'
+      'Feet-inch-fraction math, read to 1/8, 1/16 or 1/32',
+      'Framing: rafters, studs and joists, stairs checked against the IRC or IBC',
+      'Concrete, rebar, masonry, roofing, drywall, lumber and pipe',
+      'Cut list with quantities · Sunlight mode, black on white'
     ]
   },
   {
@@ -225,14 +235,15 @@ export const apps = [
     appStoreId: '6788926819',
     icon: 'truecourse/icon.png',
     screenshot: 'truecourse/screenshot.png',
+    promise: 'Pay once. No subscription. No account. Works offline.',
     tagline: 'The E6B you can trust on a checkride.',
-    short: 'Wind triangle, true airspeed, density altitude, fuel, and weight & balance.',
-    blurb: 'A modern E6B flight computer for student pilots, GA pilots, and CFIs — the digital whiz wheel you are taught to use for the FAA knowledge exam and every flight after it. Solve the wind triangle, true airspeed and Mach, density and pressure altitude, nav log, fuel, climb and descent, and weight & balance with a live CG envelope. Every number comes from validated, published formulas (FAA-H-8083 handbooks and the ICAO Standard Atmosphere).',
+    short: 'Wind triangle, true airspeed, density altitude, fuel, and weight & balance for your own aircraft.',
+    blurb: 'An E6B flight computer for student pilots, private pilots and flight instructors. Nine tools: wind triangle with true and magnetic heading, true airspeed with compressibility, density and pressure altitude, nav log, fuel with your reserve, climb and descent, weight and balance, conversions and a Zulu clock. Enter your own aircraft from its papers, with loading stations, maximum weights and CG envelope, and takeoff and zero fuel are both checked and drawn on the chart. Each tool shows its formula and where it comes from: the FAA handbooks (FAA-H-8083) and the ICAO Standard Atmosphere.',
     features: [
-      'Wind triangle — heading, groundspeed & crosswind, with a live vector diagram',
+      'Wind triangle — true and magnetic heading, groundspeed, crosswind in gusts',
       'True airspeed, Mach, density, pressure & true altitude',
-      'Nav log, fuel, climb/descent and weight & balance with a CG envelope',
-      'Glass-cockpit readouts with a night mode · validated formulas, works offline'
+      'Weight & balance for your own aircraft, with takeoff and zero fuel on the CG chart',
+      'Nav log, fuel, climb and descent · red night lighting, works offline'
     ]
   },
   {
@@ -250,12 +261,12 @@ export const apps = [
     screenshot: 'eartharound/screenshot.png',
     tagline: 'The Sun and the Earth, live in 3D.',
     short: 'Is there a geomagnetic storm right now, and how far will the aurora reach? The answer in plain words, then every number behind it.',
-    blurb: 'Earth Around shows space weather as it happens. A full-screen 3D scene draws the Sun with its flares at their active regions, sunspots, corona and outgoing clouds of plasma (CMEs), and the Earth with the solar wind at its measured speed and density, the magnetic shield it presses on, the radiation belts and the aurora ovals in both hemispheres, sized for the current Kp. A glass panel answers first, in plain words: the storm level on the NOAA scales, a flare’s class and what it does to radio. Pull it up to its third size for the numbers: GFZ’s Hp30 at 30-minute resolution, planetary Kp with NOAA’s 3-day forecast, GOES X-ray flux, Bz and Bt, density and dynamic pressure. A timeline replays the past week and runs on into the forecast. On iPhone, iPad, Mac and Apple Watch, with widgets and watch complications.',
+    blurb: 'Earth Around shows space weather as it happens. A full-screen 3D scene draws the Sun with its flares at their active regions, sunspots, corona and outgoing clouds of plasma (CMEs), and the Earth with the solar wind at its measured speed and density, the magnetic shield it presses on, the radiation belts and the aurora ovals in both hemispheres, sized for the current Kp. A glass panel answers first, in plain words: the storm level on the NOAA scales, a flare’s class and what it does to radio. Pull it up to its third size for the numbers: GFZ’s Hp30 at 30-minute resolution, planetary Kp with NOAA’s 3-day forecast, GOES X-ray flux, Bz and Bt, density and dynamic pressure. Pick one of 77 cities, type coordinates or tap a place on the globe to see NOAA’s aurora chance there; the app does not ask for your location. A timeline replays the past week and runs on into the forecast. On iPhone, iPad, Mac and Apple Watch, with widgets and watch complications.',
     features: [
       'Storm level now on the NOAA G · R · S scales, in plain words',
       'A live 3D Sun and Earth: flares, CMEs, solar wind, aurora ovals',
-      'Hp30 every 30 minutes, Kp with the 3-day forecast, X-ray flux, Bz',
-      'Replay the past week · widgets, Lock Screen and Apple Watch'
+      'Aurora chance and alert for a place you choose, without your location',
+      'Hp30 every 30 minutes, Kp with the 3-day forecast, X-ray flux, Bz · replay of the past week'
     ]
   },
   {
@@ -271,14 +282,14 @@ export const apps = [
     screenshot: 'marinenav/screenshot.png',
     // The App Store promise line, shown first on the app page (#247). Only claims verified in the app's code.
     promise: 'Pay once. No subscription. No account. Works offline.',
-    tagline: 'Tides, currents and celestial navigation.',
-    short: 'Offline tide and tidal-current predictions, sight reduction, and magnetic declination.',
-    blurb: 'An offline navigation toolkit for sailors and navigators. Predict tide heights and tidal currents — including slack water — work a celestial sight from sextant altitude to a fix, read magnetic declination from the World Magnetic Model, and solve great-circle distance and bearing. Everything is computed on your device from published data, so it keeps working with no signal at sea.',
+    tagline: 'Celestial navigation, tides and currents.',
+    short: 'Sight reduction with a built-in nautical almanac, tide and current predictions, and declination, with no signal.',
+    blurb: 'A celestial navigation, tide and current app for sailors, boaters, anglers and surfers. It works the whole sight form from sextant altitude to the intercept, with a built-in nautical almanac for 2024 to 2036, and gives a fix from two or more lines or a running fix. It predicts 46 tide stations and 101 current stations on US coasts, including slack water, reads magnetic declination from the World Magnetic Model for the date you choose, and solves great circle, rhumb line and passage time. Everything is worked out on your device, with no signal needed.',
     features: [
-      'Tide heights and tidal currents, with slack water',
-      'Celestial sight reduction — sextant altitude to a fix',
-      'Magnetic declination from the World Magnetic Model',
-      'Great-circle distance & bearing · 100% offline'
+      'Sight reduction with a built-in almanac: Sun, Moon, four planets, 57 stars and Polaris',
+      '46 tide stations and 101 current stations, with slack water',
+      'Magnetic declination for any date, true to magnetic and back',
+      'Great circle, rhumb line and passage time · red night mode'
     ]
   },
   {
@@ -291,14 +302,15 @@ export const apps = [
     appStoreId: '6795570043',
     icon: 'par/icon.png',
     screenshot: 'par/screenshot.png',
+    promise: 'Pay once. No subscription. No account. Works offline.',
     tagline: 'The financial calculator that cites its sources.',
     short: 'Ten tools — time value of money, bonds, amortization, cash flow and more.',
-    blurb: 'An offline financial calculator for people who must have one: loan officers, mortgage and commercial real-estate underwriters, treasury and fixed-income desks, and candidates studying where only a financial calculator is permitted. Ten tools cover time value of money, amortization, bonds, cash flow, day count, depreciation, percent, rate conversion, real estate, and statistics — and every displayed number traces to a cited authority.',
+    blurb: 'A loan and financial calculator for loan officers, real estate and finance professionals, accountants and students. Ten tools cover time value of money, amortization, cash flow, bonds, APR, depreciation, dates, percent, statistics and real estate, each with a chart. Add any answer to the tape: a document whose lines you can name, save, reopen, print or export, with lines from the same tool side by side. Par names the source or the definition behind each answer, so a number can be checked rather than taken on trust.',
     features: [
       'Ten tools: TVM, amortization, bonds, cash flow, depreciation & more',
-      'Every result cites its authority — US Treasury, CFPB Reg Z & DD, IRS, NIST',
-      'A running tape of your calculations you can review and save',
-      'One-time purchase · no ads, no subscription, no account, no network'
+      'Names its sources: US Treasury, CFPB Reg Z & DD, IRS, NIST',
+      'A tape you can name, save, print or export, and compare line by line',
+      'Amortization with extra payments, property tax and insurance'
     ]
   },
   {
@@ -312,14 +324,15 @@ export const apps = [
     appStoreId: '6796056413',
     icon: 'storypole/icon.png',
     screenshot: 'storypole/screenshot.png',
-    tagline: 'Layout, lumber and takeoff, on site.',
-    short: 'Tape math, on-center layout, board feet, roof pitch and takeoff — all offline.',
-    blurb: 'A job-site calculator for carpenters, framers and remodelers. Run feet-inch-fraction tape math, lay out equal spacing and on-center marks, size lumber in board feet with nominal-versus-dressed dimensions, work roof pitch and rafters, square up and solve miters and bevels, take off concrete in cubic yards, and check wire gauge. Everything runs on your device — including on your wrist, right at the wall.',
+    promise: 'Pay once. No subscription. No account. Works offline.',
+    tagline: 'Tape math, stairs and layout, on site.',
+    short: 'Feet-inch-fraction math on a blade you can drag, with 17 tools for stairs, layout, takeoff, roofs and lumber.',
+    blurb: 'A feet-inch-fraction calculator for carpenters, framers, woodworkers and serious DIYers. The answer sits on a tape blade you can drag, in exact fractions down to 1/64. Type the total rise of a stair and get risers, treads, total run, stringer length and the marks along the stringer, checked against IRC R311.7. Lay out equal spacing and on-center marks with the end stud counted, cut rafters with ridge and overhang, solve miters for any corner, take off concrete in cubic yards or bags, and look up board feet and dressed lumber sizes. Each tool draws the job from your numbers, and everything runs on your device — including on your wrist, right at the wall.',
     features: [
-      'Tape calculator with feet-inch-fraction math',
-      'Layout: equal spacing, on-center marks and square-up',
-      'Lumber board feet, roof pitch and rafters, miter and bevel',
-      'Concrete takeoff, wire gauge and conversions · also on Apple Watch'
+      'Exact feet-inch-fraction math on a draggable tape blade',
+      'Stairs: risers, treads and stringer marks, checked against IRC R311.7',
+      'Equal spacing and on-center marks, rafters, miters and crown',
+      'Concrete, board feet, wire gauge · seven tools on Apple Watch'
     ]
   },
   {
@@ -337,12 +350,12 @@ export const apps = [
     promise: 'Pay once. No subscription. No account. Works offline.',
     tagline: 'The offline air-side HVAC calculator.',
     short: 'Psychrometrics, duct, fan and pipe in one app — corrected for your site elevation, not sea level.',
-    blurb: 'The air-side calculator for HVAC technicians, designers and contractors. Enter any two of dry bulb, wet bulb, dew point, relative humidity, humidity ratio, enthalpy or specific volume and AirCore solves the rest, putting the point on a real psychrometric chart — type a value and the point moves, drag the point and the values follow. Site elevation sits in the toolbar of every screen and every number is corrected to it, so you are not quietly working at sea level. Imperial and metric switch freely without re-rounding, and the physics lives in independently tested modules checked against published reference data.',
+    blurb: 'The air-side calculator for HVAC technicians, designers and contractors. Enter any two of dry bulb, wet bulb, dew point, relative humidity, humidity ratio, enthalpy or specific volume and AirCore solves the rest, putting the point on a real psychrometric chart — type a value and the point moves, drag the point and the values follow. Site elevation sits in the toolbar of every air-side tool and every air-side number is corrected to it, or type the pressure from your own barometer. Duct sizing shows the next size made, round and rectangular, and checks the duct that is already there. Save readings from any tool under a job and share it as a PDF report. Imperial and metric switch freely without re-rounding, and the physics lives in independently tested modules checked against published reference data.',
     features: [
       'Any two knowns solve the whole air state, plotted on a real chart',
       'Corrected for your site elevation — see what the altitude costs',
-      'Air-side heat in any direction, and air mixing weighted by mass',
-      'Duct from friction, fan laws, and pipe by Darcy or Hazen–Williams'
+      'Duct, flexible duct, fan laws by VFD frequency, and pipe in copper, steel and PEX',
+      'Jobs: save readings with place and notes, share a PDF report'
     ]
   }
 ]
@@ -357,27 +370,27 @@ export const featuredSlug = 'ephemeris-sky'
 //   updated     — the day this app's page last really changed: its sitemap <lastmod>.
 //   related     — the apps shown under "Related apps", most related first.
 const META = {
-  'ephemeris-sky': { storeName: 'Ephemeris Sky: Astrology Chart', title: 'Ephemeris Sky: Astrology Chart – natal chart, transits and synastry calculator', appCategory: 'LifestyleApplication', updated: '2026-11-29', related: ['earth-around', 'marine-nav', 'golden-ratio-calculator'] },
-  'overtone-lab': { storeName: 'Overtone Lab: Acoustics & RT60', title: 'Overtone Lab: Acoustics & RT60 – SPL meter, RTA and RT60 app for iPhone & Mac', appCategory: 'MultimediaApplication', updated: '2026-12-08', related: ['golden-ratio-calculator', 'aircore', 'kerf-calc'] },
-  'indox-text': { storeName: 'Indox Text', title: 'Indox Text – summarize articles and PDFs on-device, offline, on iPhone, iPad & Mac', appCategory: 'UtilitiesApplication', updated: '2026-11-29', related: ['typing-mill', 'par'] },
+  'ephemeris-sky': { storeName: 'Ephemeris Sky: Astrology Chart', title: 'Ephemeris Sky: Astrology Chart – natal chart, transits and synastry calculator', appCategory: 'LifestyleApplication', updated: '2027-01-01', related: ['earth-around', 'marine-nav', 'golden-ratio-calculator'] },
+  'overtone-lab': { storeName: 'Overtone Lab: Acoustics & RT60', title: 'Overtone Lab: Acoustics & RT60 – SPL meter, RTA and RT60 app for iPhone & Mac', appCategory: 'MultimediaApplication', updated: '2027-01-01', related: ['golden-ratio-calculator', 'aircore', 'kerf-calc'] },
+  'indox-text': { storeName: 'Indox Text', title: 'Indox Text – summarize articles and PDFs on-device, offline, on iPhone, iPad & Mac', appCategory: 'UtilitiesApplication', updated: '2027-01-01', related: ['typing-mill', 'par'] },
   'typing-mill': { storeName: 'Typing Mill: Type Tutor', title: 'Typing Mill: Type Tutor – touch typing game for Mac, iPad and iPhone', appCategory: 'EducationalApplication', updated: '2026-11-29', related: ['indox-text', 'skyscraper-frog', 'monstro-shooter'] },
-  'golden-ratio-calculator': { storeName: 'Golden Ratio Tech Calculator', title: 'Golden Ratio Tech Calculator – golden ratio calculator for designers, iPhone, iPad & Mac', appCategory: 'EducationalApplication', updated: '2026-11-29', related: ['golden-ratio-calculator-lite', 'kerf-calc', 'overtone-lab'] },
-  'golden-ratio-calculator-lite': { storeName: 'Golden Ratio Calculator Lite', title: 'Golden Ratio Calculator Lite – quick golden ratio calculator for iPhone, iPad & Mac', appCategory: 'EducationalApplication', updated: '2026-11-29', related: ['golden-ratio-calculator', 'kerf-calc'] },
+  'golden-ratio-calculator': { storeName: 'Golden Ratio Tech Calculator', title: 'Golden Ratio Tech Calculator – golden ratio calculator for designers, iPhone, iPad & Mac', appCategory: 'EducationalApplication', updated: '2027-01-01', related: ['golden-ratio-calculator-lite', 'kerf-calc', 'overtone-lab'] },
+  'golden-ratio-calculator-lite': { storeName: 'Golden Ratio Calculator Lite', title: 'Golden Ratio Calculator Lite – quick golden ratio calculator for iPhone, iPad & Mac', appCategory: 'EducationalApplication', updated: '2027-01-01', related: ['golden-ratio-calculator', 'kerf-calc'] },
   'big-pink-cat': { storeName: 'Big Pink Cat', title: 'Big Pink Cat – interactive choose-your-path space story for iPhone and iPad', appCategory: 'GameApplication', updated: '2026-11-29', related: ['skyscraper-frog', 'monstro-shooter', 'typing-mill'] },
-  'skyscraper-frog': { storeName: 'Skyscraper Frog', title: 'Skyscraper Frog – 8-bit rooftop jumping game for iPhone, iPad and Mac', appCategory: 'GameApplication', updated: '2026-11-29', related: ['monstro-shooter', 'big-pink-cat', 'typing-mill'] },
+  'skyscraper-frog': { storeName: 'Skyscraper Frog', title: 'Skyscraper Frog – 8-bit rooftop jumping game for iPhone, iPad and Mac', appCategory: 'GameApplication', updated: '2027-01-01', related: ['monstro-shooter', 'big-pink-cat', 'typing-mill'] },
   'monstro-shooter': { storeName: 'Monstro Shooter', title: 'Monstro Shooter – top-down alien invasion shooter for iPhone, iPad and Mac', appCategory: 'GameApplication', updated: '2026-11-29', related: ['skyscraper-frog', 'big-pink-cat', 'typing-mill'] },
-  'kerf-calc': { storeName: 'Kerf Construction Calculator', title: 'Kerf Construction Calculator – offline feet-inch-fraction calculator, iPhone, iPad & Mac', appCategory: 'UtilitiesApplication', updated: '2026-11-29', related: ['storypole', 'aircore', 'par'] },
-  'truecourse-e6b': { storeName: 'TrueCourse E6B Flight Computer', title: 'TrueCourse E6B Flight Computer – wind triangle, density altitude and W&B app', appCategory: 'UtilitiesApplication', updated: '2026-11-29', related: ['marine-nav', 'earth-around', 'aircore'] },
-  'earth-around': { storeName: 'Earth Around: Space Weather', title: 'Earth Around: Space Weather – Kp index, aurora oval, solar wind and flares, live', appCategory: 'ReferenceApplication', updated: '2026-11-29', related: ['ephemeris-sky', 'marine-nav', 'truecourse-e6b'] },
-  'marine-nav': { storeName: 'Marine Nav: Tides & Currents', title: 'Marine Nav: Tides & Currents – offline tide and current predictions app', appCategory: 'UtilitiesApplication', updated: '2026-12-08', related: ['truecourse-e6b', 'earth-around', 'ephemeris-sky'] },
-  par: { storeName: 'Par: Loan Financial Calculator', title: 'Par: Loan Financial Calculator – offline TVM, amortization and bond calculator', appCategory: 'FinanceApplication', updated: '2026-11-29', related: ['kerf-calc', 'aircore', 'storypole'] },
-  storypole: { storeName: 'Storypole Feet Inch Calculator', title: 'Storypole Feet Inch Calculator – tape math, stud layout and board feet, offline', appCategory: 'UtilitiesApplication', updated: '2026-11-29', related: ['kerf-calc', 'aircore', 'par'] },
-  aircore: { storeName: 'AirCore: HVAC Calculator', title: 'AirCore: HVAC Calculator – psychrometric chart, duct, fan and pipe sizing, offline', appCategory: 'UtilitiesApplication', updated: '2026-12-08', related: ['kerf-calc', 'storypole', 'overtone-lab'] },
+  'kerf-calc': { storeName: 'Kerf Construction Calculator', title: 'Kerf Construction Calculator – offline feet-inch-fraction calculator, iPhone, iPad & Mac', appCategory: 'UtilitiesApplication', updated: '2027-01-01', related: ['storypole', 'aircore', 'par'] },
+  'truecourse-e6b': { storeName: 'TrueCourse E6B Flight Computer', title: 'TrueCourse E6B Flight Computer – wind triangle, density altitude and W&B app', appCategory: 'UtilitiesApplication', updated: '2027-01-01', related: ['marine-nav', 'earth-around', 'aircore'] },
+  'earth-around': { storeName: 'Earth Around: Space Weather', title: 'Earth Around: Space Weather – Kp index, aurora oval, solar wind and flares, live', appCategory: 'ReferenceApplication', updated: '2027-01-01', related: ['ephemeris-sky', 'marine-nav', 'truecourse-e6b'] },
+  'marine-nav': { storeName: 'Marine Nav: Tides & Currents', title: 'Marine Nav: Tides & Currents – offline tide and current predictions app', appCategory: 'UtilitiesApplication', updated: '2027-01-01', related: ['truecourse-e6b', 'earth-around', 'ephemeris-sky'] },
+  par: { storeName: 'Par: Loan Financial Calculator', title: 'Par: Loan Financial Calculator – offline TVM, amortization and bond calculator', appCategory: 'FinanceApplication', updated: '2027-01-01', related: ['kerf-calc', 'aircore', 'storypole'] },
+  storypole: { storeName: 'Storypole Feet Inch Calculator', title: 'Storypole Feet Inch Calculator – tape math, stud layout and board feet, offline', appCategory: 'UtilitiesApplication', updated: '2027-01-01', related: ['kerf-calc', 'aircore', 'par'] },
+  aircore: { storeName: 'AirCore: HVAC Calculator', title: 'AirCore: HVAC Calculator – psychrometric chart, duct, fan and pipe sizing, offline', appCategory: 'UtilitiesApplication', updated: '2027-01-01', related: ['kerf-calc', 'storypole', 'overtone-lab'] },
 }
 apps.forEach((a) => Object.assign(a, META[a.slug]))
 
 // Buyer questions, shown first in each app page's FAQ. Every answer restates the app's App Store
-// listing (2026-11-29) or its source: no app on the site has a subscription, an in-app purchase or ads.
+// listing (2026-11-29) or its source: no app on the site has a subscription or ads; only Skyscraper Frog has an in-app purchase (1 January 2027).
 const once = (name, also = '') => ({ q: `Is ${name} a one-time purchase?`, a: `Yes. You buy ${name} once on the App Store and keep it: there is no subscription, no in-app purchase and no advertising${also}.` })
 const KERF_VS_STORYPOLE = 'Both are offline feet-inch-fraction calculators for iPhone, iPad, Mac and Apple Watch, and they overlap on tape math, roof pitch, board feet and concrete. Kerf Construction Calculator (Kerf Calc) is the wider field calculator: rafters including hip, valley and jack, stairs checked against IRC/IBC limits, concrete in yards, bags and trucks, rebar, pipe offsets and drainage grade, roofing, drywall and masonry, each showing its formula and the code it cites. Storypole Feet Inch Calculator is built around a tape blade you can drag, with exact-fraction math and layout: the full list of marks for equal spacing and 16", 19.2" or 24" on center, plus dressed lumber sizes and wire gauge. Framing to code and estimating materials: Kerf. Pulling marks and doing tape math at the wall: Storypole.'
 const BUYER = {
@@ -393,27 +406,28 @@ const BUYER = {
   'indox-text': [
     once('Indox Text', '. One purchase covers iPhone, iPad and Mac'),
     { q: 'Does Indox Text upload what I summarize?', a: 'No. Summaries are computed on your device\'s CPU and Neural Engine, so it works offline and the text never goes to a server. There is no account.' },
-    { q: 'What can Indox Text summarize?', a: 'Text you paste or type, a text or PDF file, and, through its Safari extension, the web page you are reading. A scanned PDF is a picture of text and needs text recognition first.' },
+    { q: 'What can Indox Text summarize?', a: 'English text you paste or type, a PDF, Word (.docx), RTF or plain text file, and, through its Safari extension, the web page you are reading or the part of it you select. A scanned PDF is a picture of text and needs text recognition first; the app tells you when a file has no text.' },
   ],
   'typing-mill': [
     once('Typing Mill', '. One purchase covers iPhone, iPad and Mac'),
     { q: 'Does Typing Mill work offline?', a: 'Yes. Every world, Zen and the whole campaign work with no internet connection. Your progress syncs through your own private iCloud whenever a connection is available, and nothing is sent to us.' },
   ],
   'golden-ratio-calculator': [
-    { q: 'Golden Ratio Tech Calculator or Golden Ratio Calculator Lite: which do I need?', a: 'Golden Ratio Tech Calculator solves from any one of the three values (the lesser part, the greater part or the whole), keeps the golden-ratio coefficients ready to copy into your work, and works with the clipboard and Handoff. Golden Ratio Calculator Lite takes a whole and gives its golden parts, and nothing more.', href: '/golden-ratio-calculator-lite/', link: 'Golden Ratio Calculator Lite' },
-    once('Golden Ratio Tech Calculator'),
+    { q: 'Golden Ratio Tech Calculator or Golden Ratio Calculator Lite: which do I need?', a: 'Golden Ratio Tech Calculator solves from any one of the three values (the lesser part, the greater part or the whole), works in px, pt, mm, cm or inches with 4 to 15 significant digits, and keeps the golden-ratio constants ready to copy. Golden Ratio Calculator Lite takes a whole and gives its two golden parts with up to 2 decimals, and nothing more.', href: '/golden-ratio-calculator-lite/', link: 'Golden Ratio Calculator Lite' },
+    once('Golden Ratio Tech Calculator', '. One purchase covers iPhone, iPad and Mac'),
   ],
   'golden-ratio-calculator-lite': [
-    { q: 'Golden Ratio Calculator Lite or Golden Ratio Tech Calculator: which do I need?', a: 'Lite takes a whole and gives its golden parts, the quickest way to split one length. Golden Ratio Tech Calculator also solves from the lesser or the greater part, keeps the coefficients ready to copy, and works with the clipboard and Handoff.', href: '/golden-ratio-calculator/', link: 'Golden Ratio Tech Calculator' },
-    once('Golden Ratio Calculator Lite'),
+    { q: 'Golden Ratio Calculator Lite or Golden Ratio Tech Calculator: which do I need?', a: 'Lite takes a whole and gives its golden parts, the quickest way to split one length. Golden Ratio Tech Calculator also solves from the lesser or the greater part, has units and a choice of digits, and keeps the constants ready to copy.', href: '/golden-ratio-calculator/', link: 'Golden Ratio Tech Calculator' },
+    once('Golden Ratio Calculator Lite', '. One purchase covers iPhone, iPad and Mac'),
   ],
   'big-pink-cat': [
     { q: 'What kind of game is Big Pink Cat?', a: 'An interactive story: you meet the Pink Cat and choose your path through a cosmic adventure, and your choices shape where the story goes.' },
     { q: 'Does Big Pink Cat have in-app purchases or ads?', a: 'No. There are no in-app purchases and no ads, and no account to create. It is on iPhone and iPad.' },
   ],
   'skyscraper-frog': [
-    { q: 'What kind of game is Skyscraper Frog?', a: 'An 8-bit arcade game: you choose the frog\'s path across the roofs of the tallest skyscrapers, and catch the fly when it comes by for a boost.' },
-    once('Skyscraper Frog', '. One purchase covers iPhone, iPad and Mac'),
+    { q: 'What kind of game is Skyscraper Frog?', a: 'An 8-bit arcade game: you pull back, aim and let go, and Freddy the frog leaps to the next roof. Your score is the number of roofs behind you. A fly caught in mid-air makes the next jump stronger, and after 30 roofs the city gets harder.' },
+    { q: 'Is Skyscraper Frog free?', a: 'Yes, on iPhone, iPad and Mac, with no advertising, no subscription and no account. One purchase is optional: five special looks for the frog, sold together. They change only how the frog looks.' },
+    { q: 'Can I play Skyscraper Frog with the keyboard?', a: 'Yes, on a Mac: the arrow keys aim, Space jumps and Esc pauses. The mouse and the trackpad work too.' },
   ],
   'monstro-shooter': [
     { q: 'What kind of game is Monstro Shooter?', a: 'A top-down wave-survival shooter: you control an exosuit across Mars deserts and asteroid fields against waves of bugs, birds, walkers and berserkers.' },
@@ -421,7 +435,7 @@ const BUYER = {
   ],
   'kerf-calc': [
     once('Kerf Calc', '. One purchase covers iPhone, iPad, Mac and Apple Watch'),
-    { q: 'Does Kerf Calc work on Apple Watch and with no signal?', a: 'Yes. The Apple Watch app carries all 20 calculators and runs on its own, with no phone and no signal; you set a dimension with the Digital Crown. On every device the app works fully offline.' },
+    { q: 'Does Kerf Calc work on Apple Watch and with no signal?', a: 'Yes. The Apple Watch app has all 22 calculators in a shorter form and runs on its own, with no phone and no signal; you set the main dimensions with the Digital Crown. On every device the app works fully offline.' },
     { q: 'Kerf Calc or Storypole: which do I need?', a: KERF_VS_STORYPOLE, href: '/storypole/', link: 'Storypole' },
   ],
   'truecourse-e6b': [
@@ -435,7 +449,7 @@ const BUYER = {
   ],
   'marine-nav': [
     once('Marine Nav', '. One purchase covers iPhone, iPad, Mac and Apple Watch'),
-    { q: 'Does Marine Nav cover tide stations outside the US?', a: 'No. Its tides and currents come from NOAA\'s published constants for a set of US stations, major ports from Seattle, San Francisco and San Diego to Boston, New York, Charleston, Miami, Galveston, Anchorage and Honolulu, not every NOAA station. For stations worldwide, an app with a global catalogue is the better pick. Declination, distance and bearing, and sight reduction work anywhere on Earth.', href: '/marine-nav/blog/offline-tide-apps-compared/', link: 'Offline tide apps compared' },
+    { q: 'Does Marine Nav cover tide stations outside the US?', a: 'No. Its tides and currents come from NOAA\'s published constants for 46 tide stations and 101 current stations on US coasts, from Anchorage, Seattle and San Francisco to Boston, New York, Charleston and Galveston, with Honolulu and Puerto Rico, not for every NOAA station. For stations worldwide, an app with a global catalogue is the better pick. Declination, distance and bearing, and sight reduction work anywhere on Earth.', href: '/marine-nav/blog/offline-tide-apps-compared/', link: 'Offline tide apps compared' },
   ],
   par: [
     once('Par', '. One purchase covers iPhone, iPad and Mac, with no "pro" tier'),
@@ -459,47 +473,53 @@ const QA = {
   'ephemeris-sky': [
     { q: 'Which house systems does Ephemeris Sky support?', a: 'Six: Placidus, Koch, Whole Sign, Equal, Campanus and Regiomontanus. The Ascendant, Midheaven, Descendant and IC are computed with all twelve cusps, drawn on the wheel and listed by sign and degree.' },
     { q: 'How accurate are the planetary positions?', a: 'Positions are geocentric and tropical, referred to the equinox of date. They are computed on your device from NASA/JPL’s DE440 ephemeris and agree with NASA/JPL Horizons within 5 arcseconds for every body (checked 1900–2100).' },
+    { q: 'How does Ephemeris Sky handle time zones and old birth dates?', a: 'You pick the birth place from 70,000 towns stored in the app, each with its time zone, and the clock rules of that place and date are applied, births before 1970 and the war years in Germany and France included. For a town that is not in the list you confirm the zone yourself. You can also enter local mean time or your own offset, and a note appears for births under the old calendar.' },
+    { q: 'Which points does it show besides the planets?', a: 'The lunar nodes, Part of Fortune, Vertex, Lilith and Chiron, plus declination, midpoints and essential dignities. Transits and progressions can use your own orbs and choice of planets.' },
     { q: 'What if the birth time is unknown?', a: 'Positions are calculated for noon at the birth place. Houses and angles are left out, with an explanation, and Moon contacts carry the range the missing time leaves open.' },
     { q: 'Does Ephemeris Sky write horoscopes or predictions?', a: 'No. It computes positions, aspects, houses, dignities, returns and cycle dates and shows the numbers. It does not interpret a chart or predict anything.' },
   ],
   'kerf-calc': [
-    { q: 'How precise is the feet-inch-fraction math?', a: 'You enter dimensions as you read them off a tape, for example 8\' 4-1/2", and read the result to the fraction you set, from 1/8 down to 1/64. Area and volume work on the same tape: 10\' × 8\' is 80 sq ft, and × 4" is 26.67 cu ft.' },
-    { q: 'Which calculators are in Kerf Calc?', a: 'Framing (common, hip, valley and jack rafters; stairs with riser, tread and headroom checks; right angle and pitch), concrete (slabs, footings and columns in yards, bags and trucks, with a waste allowance), rebar (ASTM A615 sizes, weights and laps), materials (roofing squares, drywall, paint, block, brick, pavers, board feet, compound miter) and unit conversion.' },
+    { q: 'How precise is the feet-inch-fraction math?', a: 'You enter dimensions as you read them off a tape, for example 8\' 4-1/2", and read the result to the nearest 1/8, 1/16 or 1/32. Area and volume work on the same tape: 10\' × 8\' is 80 sq ft, and × 4" is 26.67 cu ft.' },
+    { q: 'Which calculators are in Kerf Calc?', a: '22. Framing (rafters with hip, valley, jacks and birdsmouth; stairs; studs and joists; right angle), concrete and masonry (concrete, footing, rebar, aggregate, pavers and wall block, mortar and grout), takeoff (area, volume), materials (roofing, drywall, paint, block and brick, miter, lumber), pipe (offset, rolling offset, cut length, grade, pipe weight) and unit conversion.' },
     { q: 'Does Kerf Calc replace the building code or an engineer?', a: 'No. It is a field calculator. Each tool shows its formula and the code or standard it cites, and you still verify against the code adopted where you build.' },
   ],
   'earth-around': [
     { q: 'Where does Earth Around get its data?', a: 'From public feeds: NOAA\'s Space Weather Prediction Center for the G, R and S scales, planetary Kp and its 3-day forecast, the solar wind and its magnetic field (Bz, Bt), GOES X-ray flux and flares, sunspot regions and the aurora model; GFZ Potsdam for the Hp30 index; and NASA\'s DONKI catalogue for coronal mass ejections and their arrival estimates.' },
     { q: 'Is the 3D Sun a photograph?', a: 'No. The Sun and the Earth are drawn by the app. Where a feed drives a part of the picture, it follows the data: flare positions and timing, sunspot regions, CMEs along their way, the solar wind\'s speed and density, the Kp that sizes the aurora ovals. Parts that no feed drives at that moment, such as granulation or the corona\'s streamers, are drawn from a general model and labelled as illustrative, and the scene says which distances and sizes are not to scale.' },
     { q: 'What is Hp30, and how is it different from Kp?', a: 'Kp is the planetary geomagnetic index for 3-hour intervals. Hp30 is a Kp-like index from GFZ with a 30-minute cadence and no ceiling at 9, so a short, sharp disturbance shows up sooner. When Kp still shows a storm but Hp30 has dropped below storm level, Earth Around says the storm is easing.' },
-    { q: 'Does a high aurora chance mean I will see the aurora?', a: 'Not by itself. Earth Around shows the aurora for the whole Earth, not for one place: the chance from NOAA\'s aurora model and the magnetic latitude the aurora may be seen down to. Whether you see it also depends on darkness and cloud where you stand.' },
+    { q: 'Does a high aurora chance mean I will see the aurora?', a: 'Not by itself. Earth Around gives the chance from NOAA\'s aurora model for the place you choose, or the highest chance on the map if you choose none, and the magnetic latitude the aurora may be seen down to. Whether you see it also depends on darkness and cloud where you stand.' },
+    { q: 'Can Earth Around show the aurora chance for my town?', a: 'Yes. Choose one of 77 cities or type coordinates, and the screen and the aurora alert use NOAA\'s chance for that place. You can also turn the globe and tap a place, for now or for an hour of the past week. The app never asks for your location. The figure leaves out clouds and daylight.' },
     { q: 'What do the widgets and the Apple Watch app show?', a: 'Home Screen widgets in small, medium and large show the Sun and the Earth side by side; on medium and large, a tap on the Sun side or the Earth side opens that part of the app. Lock Screen widgets and watch complications show Kp now with the 24-hour peak, the latest flare class, or both side by side. The watch app has pages for the storm level, Hp30, X-ray flux and the solar wind.' },
   ],
   'marine-nav': [
     { q: 'How does Marine Nav predict tides with no signal?', a: 'It carries NOAA\'s published harmonic constants for its stations and runs the harmonic synthesis on the device. Times are shown in the station\'s own time zone, labelled.' },
-    { q: 'What are the limits of the predictions?', a: 'Tides are the astronomical tide only, with no storm surge or wind effect. Currents are along the major axis only. Declination is the core field of the World Magnetic Model 2025. The app is an aid to planning, not a substitute for official tide tables, charts or prudent seamanship.' },
-    { q: 'What has it been checked against?', a: 'Tides and currents against NOAA\'s own published predictions, declination against the official WMM2025 test values, distance and bearing against Vincenty\'s and Karney\'s published geodesic test data, and sight reduction against the worked example in Bowditch.' },
+    { q: 'Do I need a printed almanac for sight reduction?', a: 'No. GHA and declination of the Sun, the Moon, Venus, Mars, Jupiter, Saturn, the 57 navigational stars and Polaris are built in for 2024 to 2036. You can also type the figures from your printed almanac. Sight reduction and the almanac are on iPhone, iPad and Mac, not on the watch.' },
+    { q: 'What are the limits of the predictions?', a: 'Tides are the astronomical tide only, with no storm surge or wind effect. Currents are along the major axis only. At NOAA subordinate stations the curve between the turns is an approximation, and the app says so. Declination is the core field of the World Magnetic Model 2025. The app is an aid to planning, not a substitute for official tide tables, charts or prudent seamanship.' },
+    { q: 'What has it been checked against?', a: 'Tides and currents against NOAA\'s own published predictions, declination against the official WMM2025 test values, distance and bearing against Vincenty\'s and Karney\'s published geodesic test data, the almanac against U.S. Naval Observatory figures, and sight reduction against the worked examples in Bowditch.' },
   ],
   'truecourse-e6b': [
-    { q: 'What does the wind triangle solve?', a: 'Heading, groundspeed, wind-correction angle, and the crosswind and headwind components, with a live vector diagram. It can also derive the wind aloft from a measured track and groundspeed.' },
-    { q: 'Where do the formulas come from?', a: 'From published sources: the FAA-H-8083 handbooks and the ICAO Standard Atmosphere. True airspeed is computed from calibrated airspeed with pressure altitude and temperature.' },
+    { q: 'What does the wind triangle solve?', a: 'Heading, groundspeed, wind-correction angle, and the crosswind and headwind components, with a live vector diagram. With gusts it gives the crosswind for both speeds. It can also derive the wind aloft from your course, heading, airspeed and groundspeed.' },
+    { q: 'Where do the formulas come from?', a: 'From published sources: the FAA-H-8083 handbooks and the ICAO Standard Atmosphere. True airspeed is computed from calibrated airspeed with pressure altitude and temperature, including compressibility.' },
+    { q: 'Can I enter my own aircraft for weight and balance?', a: 'Yes. Enter the empty weight, up to 12 loading stations, the maximum weights and the CG envelope from the aircraft\'s papers. Takeoff and zero fuel are both checked and drawn on the chart, and the aircraft you choose is on your Apple Watch too. An example aircraft is included and named as an example.' },
   ],
   storypole: [
     { q: 'Does Storypole measure with the camera?', a: 'No. There is no camera and no AR ruler. Storypole does the math on a measurement you already took with a real tape.' },
-    { q: 'Which on-center spacings does the layout tool mark?', a: '16", 19.2" and 24", with the odd last bay stated. Equal spacing gives the full list of marks to pull, not just a count.' },
-    { q: 'Where do the reference values come from?', a: 'The Reference tab names the standard behind each sourced value, including NIST PS 20-20 for dressed lumber sizes and NBS Handbook 100 for wire gauge. Values with no published source are labelled as derived: 19.2" on center is 96" ÷ 5.' },
+    { q: 'Which on-center spacings does the layout tool mark?', a: '12", 16", 19.2" and 24", or a spacing you type, at stud edges or centers, with the end stud counted and the odd last bay stated. Equal spacing gives the full list of marks to pull, not just a count.' },
+    { q: 'What does the stair calculator give?', a: 'From the total rise: risers, treads, total run, stringer length and the marks along the stringer. Riser, tread, nosing and flight height are checked against IRC R311.7 (2021). Straight flights only. It is not certified engineering: verify against your locally adopted code.' },
+    { q: 'Where do the reference values come from?', a: 'The Reference tab names the standard behind each sourced value, including NIST PS 20-25 for dressed lumber sizes and NBS Handbook 100 for wire gauge. Values with no published source are labelled as derived: 19.2" on center is 96" ÷ 5.' },
   ],
   aircore: [
     { q: 'Which air properties can AirCore solve from?', a: 'Any two of seven: dry bulb, wet bulb, dew point, relative humidity, humidity ratio, enthalpy and specific volume. The rest of the moist-air state is solved and plotted on a psychrometric chart.' },
-    { q: 'What does AirCore not do?', a: 'It computes air properties and sizes. It has no fitting library and does not do load calculations.' },
+    { q: 'What does AirCore not do?', a: 'It sizes straight duct from friction. It has no fitting library and does not do load calculations, and pipe sizing is for plain water, not glycol.' },
     { q: 'What is the psychrometric math checked against?', a: 'Against CoolProp and IAPWS-95 reference values, which are independent of the relations the app implements, and against published psychrometric-table anchors.' },
   ],
   par: [
     { q: 'Which calculators are in Par?', a: 'Ten: time value of money, amortization, bonds, cash flow, day count, depreciation, percent, rate conversion, real estate and statistics.' },
-    { q: 'What does “cites its sources” mean?', a: 'Each displayed result names the authority its method follows, such as the US Treasury, CFPB Regulation Z and Regulation DD, the IRS or NIST, so a number can be checked rather than taken on trust.' },
+    { q: 'What does “cites its sources” mean?', a: 'Par names the source or the definition behind each answer, such as the US Treasury, CFPB Regulation Z and Regulation DD, the IRS or NIST, so a number can be checked rather than taken on trust.' },
   ],
   'overtone-lab': [
-    { q: 'Which meters does Overtone Lab have?', a: 'Seven, all on the microphone: SPL Meter (A, C and Z weighting, Leq, L10 / L50 / L90), Spectrum Analyzer (octave and 1/3-octave RTA, FFT, spectrogram), RT60 Meter (clap or sweep, per octave band), Chromatic Tuner (strobe and needle, to 0.1 cent), Drum Tuner (pitch, overtones, lug evenness), Frequency Response with THD, and Delay & Polarity.' },
-    { q: 'How accurate is the SPL meter on a phone?', a: 'Until you calibrate an input against a reference, levels are relative to digital full scale and the meter labels them Uncalibrated. A phone or laptop microphone is not a Class 1 sound level meter; calibrate for absolute dB SPL and cross-check critical work against a measurement system.' },
+    { q: 'Which meters does Overtone Lab have?', a: 'Seven, all on the microphone: SPL Meter (A, C and Z weighting, Leq, L10 / L50 / L90), Spectrum Analyzer (octave and 1/3-octave RTA, FFT, spectrogram), RT60 Meter (clap, sweep or an impulse response file, in octave and 1/3-octave bands), Chromatic Tuner (strobe and needle, to 0.1 cent), Drum Tuner (pitch, overtones, lug evenness), Frequency Response with THD, and Delay & Polarity.' },
+    { q: 'How accurate is the SPL meter on a phone?', a: 'Until you calibrate an input against a reference, levels are relative to digital full scale and the meter labels them Uncalibrated. A phone or laptop microphone is not a Class 1 sound level meter; calibrate for absolute dB SPL and cross-check critical work against a measurement system. The SPL Meter, the Spectrum Analyzer and Frequency Response can also load the correction file of your microphone.' },
     { q: 'How does it measure loudness?', a: 'The Bench loudness tile reads EBU R128 short-term loudness (a 3 s window, K-weighted to ITU-R BS.1770) and true peak by 4x oversampling as BS.1770 Annex 2 specifies. The Benchmark calculator gives integrated loudness and common targets, EBU R128 −23 LUFS among them.' },
     { q: 'What runs on Apple Watch?', a: 'All 26 calculators. The live meters run on iPhone, iPad and Mac, where there is a microphone input to measure.' },
   ],
@@ -512,6 +532,8 @@ const QA = {
   ],
   'golden-ratio-calculator': [
     { q: 'How are the three values related?', a: 'The whole is the greater part plus the lesser part. The greater part is the whole × 0.618, the lesser part is the whole × 0.382, and the whole is the greater part × 1.618. Enter any one and the other two follow.' },
+    { q: 'Which units can I use?', a: 'Pixels, points, millimeters, centimeters, inches, or none. In pixels the app also shows whole numbers that add up: 1440 is 890 + 550. In inches it also shows the nearest sixteenth: 35 is 21 5/8 and 13 3/8. A copied length carries its unit, and pasting it while you work in another unit converts it.' },
+    { q: 'How precise are the results?', a: 'You choose 4, 6, 8, 10 or 15 significant digits, and every digit shown is right.' },
   ],
 }
 apps.forEach((a) => { a.qa = QA[a.slug] || [] })

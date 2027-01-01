@@ -2,7 +2,7 @@
 title: How do you calculate RT60 and room modes for a small room?
 description: The Sabine equation for reverberation time, axial room-mode frequencies and the Schroeder frequency, worked for one 5 × 4 × 2.7 m room, with the limits of each.
 date: 2026-11-24
-updated: 2026-11-29
+updated: 2027-01-01
 answer: RT60 by the Sabine equation is 0.161 × V ÷ A, with V the room volume in m³ and A the total absorption in m² sabins. Axial room modes fall at n × c ÷ (2 × L) for each dimension L. A 5 × 4 × 2.7 m room has first modes near 34, 43 and 64 Hz.
 ---
 
@@ -98,7 +98,7 @@ ISO 3382-2 also grades a measurement by how many source and microphone positions
 
 ## Where does Overtone Lab fit?
 
-[Overtone Lab: Acoustics & RT60](/overtone-lab/) does both halves. Its RT60 Meter measures reverberation per octave band from a clap, a sweep or interrupted noise. It reports EDT, T20, T30 and the decay margin, and grades the measurement against ISO 3382-2 by the number of positions you have measured. The Sabine and Room Modes calculators predict the same room from its dimensions and materials, so you can compare the two.
+[Overtone Lab: Acoustics & RT60](/overtone-lab/) does both halves. Its RT60 Meter measures reverberation in octave or 1/3-octave bands from a clap, a sweep or interrupted noise, or from an impulse response file (WAV or text). It reports EDT, T20, T30 and the decay margin, and grades the measurement against ISO 3382-2 by the number of positions you have measured. The Sabine and Room Modes calculators predict the same room from its dimensions and materials, so you can compare the two.
 
 The app runs offline on iPhone, iPad and Mac, with the calculators also on Apple Watch. A calculated RT60 is an estimate. A measurement through a phone microphone is a good check, but it is not a substitute for a calibrated measurement system on critical work.
 

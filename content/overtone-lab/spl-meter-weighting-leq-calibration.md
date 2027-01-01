@@ -2,7 +2,7 @@
 title: How do you read an SPL meter, from A-weighting to Leq and L90?
 description: What dB SPL, A, C and Z weighting, Fast and Slow, Leq and L10 / L50 / L90 mean, worked with numbers, and how to calibrate a phone microphone.
 date: 2026-11-28
-updated: 2026-11-29
+updated: 2027-01-01
 answer: dB SPL is sound pressure relative to 20 µPa. A-weighting discounts low frequencies the way the ear does at moderate levels, C-weighting barely does, Z is flat. Leq is the energy average over a period, so 10 minutes at 70 dB and 10 at 80 dB give 77.4 dB, not 75. L90 is the level exceeded 90% of the time, the usual measure of background noise.
 ---
 
@@ -69,7 +69,7 @@ Statistical levels describe how often a level is exceeded during the measurement
 
 The gap between L10 and L90 shows how much a noise varies. A steady fan has L10 close to L90; a street has them far apart.
 
-![Overtone Lab's SPL Meter on iPhone: 69.0 dBA Fast, with a level-over-time trace and its Leq, L10, L50 and L90 markers](/overtonelab/ios/screenshot_01.webp "The SPL Meter: A-weighted level, Fast, with Leq and the L-statistics on the trace")
+![Overtone Lab's SPL Meter on iPhone: 68.8 dBA Fast, with a level-over-time trace and its Leq, L10, L50 and L90 markers](/overtonelab/ios/screenshot_01.webp "The SPL Meter: A-weighted level, Fast, with Leq and the L-statistics on the trace")
 
 ## How do you calibrate a phone microphone?
 
@@ -83,7 +83,7 @@ Calibrate each input separately: the built-in microphone, a headset and a USB me
 
 ## Where does Overtone Lab fit?
 
-[Overtone Lab: Acoustics & RT60](/overtone-lab/)'s SPL Meter measures A, C or Z weighted level, Fast or Slow, with Leq and L10 / L50 / L90 from a 0.1 dB histogram. Calibration is stored per input and shared with the Spectrum Analyzer. Until an input is calibrated the meter labels its level **Uncalibrated**, because it is still relative to full scale. When a reading cannot be trusted, for example while the input is clipping, it shows no number rather than a wrong one.
+[Overtone Lab: Acoustics & RT60](/overtone-lab/)'s SPL Meter measures A, C or Z weighted level, Fast or Slow, with Leq and L10 / L50 / L90 from a 0.1 dB histogram. Calibration is stored per input and shared with the Spectrum Analyzer, and both can load the correction file of your microphone. Until an input is calibrated the meter labels its level **Uncalibrated**, because it is still relative to full scale. When a reading cannot be trusted, for example while the input is clipping, it shows no number rather than a wrong one.
 
 The app also has an SPL calculator for the inverse-square law and for summing sources. It runs offline on iPhone, iPad and Mac.
 

@@ -7,7 +7,7 @@ answer: Pressure altitude is field elevation plus 1,000 ft for each inch the alt
 
 These are the calculations an E6B flight computer exists for, and the ones a knowledge test expects you to understand. Working each once by hand shows what the computer is doing and gives you a way to catch a mis-keyed entry.
 
-![TrueCourse E6B wind triangle solving a heading of 104 degrees with a vector diagram](/truecourse/screenshot-960.webp "TrueCourse E6B: the wind triangle with its vector diagram.")
+![TrueCourse E6B wind triangle solving a true heading of 083 degrees on the wind dial](/truecourse/screenshot-960.webp "TrueCourse E6B: the wind triangle on a dial, with groundspeed and wind correction.")
 
 ## How do you find pressure altitude?
 

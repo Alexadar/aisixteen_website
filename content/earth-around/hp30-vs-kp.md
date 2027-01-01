@@ -2,6 +2,7 @@
 title: Hp30 vs Kp — how do you read the 30-minute index next to Kp?
 description: Kp sums up three hours; Hp30 the last thirty minutes, with no ceiling at 9. How they are built, why they disagree during a storm, and what each disagreement means.
 date: 2026-11-28
+updated: 2027-01-01
 answer: Both come from the same observatories and use the same 0 to 9 scale in thirds. Kp rates the largest disturbance in a 3-hour block, so one sharp burst holds the whole block high. Hp30 rates each half hour and is open-ended above 9. Hp30 above Kp means activity is building now; Hp30 below a storm-level Kp means the burst is over and the storm is easing.
 ---
 
@@ -37,7 +38,7 @@ That gives three patterns worth recognising.
 
 On a quiet day the two tell the same story, a few tenths apart.
 
-![Earth Around on iPhone, panel at its third size: Kp 5.3, G1 Minor, Hp30 at 4.7 and the sentence that the storm is easing, above the solar wind readings and the Hp30 chart](/eartharound/ios/screenshot_05.webp "Kp says the last three hours reached a G1 storm; Hp30 says the field has already dropped below it.")
+![Earth Around on iPhone, panel at its third size: Kp 5.3, G1 Minor, Hp30 at 4.7 and the sentence that the storm is easing, above the solar wind readings and the Hp30 chart](/eartharound/ios/guide_hp30.webp "Kp says the last three hours reached a G1 storm; Hp30 says the field has already dropped below it.")
 
 ## How are the values written?
 
