@@ -4652,19 +4652,22 @@ Privacy: On-device, no account, works offline.
 URL: https://aisixteen.com/skyscraper-frog/ · App Store: https://apps.apple.com/app/id1563057204
 Category: Games · Platforms: iPhone, iPad & Mac
 
-8-bit leaping across the rooftops. Guide the bravest frog over the tallest skyscrapers.
+8-bit leaping across the rooftops. Pull back, let go and land on the next roof. A free 8-bit arcade game.
 
-You and the bravest frog ever will experience a journey like no other. In this 8-bit style game, help choose the frog’s path across the roofs of the tallest skyscrapers. When the fly comes and goes, don’t miss your chance — eat it for a vital boost!
+Pull back, aim and let go: Freddy the frog leaps from rooftop to rooftop, high above the city. A short pull is a hop, a long pull is a leap. Catch a fly in mid-air and the next jump is half as strong again. After 30 roofs the gaps grow wider and the roofs narrower. Your best score unlocks five costumes: bee, dart frog, ninja, movie star and king. The game is free, without ads; five special looks — pirate, wizard, skeleton, astronaut and robot — can be tried on and bought together. On a Mac, play with the mouse, the trackpad or the arrow keys and Space.
 
-- Retro 8-bit style
-- Choose the frog’s path across the rooftops
-- Catch the fly for a vital boost
+- One gesture: pull back, aim, let go
+- Catch a fly for a stronger jump; the city gets harder after 30 roofs
+- Five costumes to unlock with your best score, five special looks to buy together
+- Free, no ads, no account, works offline · keyboard play on Mac
 
 Privacy: On-device, no account, works offline.
 
-**What kind of game is Skyscraper Frog?** An 8-bit arcade game: you choose the frog's path across the roofs of the tallest skyscrapers, and catch the fly when it comes by for a boost.
+**What kind of game is Skyscraper Frog?** An 8-bit arcade game: you pull back, aim and let go, and Freddy the frog leaps to the next roof. Your score is the number of roofs behind you. A fly caught in mid-air makes the next jump stronger, and after 30 roofs the city gets harder.
 
-**Is Skyscraper Frog a one-time purchase?** Yes. You buy Skyscraper Frog once on the App Store and keep it: there is no subscription, no in-app purchase and no advertising. One purchase covers iPhone, iPad and Mac.
+**Is Skyscraper Frog free?** Yes, on iPhone, iPad and Mac, with no advertising, no subscription and no account. One purchase is optional: five special looks for the frog, sold together. They change only how the frog looks. Whoever had the game while it was paid has them already.
+
+**Can I play Skyscraper Frog with the keyboard?** Yes, on a Mac: the arrow keys aim, Space jumps and Esc pauses. The mouse and the trackpad work too.
 
 ### Monstro Shooter
 

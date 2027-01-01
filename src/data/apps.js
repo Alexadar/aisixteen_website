@@ -174,12 +174,13 @@ export const apps = [
     icon: 'froggo/icon.png',
     screenshot: 'froggo/screenshot.png',
     tagline: '8-bit leaping across the rooftops.',
-    short: 'Guide the bravest frog over the tallest skyscrapers.',
-    blurb: 'You and the bravest frog ever will experience a journey like no other. In this 8-bit style game, help choose the frog’s path across the roofs of the tallest skyscrapers. When the fly comes and goes, don’t miss your chance — eat it for a vital boost!',
+    short: 'Pull back, let go and land on the next roof. A free 8-bit arcade game.',
+    blurb: 'Pull back, aim and let go: Freddy the frog leaps from rooftop to rooftop, high above the city. A short pull is a hop, a long pull is a leap. Catch a fly in mid-air and the next jump is half as strong again. After 30 roofs the gaps grow wider and the roofs narrower. Your best score unlocks five costumes: bee, dart frog, ninja, movie star and king. The game is free, without ads; five special looks — pirate, wizard, skeleton, astronaut and robot — can be tried on and bought together. On a Mac, play with the mouse, the trackpad or the arrow keys and Space.',
     features: [
-      'Retro 8-bit style',
-      'Choose the frog’s path across the rooftops',
-      'Catch the fly for a vital boost'
+      'One gesture: pull back, aim, let go',
+      'Catch a fly for a stronger jump; the city gets harder after 30 roofs',
+      'Five costumes to unlock with your best score, five special looks to buy together',
+      'Free, no ads, no account, works offline · keyboard play on Mac'
     ]
   },
   {
@@ -376,7 +377,7 @@ const META = {
   'golden-ratio-calculator': { storeName: 'Golden Ratio Tech Calculator', title: 'Golden Ratio Tech Calculator – golden ratio calculator for designers, iPhone, iPad & Mac', appCategory: 'EducationalApplication', updated: '2027-01-01', related: ['golden-ratio-calculator-lite', 'kerf-calc', 'overtone-lab'] },
   'golden-ratio-calculator-lite': { storeName: 'Golden Ratio Calculator Lite', title: 'Golden Ratio Calculator Lite – quick golden ratio calculator for iPhone, iPad & Mac', appCategory: 'EducationalApplication', updated: '2027-01-01', related: ['golden-ratio-calculator', 'kerf-calc'] },
   'big-pink-cat': { storeName: 'Big Pink Cat', title: 'Big Pink Cat – interactive choose-your-path space story for iPhone and iPad', appCategory: 'GameApplication', updated: '2026-11-29', related: ['skyscraper-frog', 'monstro-shooter', 'typing-mill'] },
-  'skyscraper-frog': { storeName: 'Skyscraper Frog', title: 'Skyscraper Frog – 8-bit rooftop jumping game for iPhone, iPad and Mac', appCategory: 'GameApplication', updated: '2026-11-29', related: ['monstro-shooter', 'big-pink-cat', 'typing-mill'] },
+  'skyscraper-frog': { storeName: 'Skyscraper Frog', title: 'Skyscraper Frog – 8-bit rooftop jumping game for iPhone, iPad and Mac', appCategory: 'GameApplication', updated: '2027-01-01', related: ['monstro-shooter', 'big-pink-cat', 'typing-mill'] },
   'monstro-shooter': { storeName: 'Monstro Shooter', title: 'Monstro Shooter – top-down alien invasion shooter for iPhone, iPad and Mac', appCategory: 'GameApplication', updated: '2026-11-29', related: ['skyscraper-frog', 'big-pink-cat', 'typing-mill'] },
   'kerf-calc': { storeName: 'Kerf Construction Calculator', title: 'Kerf Construction Calculator – offline feet-inch-fraction calculator, iPhone, iPad & Mac', appCategory: 'UtilitiesApplication', updated: '2027-01-01', related: ['storypole', 'aircore', 'par'] },
   'truecourse-e6b': { storeName: 'TrueCourse E6B Flight Computer', title: 'TrueCourse E6B Flight Computer – wind triangle, density altitude and W&B app', appCategory: 'UtilitiesApplication', updated: '2027-01-01', related: ['marine-nav', 'earth-around', 'aircore'] },
@@ -389,7 +390,7 @@ const META = {
 apps.forEach((a) => Object.assign(a, META[a.slug]))
 
 // Buyer questions, shown first in each app page's FAQ. Every answer restates the app's App Store
-// listing (2026-11-29) or its source: no app on the site has a subscription, an in-app purchase or ads.
+// listing (2026-11-29) or its source: no app on the site has a subscription or ads; only Skyscraper Frog 1.18 has an in-app purchase (1 January 2027).
 const once = (name, also = '') => ({ q: `Is ${name} a one-time purchase?`, a: `Yes. You buy ${name} once on the App Store and keep it: there is no subscription, no in-app purchase and no advertising${also}.` })
 const KERF_VS_STORYPOLE = 'Both are offline feet-inch-fraction calculators for iPhone, iPad, Mac and Apple Watch, and they overlap on tape math, roof pitch, board feet and concrete. Kerf Construction Calculator (Kerf Calc) is the wider field calculator: rafters including hip, valley and jack, stairs checked against IRC/IBC limits, concrete in yards, bags and trucks, rebar, pipe offsets and drainage grade, roofing, drywall and masonry, each showing its formula and the code it cites. Storypole Feet Inch Calculator is built around a tape blade you can drag, with exact-fraction math and layout: the full list of marks for equal spacing and 16", 19.2" or 24" on center, plus dressed lumber sizes and wire gauge. Framing to code and estimating materials: Kerf. Pulling marks and doing tape math at the wall: Storypole.'
 const BUYER = {
@@ -424,8 +425,9 @@ const BUYER = {
     { q: 'Does Big Pink Cat have in-app purchases or ads?', a: 'No. There are no in-app purchases and no ads, and no account to create. It is on iPhone and iPad.' },
   ],
   'skyscraper-frog': [
-    { q: 'What kind of game is Skyscraper Frog?', a: 'An 8-bit arcade game: you choose the frog\'s path across the roofs of the tallest skyscrapers, and catch the fly when it comes by for a boost.' },
-    once('Skyscraper Frog', '. One purchase covers iPhone, iPad and Mac'),
+    { q: 'What kind of game is Skyscraper Frog?', a: 'An 8-bit arcade game: you pull back, aim and let go, and Freddy the frog leaps to the next roof. Your score is the number of roofs behind you. A fly caught in mid-air makes the next jump stronger, and after 30 roofs the city gets harder.' },
+    { q: 'Is Skyscraper Frog free?', a: 'Yes, on iPhone, iPad and Mac, with no advertising, no subscription and no account. One purchase is optional: five special looks for the frog, sold together. They change only how the frog looks. Whoever had the game while it was paid has them already.' },
+    { q: 'Can I play Skyscraper Frog with the keyboard?', a: 'Yes, on a Mac: the arrow keys aim, Space jumps and Esc pauses. The mouse and the trackpad work too.' },
   ],
   'monstro-shooter': [
     { q: 'What kind of game is Monstro Shooter?', a: 'A top-down wave-survival shooter: you control an exosuit across Mars deserts and asteroid fields against waves of bugs, birds, walkers and berserkers.' },
