@@ -4674,19 +4674,31 @@ Privacy: On-device, no account, works offline.
 URL: https://aisixteen.com/monstro-shooter/ · App Store: https://apps.apple.com/app/id6752858611
 Category: Games · Platforms: iPhone, iPad & Mac
 
-Survive the alien invasion. An intense top-down shooter across Mars deserts and asteroid fields.
+Clear Mars, one map at a time. A top-down arcade shooter on Mars: 57 maps, 16 kinds of monsters, seven weapons. Free.
 
-Survive the alien invasion in this intense top-down shooter. Battle waves of deadly creatures across Mars deserts and asteroid fields. Control your exosuit, unleash firepower, and fight to stay alive against bugs, birds, walkers, and berserkers.
+Drop onto Mars and clear 57 maps of alien monsters: bugs, walkers and flyers. Earn credits, level up and buy better weapons and armor in the market. Play with touch, a keyboard and mouse, or a game controller.
 
-- Top-down wave survival
-- Mars deserts & asteroid fields
-- Battle bugs, birds, walkers & berserkers
+- 57 maps at five drop points on Mars
+- 16 kinds of monsters: bugs, walkers and flyers
+- Seven weapons, six suits of armor, eight boosters and six masks
+- Touch, keyboard and mouse, or a game controller
+- 39 achievements that pay crystals and boosters
+- Game Center friends in the lobby, progress in your own iCloud
+- 18 languages
 
-Privacy: On-device, no account, works offline.
+Privacy: Free, no ads, rounds need no connection.
 
-**What kind of game is Monstro Shooter?** A top-down wave-survival shooter: you control an exosuit across Mars deserts and asteroid fields against waves of bugs, birds, walkers and berserkers.
+**What kind of game is Monstro Shooter?** A top-down arcade shooter. You land on one of 57 maps at five drop points on Mars, fight until the timer runs out, and clear the monsters that are left. A cleared map pays credits and experience and opens the next one.
 
-**Does Monstro Shooter have in-app purchases or ads?** No. There are no in-app purchases and no ads, and no account to create.
+**Does Monstro Shooter have in-app purchases or ads?** There is one in-app purchase, a pack of 10 crystals. Crystals also come from achievements. They pay for masks, two of the boosters, credits, a landing without waiting for energy, and one revive per round. There are no ads and no subscription.
+
+**Does it work without an internet connection?** Rounds run on your device and need no connection. Friends, iCloud sync and the purchase need one.
+
+**Which controls can I use?** Touch on iPhone and iPad, a keyboard and mouse on Mac, or a game controller. The keys and buttons can be changed.
+
+**What do other players see of me?** If you are signed in to Game Center, the game publishes a player card under your Game Center player ID so that your friends can see it: level, experience, progress, gear, energy, crystals and credits. The card is public. Without Game Center no card is made.
+
+**How do I get help?** Use Report a problem in the game, or the e-mail button on this page.
 
 ### Kerf Construction Calculator (Kerf Calc)
 

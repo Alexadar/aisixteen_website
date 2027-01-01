@@ -185,7 +185,8 @@ const FantasticStage = ({ f }) => (
 )
 
 export const Home = ({ apps, featured, fantastic: f, posts, year }) => {
-  const liveApps = apps.filter((a) => a.live).map((a) => a.name)
+  const cardApps = apps.filter((a) => a.playerCard).map((a) => a.name)   // a public player card: see the privacy section
+  const onlineApps = apps.filter((a) => a.live || a.playerCard).map((a) => a.name)
   const withPosts = apps.filter((a) => a.posts.length)
   return (
     <div className="page">
@@ -243,7 +244,7 @@ export const Home = ({ apps, featured, fantastic: f, posts, year }) => {
             <div className="sec-head" style={{ marginBottom: 0 }}>
               <p className="kicker">Catalog</p>
               <h2 className="h2" id="apps-title">All apps</h2>
-              <p className="lead">Every one collects nothing{liveApps.length ? `, and all but ${liveApps.join(' and ')} run fully offline` : ' and runs offline'}.</p>
+              <p className="lead">{cardApps.length ? `All but ${cardApps.join(' and ')} collect nothing` : 'Every one collects nothing'}{onlineApps.length ? `, and all but ${onlineApps.join(' and ')} run fully offline` : ' and runs offline'}.</p>
             </div>
             <div className="filters" role="group" aria-label="Filter apps by category">
               {FILTERS.map((x) => (
@@ -279,7 +280,8 @@ export const Home = ({ apps, featured, fantastic: f, posts, year }) => {
             <div className="privacy__icon"><ShieldIcon stroke="currentColor" /></div>
             <div>
               <h2 className="h2" id="privacy-title">Privacy by default</h2>
-              <p>Our apps do not collect, store, or transmit any personal data: no identifiers, no usage analytics, no device information. Nothing about you is sent to us. Apps that sync, such as your saved charts or game progress, do it through your own private iCloud, which only your Apple Account can read. There's no account to create and nothing to opt out of, because there was never anything to collect.</p>
+              <p>With one exception, described below, our apps do not collect, store, or transmit any personal data: no identifiers, no usage analytics, no device information. Nothing about you is sent to us. Apps that sync, such as your saved charts or game progress, do it through your own private iCloud, which only your Apple Account can read. There's no account to create.</p>
+              <p>The exception is Monstro Shooter: if you are signed in to Game Center, the game stores a player card in Apple's iCloud so that your friends can see it. It holds your Game Center player ID and your level, experience, progress, gear, energy, crystals and credits. The card is public: it is not limited to your friends, and we can read it too. We use it for nothing else, and no other app of ours does this. If you sign out of Game Center, the game stops updating it. To have it deleted, write to us.</p>
               <p>This website is different: it counts visits with Google Analytics, and only if you accept on the cookie banner. Until then no analytics cookies are set. You can change your choice any time with Cookie settings at the bottom of every page.</p>
             </div>
           </div>
