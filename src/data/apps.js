@@ -60,13 +60,15 @@ export const apps = [
     appStoreId: '1603883417',
     icon: 'indoxtext/icon.jpg',
     screenshot: 'indoxtext/screenshot.png',
-    tagline: 'Summarize anything, fully on-device.',
-    short: 'Turn long articles and documents into quick, digestible summaries.',
-    blurb: 'Transform lengthy articles, documents, and web pages into quick, digestible summaries — on iPhone, iPad, Mac, and Safari. Powered entirely by your device’s CPU and Neural Engine, Indox Text works offline and keeps your data private. No cloud, no servers, just fast AI summarization at your fingertips.',
+    promise: 'Pay once. No subscription. No account. Works offline.',
+    tagline: 'The most important sentences, word for word.',
+    short: 'Shortens a long English text to its most important sentences, on your device.',
+    blurb: 'Indox Text shortens a long English text to its most important sentences. Every sentence in the summary is word for word from your text: nothing is rewritten and nothing is invented. Paste or type text, open a PDF, Word, RTF or plain text file, or use the Safari extension on the page you are reading. Choose Short, Medium or Long, share the result, and find earlier summaries again in the History. Everything runs on your iPhone, iPad or Mac; your texts, files and web pages are never uploaded.',
     features: [
-      'On-device AI — CPU & Neural Engine',
-      'Works offline, nothing leaves your device',
-      'iPhone, iPad, Mac & a Safari extension'
+      'Short, Medium or Long, every sentence word for word',
+      'PDF, Word (.docx), RTF and plain text files',
+      'Safari extension: the whole article, or only the part you select',
+      'History on your device, which you can turn off or delete'
     ]
   },
   {
@@ -318,14 +320,15 @@ export const apps = [
     appStoreId: '6796056413',
     icon: 'storypole/icon.png',
     screenshot: 'storypole/screenshot.png',
-    tagline: 'Layout, lumber and takeoff, on site.',
-    short: 'Tape math, on-center layout, board feet, roof pitch and takeoff — all offline.',
-    blurb: 'A job-site calculator for carpenters, framers and remodelers. Run feet-inch-fraction tape math, lay out equal spacing and on-center marks, size lumber in board feet with nominal-versus-dressed dimensions, work roof pitch and rafters, square up and solve miters and bevels, take off concrete in cubic yards, and check wire gauge. Everything runs on your device — including on your wrist, right at the wall.',
+    promise: 'Pay once. No subscription. No account. Works offline.',
+    tagline: 'Tape math, stairs and layout, on site.',
+    short: 'Feet-inch-fraction math on a blade you can drag, with 17 tools for stairs, layout, takeoff, roofs and lumber.',
+    blurb: 'A feet-inch-fraction calculator for carpenters, framers, woodworkers and serious DIYers. The answer sits on a tape blade you can drag, in exact fractions down to 1/64. Type the total rise of a stair and get risers, treads, total run, stringer length and the marks along the stringer, checked against IRC R311.7. Lay out equal spacing and on-center marks with the end stud counted, cut rafters with ridge and overhang, solve miters for any corner, take off concrete in cubic yards or bags, and look up board feet and dressed lumber sizes. Each tool draws the job from your numbers, and everything runs on your device — including on your wrist, right at the wall.',
     features: [
-      'Tape calculator with feet-inch-fraction math',
-      'Layout: equal spacing, on-center marks and square-up',
-      'Lumber board feet, roof pitch and rafters, miter and bevel',
-      'Concrete takeoff, wire gauge and conversions · also on Apple Watch'
+      'Exact feet-inch-fraction math on a draggable tape blade',
+      'Stairs: risers, treads and stringer marks, checked against IRC R311.7',
+      'Equal spacing and on-center marks, rafters, miters and crown',
+      'Concrete, board feet, wire gauge · seven tools on Apple Watch'
     ]
   },
   {
@@ -343,12 +346,12 @@ export const apps = [
     promise: 'Pay once. No subscription. No account. Works offline.',
     tagline: 'The offline air-side HVAC calculator.',
     short: 'Psychrometrics, duct, fan and pipe in one app — corrected for your site elevation, not sea level.',
-    blurb: 'The air-side calculator for HVAC technicians, designers and contractors. Enter any two of dry bulb, wet bulb, dew point, relative humidity, humidity ratio, enthalpy or specific volume and AirCore solves the rest, putting the point on a real psychrometric chart — type a value and the point moves, drag the point and the values follow. Site elevation sits in the toolbar of every screen and every number is corrected to it, so you are not quietly working at sea level. Imperial and metric switch freely without re-rounding, and the physics lives in independently tested modules checked against published reference data.',
+    blurb: 'The air-side calculator for HVAC technicians, designers and contractors. Enter any two of dry bulb, wet bulb, dew point, relative humidity, humidity ratio, enthalpy or specific volume and AirCore solves the rest, putting the point on a real psychrometric chart — type a value and the point moves, drag the point and the values follow. Site elevation sits in the toolbar of every air-side tool and every air-side number is corrected to it, or type the pressure from your own barometer. Duct sizing shows the next size made, round and rectangular, and checks the duct that is already there. Save readings from any tool under a job and share it as a PDF report. Imperial and metric switch freely without re-rounding, and the physics lives in independently tested modules checked against published reference data.',
     features: [
       'Any two knowns solve the whole air state, plotted on a real chart',
       'Corrected for your site elevation — see what the altitude costs',
-      'Air-side heat in any direction, and air mixing weighted by mass',
-      'Duct from friction, fan laws, and pipe by Darcy or Hazen–Williams'
+      'Duct, flexible duct, fan laws by VFD frequency, and pipe in copper, steel and PEX',
+      'Jobs: save readings with place and notes, share a PDF report'
     ]
   }
 ]
@@ -365,7 +368,7 @@ export const featuredSlug = 'ephemeris-sky'
 const META = {
   'ephemeris-sky': { storeName: 'Ephemeris Sky: Astrology Chart', title: 'Ephemeris Sky: Astrology Chart – natal chart, transits and synastry calculator', appCategory: 'LifestyleApplication', updated: '2026-11-29', related: ['earth-around', 'marine-nav', 'golden-ratio-calculator'] },
   'overtone-lab': { storeName: 'Overtone Lab: Acoustics & RT60', title: 'Overtone Lab: Acoustics & RT60 – SPL meter, RTA and RT60 app for iPhone & Mac', appCategory: 'MultimediaApplication', updated: '2026-12-08', related: ['golden-ratio-calculator', 'aircore', 'kerf-calc'] },
-  'indox-text': { storeName: 'Indox Text', title: 'Indox Text – summarize articles and PDFs on-device, offline, on iPhone, iPad & Mac', appCategory: 'UtilitiesApplication', updated: '2026-11-29', related: ['typing-mill', 'par'] },
+  'indox-text': { storeName: 'Indox Text', title: 'Indox Text – summarize articles and PDFs on-device, offline, on iPhone, iPad & Mac', appCategory: 'UtilitiesApplication', updated: '2027-01-01', related: ['typing-mill', 'par'] },
   'typing-mill': { storeName: 'Typing Mill: Type Tutor', title: 'Typing Mill: Type Tutor – touch typing game for Mac, iPad and iPhone', appCategory: 'EducationalApplication', updated: '2026-11-29', related: ['indox-text', 'skyscraper-frog', 'monstro-shooter'] },
   'golden-ratio-calculator': { storeName: 'Golden Ratio Tech Calculator', title: 'Golden Ratio Tech Calculator – golden ratio calculator for designers, iPhone, iPad & Mac', appCategory: 'EducationalApplication', updated: '2027-01-01', related: ['golden-ratio-calculator-lite', 'kerf-calc', 'overtone-lab'] },
   'golden-ratio-calculator-lite': { storeName: 'Golden Ratio Calculator Lite', title: 'Golden Ratio Calculator Lite – quick golden ratio calculator for iPhone, iPad & Mac', appCategory: 'EducationalApplication', updated: '2027-01-01', related: ['golden-ratio-calculator', 'kerf-calc'] },
@@ -377,8 +380,8 @@ const META = {
   'earth-around': { storeName: 'Earth Around: Space Weather', title: 'Earth Around: Space Weather – Kp index, aurora oval, solar wind and flares, live', appCategory: 'ReferenceApplication', updated: '2026-11-29', related: ['ephemeris-sky', 'marine-nav', 'truecourse-e6b'] },
   'marine-nav': { storeName: 'Marine Nav: Tides & Currents', title: 'Marine Nav: Tides & Currents – offline tide and current predictions app', appCategory: 'UtilitiesApplication', updated: '2026-12-08', related: ['truecourse-e6b', 'earth-around', 'ephemeris-sky'] },
   par: { storeName: 'Par: Loan Financial Calculator', title: 'Par: Loan Financial Calculator – offline TVM, amortization and bond calculator', appCategory: 'FinanceApplication', updated: '2026-11-29', related: ['kerf-calc', 'aircore', 'storypole'] },
-  storypole: { storeName: 'Storypole Feet Inch Calculator', title: 'Storypole Feet Inch Calculator – tape math, stud layout and board feet, offline', appCategory: 'UtilitiesApplication', updated: '2026-11-29', related: ['kerf-calc', 'aircore', 'par'] },
-  aircore: { storeName: 'AirCore: HVAC Calculator', title: 'AirCore: HVAC Calculator – psychrometric chart, duct, fan and pipe sizing, offline', appCategory: 'UtilitiesApplication', updated: '2026-12-08', related: ['kerf-calc', 'storypole', 'overtone-lab'] },
+  storypole: { storeName: 'Storypole Feet Inch Calculator', title: 'Storypole Feet Inch Calculator – tape math, stud layout and board feet, offline', appCategory: 'UtilitiesApplication', updated: '2027-01-01', related: ['kerf-calc', 'aircore', 'par'] },
+  aircore: { storeName: 'AirCore: HVAC Calculator', title: 'AirCore: HVAC Calculator – psychrometric chart, duct, fan and pipe sizing, offline', appCategory: 'UtilitiesApplication', updated: '2027-01-01', related: ['kerf-calc', 'storypole', 'overtone-lab'] },
 }
 apps.forEach((a) => Object.assign(a, META[a.slug]))
 
@@ -399,7 +402,7 @@ const BUYER = {
   'indox-text': [
     once('Indox Text', '. One purchase covers iPhone, iPad and Mac'),
     { q: 'Does Indox Text upload what I summarize?', a: 'No. Summaries are computed on your device\'s CPU and Neural Engine, so it works offline and the text never goes to a server. There is no account.' },
-    { q: 'What can Indox Text summarize?', a: 'Text you paste or type, a text or PDF file, and, through its Safari extension, the web page you are reading. A scanned PDF is a picture of text and needs text recognition first.' },
+    { q: 'What can Indox Text summarize?', a: 'English text you paste or type, a PDF, Word (.docx), RTF or plain text file, and, through its Safari extension, the web page you are reading or the part of it you select. A scanned PDF is a picture of text and needs text recognition first; the app tells you when a file has no text.' },
   ],
   'typing-mill': [
     once('Typing Mill', '. One purchase covers iPhone, iPad and Mac'),
@@ -491,12 +494,13 @@ const QA = {
   ],
   storypole: [
     { q: 'Does Storypole measure with the camera?', a: 'No. There is no camera and no AR ruler. Storypole does the math on a measurement you already took with a real tape.' },
-    { q: 'Which on-center spacings does the layout tool mark?', a: '16", 19.2" and 24", with the odd last bay stated. Equal spacing gives the full list of marks to pull, not just a count.' },
-    { q: 'Where do the reference values come from?', a: 'The Reference tab names the standard behind each sourced value, including NIST PS 20-20 for dressed lumber sizes and NBS Handbook 100 for wire gauge. Values with no published source are labelled as derived: 19.2" on center is 96" ÷ 5.' },
+    { q: 'Which on-center spacings does the layout tool mark?', a: '12", 16", 19.2" and 24", or a spacing you type, at stud edges or centers, with the end stud counted and the odd last bay stated. Equal spacing gives the full list of marks to pull, not just a count.' },
+    { q: 'What does the stair calculator give?', a: 'From the total rise: risers, treads, total run, stringer length and the marks along the stringer. Riser, tread, nosing and flight height are checked against IRC R311.7 (2021). Straight flights only. It is not certified engineering: verify against your locally adopted code.' },
+    { q: 'Where do the reference values come from?', a: 'The Reference tab names the standard behind each sourced value, including NIST PS 20-25 for dressed lumber sizes and NBS Handbook 100 for wire gauge. Values with no published source are labelled as derived: 19.2" on center is 96" ÷ 5.' },
   ],
   aircore: [
     { q: 'Which air properties can AirCore solve from?', a: 'Any two of seven: dry bulb, wet bulb, dew point, relative humidity, humidity ratio, enthalpy and specific volume. The rest of the moist-air state is solved and plotted on a psychrometric chart.' },
-    { q: 'What does AirCore not do?', a: 'It computes air properties and sizes. It has no fitting library and does not do load calculations.' },
+    { q: 'What does AirCore not do?', a: 'It sizes straight duct from friction. It has no fitting library and does not do load calculations, and pipe sizing is for plain water, not glycol.' },
     { q: 'What is the psychrometric math checked against?', a: 'Against CoolProp and IAPWS-95 reference values, which are independent of the relations the app implements, and against published psychrometric-table anchors.' },
   ],
   par: [

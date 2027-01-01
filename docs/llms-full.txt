@@ -4530,13 +4530,14 @@ Privacy: On-device, no account, works offline.
 URL: https://aisixteen.com/indox-text/ · App Store: https://apps.apple.com/app/id1603883417
 Category: AI & utilities · Platforms: iPhone, iPad, Mac & Safari
 
-Summarize anything, fully on-device. Turn long articles and documents into quick, digestible summaries.
+The most important sentences, word for word. Shortens a long English text to its most important sentences, on your device.
 
-Transform lengthy articles, documents, and web pages into quick, digestible summaries — on iPhone, iPad, Mac, and Safari. Powered entirely by your device’s CPU and Neural Engine, Indox Text works offline and keeps your data private. No cloud, no servers, just fast AI summarization at your fingertips.
+Indox Text shortens a long English text to its most important sentences. Every sentence in the summary is word for word from your text: nothing is rewritten and nothing is invented. Paste or type text, open a PDF, Word, RTF or plain text file, or use the Safari extension on the page you are reading. Choose Short, Medium or Long, share the result, and find earlier summaries again in the History. Everything runs on your iPhone, iPad or Mac; your texts, files and web pages are never uploaded.
 
-- On-device AI — CPU & Neural Engine
-- Works offline, nothing leaves your device
-- iPhone, iPad, Mac & a Safari extension
+- Short, Medium or Long, every sentence word for word
+- PDF, Word (.docx), RTF and plain text files
+- Safari extension: the whole article, or only the part you select
+- History on your device, which you can turn off or delete
 
 Privacy: On-device, no account, works offline.
 
@@ -4544,7 +4545,7 @@ Privacy: On-device, no account, works offline.
 
 **Does Indox Text upload what I summarize?** No. Summaries are computed on your device's CPU and Neural Engine, so it works offline and the text never goes to a server. There is no account.
 
-**What can Indox Text summarize?** Text you paste or type, a text or PDF file, and, through its Safari extension, the web page you are reading. A scanned PDF is a picture of text and needs text recognition first.
+**What can Indox Text summarize?** English text you paste or type, a PDF, Word (.docx), RTF or plain text file, and, through its Safari extension, the web page you are reading or the part of it you select. A scanned PDF is a picture of text and needs text recognition first; the app tells you when a file has no text.
 
 ### Typing Mill: Type Tutor (Typing Mill)
 
@@ -4819,14 +4820,14 @@ Privacy: On-device, no account, works offline.
 URL: https://aisixteen.com/storypole/ · App Store: https://apps.apple.com/app/id6796056413
 Category: Construction · Platforms: iPhone, iPad, Mac & Apple Watch
 
-Layout, lumber and takeoff, on site. Tape math, on-center layout, board feet, roof pitch and takeoff — all offline.
+Tape math, stairs and layout, on site. Feet-inch-fraction math on a blade you can drag, with 17 tools for stairs, layout, takeoff, roofs and lumber.
 
-A job-site calculator for carpenters, framers and remodelers. Run feet-inch-fraction tape math, lay out equal spacing and on-center marks, size lumber in board feet with nominal-versus-dressed dimensions, work roof pitch and rafters, square up and solve miters and bevels, take off concrete in cubic yards, and check wire gauge. Everything runs on your device — including on your wrist, right at the wall.
+A feet-inch-fraction calculator for carpenters, framers, woodworkers and serious DIYers. The answer sits on a tape blade you can drag, in exact fractions down to 1/64. Type the total rise of a stair and get risers, treads, total run, stringer length and the marks along the stringer, checked against IRC R311.7. Lay out equal spacing and on-center marks with the end stud counted, cut rafters with ridge and overhang, solve miters for any corner, take off concrete in cubic yards or bags, and look up board feet and dressed lumber sizes. Each tool draws the job from your numbers, and everything runs on your device — including on your wrist, right at the wall.
 
-- Tape calculator with feet-inch-fraction math
-- Layout: equal spacing, on-center marks and square-up
-- Lumber board feet, roof pitch and rafters, miter and bevel
-- Concrete takeoff, wire gauge and conversions · also on Apple Watch
+- Exact feet-inch-fraction math on a draggable tape blade
+- Stairs: risers, treads and stringer marks, checked against IRC R311.7
+- Equal spacing and on-center marks, rafters, miters and crown
+- Concrete, board feet, wire gauge · seven tools on Apple Watch
 
 Privacy: On-device, no account, works offline.
 
@@ -4838,9 +4839,11 @@ Privacy: On-device, no account, works offline.
 
 **Does Storypole measure with the camera?** No. There is no camera and no AR ruler. Storypole does the math on a measurement you already took with a real tape.
 
-**Which on-center spacings does the layout tool mark?** 16", 19.2" and 24", with the odd last bay stated. Equal spacing gives the full list of marks to pull, not just a count.
+**Which on-center spacings does the layout tool mark?** 12", 16", 19.2" and 24", or a spacing you type, at stud edges or centers, with the end stud counted and the odd last bay stated. Equal spacing gives the full list of marks to pull, not just a count.
 
-**Where do the reference values come from?** The Reference tab names the standard behind each sourced value, including NIST PS 20-20 for dressed lumber sizes and NBS Handbook 100 for wire gauge. Values with no published source are labelled as derived: 19.2" on center is 96" ÷ 5.
+**What does the stair calculator give?** From the total rise: risers, treads, total run, stringer length and the marks along the stringer. Riser, tread, nosing and flight height are checked against IRC R311.7 (2021). Straight flights only. It is not certified engineering: verify against your locally adopted code.
+
+**Where do the reference values come from?** The Reference tab names the standard behind each sourced value, including NIST PS 20-25 for dressed lumber sizes and NBS Handbook 100 for wire gauge. Values with no published source are labelled as derived: 19.2" on center is 96" ÷ 5.
 
 ### AirCore: HVAC Calculator (AirCore)
 
@@ -4849,12 +4852,12 @@ Category: HVAC · Platforms: iPhone, iPad, Mac & Apple Watch
 
 The offline air-side HVAC calculator. Psychrometrics, duct, fan and pipe in one app — corrected for your site elevation, not sea level.
 
-The air-side calculator for HVAC technicians, designers and contractors. Enter any two of dry bulb, wet bulb, dew point, relative humidity, humidity ratio, enthalpy or specific volume and AirCore solves the rest, putting the point on a real psychrometric chart — type a value and the point moves, drag the point and the values follow. Site elevation sits in the toolbar of every screen and every number is corrected to it, so you are not quietly working at sea level. Imperial and metric switch freely without re-rounding, and the physics lives in independently tested modules checked against published reference data.
+The air-side calculator for HVAC technicians, designers and contractors. Enter any two of dry bulb, wet bulb, dew point, relative humidity, humidity ratio, enthalpy or specific volume and AirCore solves the rest, putting the point on a real psychrometric chart — type a value and the point moves, drag the point and the values follow. Site elevation sits in the toolbar of every air-side tool and every air-side number is corrected to it, or type the pressure from your own barometer. Duct sizing shows the next size made, round and rectangular, and checks the duct that is already there. Save readings from any tool under a job and share it as a PDF report. Imperial and metric switch freely without re-rounding, and the physics lives in independently tested modules checked against published reference data.
 
 - Any two knowns solve the whole air state, plotted on a real chart
 - Corrected for your site elevation — see what the altitude costs
-- Air-side heat in any direction, and air mixing weighted by mass
-- Duct from friction, fan laws, and pipe by Darcy or Hazen–Williams
+- Duct, flexible duct, fan laws by VFD frequency, and pipe in copper, steel and PEX
+- Jobs: save readings with place and notes, share a PDF report
 
 Privacy: On-device, no account, works offline.
 
@@ -4864,7 +4867,7 @@ Privacy: On-device, no account, works offline.
 
 **Which air properties can AirCore solve from?** Any two of seven: dry bulb, wet bulb, dew point, relative humidity, humidity ratio, enthalpy and specific volume. The rest of the moist-air state is solved and plotted on a psychrometric chart.
 
-**What does AirCore not do?** It computes air properties and sizes. It has no fitting library and does not do load calculations.
+**What does AirCore not do?** It sizes straight duct from friction. It has no fitting library and does not do load calculations, and pipe sizing is for plain water, not glycol.
 
 **What is the psychrometric math checked against?** Against CoolProp and IAPWS-95 reference values, which are independent of the relations the app implements, and against published psychrometric-table anchors.
 
@@ -5442,7 +5445,7 @@ Short answer: Yes. An on-device summarizer runs the language model on your own p
 
 Most summarizing tools work by sending your text to a company's servers, running a large model there, and sending the summary back. For a news article that is fine. For a contract, a medical letter, a draft or anything covered by a confidentiality agreement, the upload itself may be the problem. On-device summarization removes that step.
 
-![Indox Text start screen with two options, Summarize text and Summarize file](https://aisixteen.com/indoxtext/screenshot-960.webp "Indox Text: paste text or choose a text or PDF file.")
+![Indox Text on the Mac with a summary, each kept sentence in a paragraph of its own](https://aisixteen.com/indoxtext/screenshot-960.webp "Indox Text: every sentence of the summary is word for word from the text.")
 
 #### What does on-device actually mean?
 
@@ -5501,7 +5504,7 @@ Modern language-model summarizers are abstractive. That is why the output should
 
 #### Where does Indox Text fit?
 
-[Indox Text](https://aisixteen.com/indox-text/) summarizes articles, documents and web pages on iPhone, iPad and Mac, and has a Safari extension for pages you are reading. You paste or type text, or choose a text or PDF file. It runs on the device's CPU and Neural Engine and works offline, so what you summarize is not sent to a server. There is no account.
+[Indox Text](https://aisixteen.com/indox-text/) summarizes articles, documents and web pages on iPhone, iPad and Mac, and has a Safari extension for pages you are reading. You paste or type text, or open a PDF, Word, RTF or plain text file, and choose Short, Medium or Long. Every sentence in the summary is word for word from your text. It runs on the device's CPU and Neural Engine and works offline, so what you summarize is not sent to a server. There is no account.
 
 As with any summarizer, read its output as a guide to the document, and go back to the original for anything you need to be exact about.
 
@@ -7524,7 +7527,7 @@ Short answer: Hook the tape on the end of the plate, mark 15-1/4", then every 16
 
 "On center" means the distance from the middle of one framing member to the middle of the next. The whole system exists so that 4 × 8 sheet goods always break on a stud. Once you see that, the odd numbers on a tape measure make sense.
 
-![Storypole tape calculator showing 8 feet 10-1/4 inches on a draggable tape blade](https://aisixteen.com/storypole/screenshot-960.webp "Storypole: the answer lands on a tape you can drag.")
+![Storypole tape calculator showing 7 feet 9-1/2 inches on a draggable tape blade](https://aisixteen.com/storypole/screenshot-960.webp "Storypole: the answer lands on a tape you can drag.")
 
 #### Why 16 inches, and why is the first mark at 15-1/4?
 
@@ -7594,7 +7597,7 @@ Every layout number in this article depends on the 1-1/2" figure. With full-dime
 
 #### Where does Storypole fit?
 
-[Storypole Feet Inch Calculator](https://aisixteen.com/storypole/) is a job-site calculator for carpenters, framers and remodelers. Its layout tools give on-center marks at 16", 19.2" and 24" with the odd last bay stated, and equal spacing as the full list of marks to pull rather than only a count. It also does feet-inch-fraction tape math in exact fractions, board feet and dressed lumber sizes, roof pitch and rafters, miters and bevels, concrete in cubic yards and wire gauge. It names the standard behind each sourced value and labels 19.2" as derived (96 ÷ 5) rather than sourced. It runs offline on iPhone, iPad, Mac and Apple Watch.
+[Storypole Feet Inch Calculator](https://aisixteen.com/storypole/) is a job-site calculator for carpenters, framers and remodelers. Its layout tools give on-center marks at 12", 16", 19.2" and 24", with the end stud counted and the odd last bay stated, and equal spacing as the full list of marks to pull rather than only a count. It also does feet-inch-fraction tape math in exact fractions, board feet and dressed lumber sizes, roof pitch and rafters, miters and bevels, concrete in cubic yards and wire gauge. It names the standard behind each sourced value and labels 19.2" as derived (96 ÷ 5) rather than sourced. It runs offline on iPhone, iPad, Mac and Apple Watch.
 
 It does not measure: there is no camera and no AR ruler. It does the math on a measurement you already took with a tape.
 

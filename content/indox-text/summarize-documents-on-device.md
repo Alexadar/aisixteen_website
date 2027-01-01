@@ -7,7 +7,7 @@ answer: Yes. An on-device summarizer runs the language model on your own phone o
 
 Most summarizing tools work by sending your text to a company's servers, running a large model there, and sending the summary back. For a news article that is fine. For a contract, a medical letter, a draft or anything covered by a confidentiality agreement, the upload itself may be the problem. On-device summarization removes that step.
 
-![Indox Text start screen with two options, Summarize text and Summarize file](/indoxtext/screenshot-960.webp "Indox Text: paste text or choose a text or PDF file.")
+![Indox Text on the Mac with a summary, each kept sentence in a paragraph of its own](/indoxtext/screenshot-960.webp "Indox Text: every sentence of the summary is word for word from the text.")
 
 ## What does on-device actually mean?
 
@@ -66,7 +66,7 @@ Modern language-model summarizers are abstractive. That is why the output should
 
 ## Where does Indox Text fit?
 
-[Indox Text](/indox-text/) summarizes articles, documents and web pages on iPhone, iPad and Mac, and has a Safari extension for pages you are reading. You paste or type text, or choose a text or PDF file. It runs on the device's CPU and Neural Engine and works offline, so what you summarize is not sent to a server. There is no account.
+[Indox Text](/indox-text/) summarizes articles, documents and web pages on iPhone, iPad and Mac, and has a Safari extension for pages you are reading. You paste or type text, or open a PDF, Word, RTF or plain text file, and choose Short, Medium or Long. Every sentence in the summary is word for word from your text. It runs on the device's CPU and Neural Engine and works offline, so what you summarize is not sent to a server. There is no account.
 
 As with any summarizer, read its output as a guide to the document, and go back to the original for anything you need to be exact about.
 
