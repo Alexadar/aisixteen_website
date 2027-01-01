@@ -179,7 +179,8 @@ export const apps = [
     features: [
       'One gesture: pull back, aim, let go',
       'Catch a fly for a stronger jump; the city gets harder after 30 roofs',
-      'Five costumes to unlock with your best score, five special looks to buy together',
+      'Various costumes: bee, ninja, king, pirate, astronaut and more',
+      'A Game Center leaderboard for your best score, if you want to compare',
       'Free, no ads, no account, works offline · keyboard play on Mac'
     ]
   },
@@ -427,6 +428,7 @@ const BUYER = {
   'skyscraper-frog': [
     { q: 'What kind of game is Skyscraper Frog?', a: 'An 8-bit arcade game: you pull back, aim and let go, and Freddy the frog leaps to the next roof. Your score is the number of roofs behind you. A fly caught in mid-air makes the next jump stronger, and after 30 roofs the city gets harder.' },
     { q: 'Is Skyscraper Frog free?', a: 'Yes, on iPhone, iPad and Mac, with no advertising, no subscription and no account. One purchase is optional: five special looks for the frog, sold together. They change only how the frog looks.' },
+    { q: 'Does Skyscraper Frog have a leaderboard?', a: 'Yes, in Game Center. It is optional: the game plays the same without it, and your best score also stays on your device.' },
     { q: 'Can I play Skyscraper Frog with the keyboard?', a: 'Yes, on a Mac: the arrow keys aim, Space jumps and Esc pauses. The mouse and the trackpad work too.' },
   ],
   'monstro-shooter': [
