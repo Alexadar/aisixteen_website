@@ -32,7 +32,7 @@ A construction calculator does feet-inch-fraction arithmetic and the trade math 
 
 ## Where does Kerf Construction Calculator fit?
 
-[Kerf Construction Calculator (Kerf Calc)](/kerf-calc/) is a field calculator for several trades: feet-inch-fraction math to 1/64, rafters (common, hip, valley and jack, with the actual cut), stairs checked live against IRC/IBC riser, tread and headroom limits, concrete in yards, bags and trucks, rebar to ASTM A615, pipe offsets and drainage grade, roofing, drywall, masonry and board feet. Every tool shows its formula and the code or standard it cites. It works with no signal, runs on iPhone, iPad, Mac and Apple Watch, and is bought once.
+[Kerf Construction Calculator (Kerf Calc)](/kerf-calc/) is a field calculator for several trades: 22 calculators with feet-inch-fraction math to 1/32, rafters (common, hip, valley and jack, with the actual cut), stairs checked live against IRC/IBC riser, tread and headroom limits, concrete in yards, bags and trucks, rebar to ASTM A615, pipe offsets and drainage grade, roofing, drywall, masonry and board feet. Every tool shows its formula and the code or standard it cites. It works with no signal, runs on iPhone, iPad, Mac and Apple Watch, and is bought once.
 
 Its sibling [Storypole Feet Inch Calculator](/storypole/) is also bought once and also on the watch. It is built around a tape blade you can drag and is aimed at layout: the full list of marks for equal spacing and 16", 19.2" or 24" on center, dressed lumber sizes and wire gauge.
 

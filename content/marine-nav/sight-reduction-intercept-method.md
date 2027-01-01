@@ -7,7 +7,7 @@ answer: Sight reduction compares the altitude you observed (Ho) with the altitud
 
 Sight reduction turns one sextant altitude into one line of position. You correct the sextant reading to an observed altitude, compute the altitude and azimuth the body would have from an assumed position, and plot the difference between the two as a distance along the azimuth. This is the altitude-intercept method, also called Marcq St Hilaire.
 
-![Marine Nav sight reduction worksheet with sextant altitude, index error, height of eye, limb and the corrections to observed altitude](/marinenav/ios/screenshot_06.webp "Marine Nav: the sight reduction worksheet, from Hs to Ho and the intercept.")
+![Marine Nav sight reduction result: computed altitude, azimuth, the intercept marked AWAY, and the fix from lines of position](/marinenav/ios/screenshot_02.webp "Marine Nav: Hc, Zn and the intercept, with the fix from two or more lines below.")
 
 ## What is the altitude-intercept method?
 
@@ -107,7 +107,7 @@ The two sights above do not make a fix as they stand. They are 11 h 40 m apart, 
 
 ## Where does Marine Nav fit?
 
-[Marine Nav: Tides & Currents](/marine-nav/) includes a sight reduction worksheet that follows the sequence above. You enter Hs, index error on or off the arc, height of eye and the limb (star or planet, Sun lower, Sun upper). It applies dip, refraction and semi-diameter and shows Ho. You type GHA and declination from your almanac and enter the assumed position. It returns LHA, Hc, Zn and the intercept, labelled TOWARD or AWAY. It reproduces both sights worked here. Its watch app can mark the time of a sight. It does not contain an almanac and does not plot the line for you. It is an aid to planning, not a substitute for official tables, charts or prudent seamanship.
+[Marine Nav: Tides & Currents](/marine-nav/) includes a sight reduction worksheet that follows the sequence above. You enter Hs, index error on or off the arc, height of eye, the body and the limb. It applies dip, refraction, semi-diameter and parallax and shows Ho. GHA and declination come from a built-in almanac for 2024 to 2036 (Sun, Moon, Venus, Mars, Jupiter, Saturn, 57 stars and Polaris), or you type them from your printed almanac. You enter the assumed position. It returns LHA, Hc, Zn and the intercept, labelled TOWARD or AWAY. It reproduces both sights worked here. Its watch app can mark the time of a sight. From two or more lines it works out a fix, with a running fix for your course and speed. It is an aid to planning, not a substitute for official tables, charts or prudent seamanship.
 
 ## Frequently asked questions
 

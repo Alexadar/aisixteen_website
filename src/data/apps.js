@@ -212,14 +212,15 @@ export const apps = [
     appStoreId: '6788179502',
     icon: 'kerfcalc/icon.png',
     screenshot: 'kerfcalc/screenshot.png',
+    promise: 'Pay once. No subscription. No account. Works offline.',
     tagline: 'The field calculator that shows its work.',
-    short: 'Feet-inch-fraction math plus framing, concrete, and materials — offline.',
-    blurb: 'Kerf Calc is the offline construction field calculator that just works — no account, no subscription. Punch feet-inch-fraction dimensions like a tape, then run rafters, stairs to code, concrete, rebar, roofing, drywall and more — each tool shows the exact formula and the code it cites (IRC, ASTM, NIST, ACI).',
+    short: 'Feet-inch-fraction math plus 22 trade calculators, each with its formula and source.',
+    blurb: 'A construction calculator for contractors, carpenters, framers, concrete crews and plumbers on US job sites. Enter dimensions the way you read them off the tape, then run rafters, stairs checked against IRC 2021, IRC 2024 or the IBC, studs and joists, concrete, rebar, roofing, masonry and pipe offsets. Every calculator shows its formula, a worked example and its source. Save results to a cut list, set quantities and check off what is done. In English and Spanish, and all 22 calculators are on Apple Watch too, in a shorter form.',
     features: [
-      'Feet-inch-fraction tape math, down to 1/64',
-      'Framing: rafters, stairs to IRC/IBC code & pitch',
-      'Concrete, rebar, roofing, drywall & materials',
-      'Shows the formula and the code it cites · 100% offline'
+      'Feet-inch-fraction math, read to 1/8, 1/16 or 1/32',
+      'Framing: rafters, studs and joists, stairs checked against the IRC or IBC',
+      'Concrete, rebar, masonry, roofing, drywall, lumber and pipe',
+      'Cut list with quantities · Sunlight mode, black on white'
     ]
   },
   {
@@ -233,14 +234,15 @@ export const apps = [
     appStoreId: '6788926819',
     icon: 'truecourse/icon.png',
     screenshot: 'truecourse/screenshot.png',
+    promise: 'Pay once. No subscription. No account. Works offline.',
     tagline: 'The E6B you can trust on a checkride.',
-    short: 'Wind triangle, true airspeed, density altitude, fuel, and weight & balance.',
-    blurb: 'A modern E6B flight computer for student pilots, GA pilots, and CFIs — the digital whiz wheel you are taught to use for the FAA knowledge exam and every flight after it. Solve the wind triangle, true airspeed and Mach, density and pressure altitude, nav log, fuel, climb and descent, and weight & balance with a live CG envelope. Every number comes from validated, published formulas (FAA-H-8083 handbooks and the ICAO Standard Atmosphere).',
+    short: 'Wind triangle, true airspeed, density altitude, fuel, and weight & balance for your own aircraft.',
+    blurb: 'An E6B flight computer for student pilots, private pilots and flight instructors. Nine tools: wind triangle with true and magnetic heading, true airspeed with compressibility, density and pressure altitude, nav log, fuel with your reserve, climb and descent, weight and balance, conversions and a Zulu clock. Enter your own aircraft from its papers, with loading stations, maximum weights and CG envelope, and takeoff and zero fuel are both checked and drawn on the chart. Each tool shows its formula and where it comes from: the FAA handbooks (FAA-H-8083) and the ICAO Standard Atmosphere.',
     features: [
-      'Wind triangle — heading, groundspeed & crosswind, with a live vector diagram',
+      'Wind triangle — true and magnetic heading, groundspeed, crosswind in gusts',
       'True airspeed, Mach, density, pressure & true altitude',
-      'Nav log, fuel, climb/descent and weight & balance with a CG envelope',
-      'Glass-cockpit readouts with a night mode · validated formulas, works offline'
+      'Weight & balance for your own aircraft, with takeoff and zero fuel on the CG chart',
+      'Nav log, fuel, climb and descent · red night lighting, works offline'
     ]
   },
   {
@@ -279,14 +281,14 @@ export const apps = [
     screenshot: 'marinenav/screenshot.png',
     // The App Store promise line, shown first on the app page (#247). Only claims verified in the app's code.
     promise: 'Pay once. No subscription. No account. Works offline.',
-    tagline: 'Tides, currents and celestial navigation.',
-    short: 'Offline tide and tidal-current predictions, sight reduction, and magnetic declination.',
-    blurb: 'An offline navigation toolkit for sailors and navigators. Predict tide heights and tidal currents — including slack water — work a celestial sight from sextant altitude to a fix, read magnetic declination from the World Magnetic Model, and solve great-circle distance and bearing. Everything is computed on your device from published data, so it keeps working with no signal at sea.',
+    tagline: 'Celestial navigation, tides and currents.',
+    short: 'Sight reduction with a built-in nautical almanac, tide and current predictions, and declination, with no signal.',
+    blurb: 'A celestial navigation, tide and current app for sailors, boaters, anglers and surfers. It works the whole sight form from sextant altitude to the intercept, with a built-in nautical almanac for 2024 to 2036, and gives a fix from two or more lines or a running fix. It predicts 46 tide stations and 101 current stations on US coasts, including slack water, reads magnetic declination from the World Magnetic Model for the date you choose, and solves great circle, rhumb line and passage time. Everything is worked out on your device, with no signal needed.',
     features: [
-      'Tide heights and tidal currents, with slack water',
-      'Celestial sight reduction — sextant altitude to a fix',
-      'Magnetic declination from the World Magnetic Model',
-      'Great-circle distance & bearing · 100% offline'
+      'Sight reduction with a built-in almanac: Sun, Moon, four planets, 57 stars and Polaris',
+      '46 tide stations and 101 current stations, with slack water',
+      'Magnetic declination for any date, true to magnetic and back',
+      'Great circle, rhumb line and passage time · red night mode'
     ]
   },
   {
@@ -299,14 +301,15 @@ export const apps = [
     appStoreId: '6795570043',
     icon: 'par/icon.png',
     screenshot: 'par/screenshot.png',
+    promise: 'Pay once. No subscription. No account. Works offline.',
     tagline: 'The financial calculator that cites its sources.',
     short: 'Ten tools — time value of money, bonds, amortization, cash flow and more.',
-    blurb: 'An offline financial calculator for people who must have one: loan officers, mortgage and commercial real-estate underwriters, treasury and fixed-income desks, and candidates studying where only a financial calculator is permitted. Ten tools cover time value of money, amortization, bonds, cash flow, day count, depreciation, percent, rate conversion, real estate, and statistics — and every displayed number traces to a cited authority.',
+    blurb: 'A loan and financial calculator for loan officers, real estate and finance professionals, accountants and students. Ten tools cover time value of money, amortization, cash flow, bonds, APR, depreciation, dates, percent, statistics and real estate, each with a chart. Add any answer to the tape: a document whose lines you can name, save, reopen, print or export, with lines from the same tool side by side. Par names the source or the definition behind each answer, so a number can be checked rather than taken on trust.',
     features: [
       'Ten tools: TVM, amortization, bonds, cash flow, depreciation & more',
-      'Every result cites its authority — US Treasury, CFPB Reg Z & DD, IRS, NIST',
-      'A running tape of your calculations you can review and save',
-      'One-time purchase · no ads, no subscription, no account, no network'
+      'Names its sources: US Treasury, CFPB Reg Z & DD, IRS, NIST',
+      'A tape you can name, save, print or export, and compare line by line',
+      'Amortization with extra payments, property tax and insurance'
     ]
   },
   {
@@ -375,11 +378,11 @@ const META = {
   'big-pink-cat': { storeName: 'Big Pink Cat', title: 'Big Pink Cat – interactive choose-your-path space story for iPhone and iPad', appCategory: 'GameApplication', updated: '2026-11-29', related: ['skyscraper-frog', 'monstro-shooter', 'typing-mill'] },
   'skyscraper-frog': { storeName: 'Skyscraper Frog', title: 'Skyscraper Frog – 8-bit rooftop jumping game for iPhone, iPad and Mac', appCategory: 'GameApplication', updated: '2026-11-29', related: ['monstro-shooter', 'big-pink-cat', 'typing-mill'] },
   'monstro-shooter': { storeName: 'Monstro Shooter', title: 'Monstro Shooter – top-down alien invasion shooter for iPhone, iPad and Mac', appCategory: 'GameApplication', updated: '2026-11-29', related: ['skyscraper-frog', 'big-pink-cat', 'typing-mill'] },
-  'kerf-calc': { storeName: 'Kerf Construction Calculator', title: 'Kerf Construction Calculator – offline feet-inch-fraction calculator, iPhone, iPad & Mac', appCategory: 'UtilitiesApplication', updated: '2026-11-29', related: ['storypole', 'aircore', 'par'] },
-  'truecourse-e6b': { storeName: 'TrueCourse E6B Flight Computer', title: 'TrueCourse E6B Flight Computer – wind triangle, density altitude and W&B app', appCategory: 'UtilitiesApplication', updated: '2026-11-29', related: ['marine-nav', 'earth-around', 'aircore'] },
+  'kerf-calc': { storeName: 'Kerf Construction Calculator', title: 'Kerf Construction Calculator – offline feet-inch-fraction calculator, iPhone, iPad & Mac', appCategory: 'UtilitiesApplication', updated: '2027-01-01', related: ['storypole', 'aircore', 'par'] },
+  'truecourse-e6b': { storeName: 'TrueCourse E6B Flight Computer', title: 'TrueCourse E6B Flight Computer – wind triangle, density altitude and W&B app', appCategory: 'UtilitiesApplication', updated: '2027-01-01', related: ['marine-nav', 'earth-around', 'aircore'] },
   'earth-around': { storeName: 'Earth Around: Space Weather', title: 'Earth Around: Space Weather – Kp index, aurora oval, solar wind and flares, live', appCategory: 'ReferenceApplication', updated: '2026-11-29', related: ['ephemeris-sky', 'marine-nav', 'truecourse-e6b'] },
-  'marine-nav': { storeName: 'Marine Nav: Tides & Currents', title: 'Marine Nav: Tides & Currents – offline tide and current predictions app', appCategory: 'UtilitiesApplication', updated: '2026-12-08', related: ['truecourse-e6b', 'earth-around', 'ephemeris-sky'] },
-  par: { storeName: 'Par: Loan Financial Calculator', title: 'Par: Loan Financial Calculator – offline TVM, amortization and bond calculator', appCategory: 'FinanceApplication', updated: '2026-11-29', related: ['kerf-calc', 'aircore', 'storypole'] },
+  'marine-nav': { storeName: 'Marine Nav: Tides & Currents', title: 'Marine Nav: Tides & Currents – offline tide and current predictions app', appCategory: 'UtilitiesApplication', updated: '2027-01-01', related: ['truecourse-e6b', 'earth-around', 'ephemeris-sky'] },
+  par: { storeName: 'Par: Loan Financial Calculator', title: 'Par: Loan Financial Calculator – offline TVM, amortization and bond calculator', appCategory: 'FinanceApplication', updated: '2027-01-01', related: ['kerf-calc', 'aircore', 'storypole'] },
   storypole: { storeName: 'Storypole Feet Inch Calculator', title: 'Storypole Feet Inch Calculator – tape math, stud layout and board feet, offline', appCategory: 'UtilitiesApplication', updated: '2027-01-01', related: ['kerf-calc', 'aircore', 'par'] },
   aircore: { storeName: 'AirCore: HVAC Calculator', title: 'AirCore: HVAC Calculator – psychrometric chart, duct, fan and pipe sizing, offline', appCategory: 'UtilitiesApplication', updated: '2027-01-01', related: ['kerf-calc', 'storypole', 'overtone-lab'] },
 }
@@ -430,7 +433,7 @@ const BUYER = {
   ],
   'kerf-calc': [
     once('Kerf Calc', '. One purchase covers iPhone, iPad, Mac and Apple Watch'),
-    { q: 'Does Kerf Calc work on Apple Watch and with no signal?', a: 'Yes. The Apple Watch app carries all 20 calculators and runs on its own, with no phone and no signal; you set a dimension with the Digital Crown. On every device the app works fully offline.' },
+    { q: 'Does Kerf Calc work on Apple Watch and with no signal?', a: 'Yes. The Apple Watch app has all 22 calculators in a shorter form and runs on its own, with no phone and no signal; you set the main dimensions with the Digital Crown. On every device the app works fully offline.' },
     { q: 'Kerf Calc or Storypole: which do I need?', a: KERF_VS_STORYPOLE, href: '/storypole/', link: 'Storypole' },
   ],
   'truecourse-e6b': [
@@ -444,7 +447,7 @@ const BUYER = {
   ],
   'marine-nav': [
     once('Marine Nav', '. One purchase covers iPhone, iPad, Mac and Apple Watch'),
-    { q: 'Does Marine Nav cover tide stations outside the US?', a: 'No. Its tides and currents come from NOAA\'s published constants for a set of US stations, major ports from Seattle, San Francisco and San Diego to Boston, New York, Charleston, Miami, Galveston, Anchorage and Honolulu, not every NOAA station. For stations worldwide, an app with a global catalogue is the better pick. Declination, distance and bearing, and sight reduction work anywhere on Earth.', href: '/marine-nav/blog/offline-tide-apps-compared/', link: 'Offline tide apps compared' },
+    { q: 'Does Marine Nav cover tide stations outside the US?', a: 'No. Its tides and currents come from NOAA\'s published constants for 46 tide stations and 101 current stations on US coasts, from Anchorage, Seattle and San Francisco to Boston, New York, Charleston and Galveston, with Honolulu and Puerto Rico, not for every NOAA station. For stations worldwide, an app with a global catalogue is the better pick. Declination, distance and bearing, and sight reduction work anywhere on Earth.', href: '/marine-nav/blog/offline-tide-apps-compared/', link: 'Offline tide apps compared' },
   ],
   par: [
     once('Par', '. One purchase covers iPhone, iPad and Mac, with no "pro" tier'),
@@ -472,8 +475,8 @@ const QA = {
     { q: 'Does Ephemeris Sky write horoscopes or predictions?', a: 'No. It computes positions, aspects, houses, dignities, returns and cycle dates and shows the numbers. It does not interpret a chart or predict anything.' },
   ],
   'kerf-calc': [
-    { q: 'How precise is the feet-inch-fraction math?', a: 'You enter dimensions as you read them off a tape, for example 8\' 4-1/2", and read the result to the fraction you set, from 1/8 down to 1/64. Area and volume work on the same tape: 10\' × 8\' is 80 sq ft, and × 4" is 26.67 cu ft.' },
-    { q: 'Which calculators are in Kerf Calc?', a: 'Framing (common, hip, valley and jack rafters; stairs with riser, tread and headroom checks; right angle and pitch), concrete (slabs, footings and columns in yards, bags and trucks, with a waste allowance), rebar (ASTM A615 sizes, weights and laps), materials (roofing squares, drywall, paint, block, brick, pavers, board feet, compound miter) and unit conversion.' },
+    { q: 'How precise is the feet-inch-fraction math?', a: 'You enter dimensions as you read them off a tape, for example 8\' 4-1/2", and read the result to the nearest 1/8, 1/16 or 1/32. Area and volume work on the same tape: 10\' × 8\' is 80 sq ft, and × 4" is 26.67 cu ft.' },
+    { q: 'Which calculators are in Kerf Calc?', a: '22. Framing (rafters with hip, valley, jacks and birdsmouth; stairs; studs and joists; right angle), concrete and masonry (concrete, footing, rebar, aggregate, pavers and wall block, mortar and grout), takeoff (area, volume), materials (roofing, drywall, paint, block and brick, miter, lumber), pipe (offset, rolling offset, cut length, grade, pipe weight) and unit conversion.' },
     { q: 'Does Kerf Calc replace the building code or an engineer?', a: 'No. It is a field calculator. Each tool shows its formula and the code or standard it cites, and you still verify against the code adopted where you build.' },
   ],
   'earth-around': [
@@ -485,12 +488,14 @@ const QA = {
   ],
   'marine-nav': [
     { q: 'How does Marine Nav predict tides with no signal?', a: 'It carries NOAA\'s published harmonic constants for its stations and runs the harmonic synthesis on the device. Times are shown in the station\'s own time zone, labelled.' },
-    { q: 'What are the limits of the predictions?', a: 'Tides are the astronomical tide only, with no storm surge or wind effect. Currents are along the major axis only. Declination is the core field of the World Magnetic Model 2025. The app is an aid to planning, not a substitute for official tide tables, charts or prudent seamanship.' },
-    { q: 'What has it been checked against?', a: 'Tides and currents against NOAA\'s own published predictions, declination against the official WMM2025 test values, distance and bearing against Vincenty\'s and Karney\'s published geodesic test data, and sight reduction against the worked example in Bowditch.' },
+    { q: 'Do I need a printed almanac for sight reduction?', a: 'No. GHA and declination of the Sun, the Moon, Venus, Mars, Jupiter, Saturn, the 57 navigational stars and Polaris are built in for 2024 to 2036. You can also type the figures from your printed almanac. Sight reduction and the almanac are on iPhone, iPad and Mac, not on the watch.' },
+    { q: 'What are the limits of the predictions?', a: 'Tides are the astronomical tide only, with no storm surge or wind effect. Currents are along the major axis only. At NOAA subordinate stations the curve between the turns is an approximation, and the app says so. Declination is the core field of the World Magnetic Model 2025. The app is an aid to planning, not a substitute for official tide tables, charts or prudent seamanship.' },
+    { q: 'What has it been checked against?', a: 'Tides and currents against NOAA\'s own published predictions, declination against the official WMM2025 test values, distance and bearing against Vincenty\'s and Karney\'s published geodesic test data, the almanac against U.S. Naval Observatory figures, and sight reduction against the worked examples in Bowditch.' },
   ],
   'truecourse-e6b': [
-    { q: 'What does the wind triangle solve?', a: 'Heading, groundspeed, wind-correction angle, and the crosswind and headwind components, with a live vector diagram. It can also derive the wind aloft from a measured track and groundspeed.' },
-    { q: 'Where do the formulas come from?', a: 'From published sources: the FAA-H-8083 handbooks and the ICAO Standard Atmosphere. True airspeed is computed from calibrated airspeed with pressure altitude and temperature.' },
+    { q: 'What does the wind triangle solve?', a: 'Heading, groundspeed, wind-correction angle, and the crosswind and headwind components, with a live vector diagram. With gusts it gives the crosswind for both speeds. It can also derive the wind aloft from your course, heading, airspeed and groundspeed.' },
+    { q: 'Where do the formulas come from?', a: 'From published sources: the FAA-H-8083 handbooks and the ICAO Standard Atmosphere. True airspeed is computed from calibrated airspeed with pressure altitude and temperature, including compressibility.' },
+    { q: 'Can I enter my own aircraft for weight and balance?', a: 'Yes. Enter the empty weight, up to 12 loading stations, the maximum weights and the CG envelope from the aircraft\'s papers. Takeoff and zero fuel are both checked and drawn on the chart, and the aircraft you choose is on your Apple Watch too. An example aircraft is included and named as an example.' },
   ],
   storypole: [
     { q: 'Does Storypole measure with the camera?', a: 'No. There is no camera and no AR ruler. Storypole does the math on a measurement you already took with a real tape.' },
@@ -505,7 +510,7 @@ const QA = {
   ],
   par: [
     { q: 'Which calculators are in Par?', a: 'Ten: time value of money, amortization, bonds, cash flow, day count, depreciation, percent, rate conversion, real estate and statistics.' },
-    { q: 'What does “cites its sources” mean?', a: 'Each displayed result names the authority its method follows, such as the US Treasury, CFPB Regulation Z and Regulation DD, the IRS or NIST, so a number can be checked rather than taken on trust.' },
+    { q: 'What does “cites its sources” mean?', a: 'Par names the source or the definition behind each answer, such as the US Treasury, CFPB Regulation Z and Regulation DD, the IRS or NIST, so a number can be checked rather than taken on trust.' },
   ],
   'overtone-lab': [
     { q: 'Which meters does Overtone Lab have?', a: 'Seven, all on the microphone: SPL Meter (A, C and Z weighting, Leq, L10 / L50 / L90), Spectrum Analyzer (octave and 1/3-octave RTA, FFT, spectrogram), RT60 Meter (clap or sweep, per octave band), Chromatic Tuner (strobe and needle, to 0.1 cent), Drum Tuner (pitch, overtones, lug evenness), Frequency Response with THD, and Delay & Polarity.' },
