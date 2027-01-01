@@ -17,13 +17,13 @@ export const apps = [
     // The App Store promise line, shown first on the app page (#247). Only claims verified in the app's code.
     promise: 'Pay once. No subscription. No account. Works offline.',
     tagline: 'The sky, computed for any moment.',
-    short: 'Natal charts, transits, synastry and returns — computed on your device.',
-    blurb: 'Turn any moment into a precise picture of the solar system. Ephemeris Sky computes real geocentric planetary positions, the aspects between them, and a live chart wheel for any date and time. Save your natal chart and read today’s sky against it, compare two charts with synastry that ranks every contact, score dignities and see the balance of a chart, and get the next solar or lunar return to the minute. Choose your house system — Placidus, Koch, Whole Sign and more — and follow an event timeline of ingresses, lunations and aspects.',
+    short: 'Natal charts, transits, synastry, progressions and returns — computed on your device.',
+    blurb: 'Turn any moment into a precise picture of the solar system. Ephemeris Sky computes real geocentric planetary positions, the aspects between them, and a live chart wheel for any date and time. Enter a birth place from 70,000 towns, each with its own time zone and its historical clock rules, save the natal chart and read today’s sky against it. Compare two charts with synastry that ranks every contact, or put progressions, a return or another chart on the outer ring. Lunar nodes, Part of Fortune, Vertex, Lilith, Chiron and declination are there, with essential dignities and your own orbs. Choose from six house systems — Placidus, Koch, Whole Sign and three more — and follow a timeline of stations, ingresses, lunations and synodic events.',
     features: [
-      'Your natal chart, saved in your own iCloud, with today’s transits',
-      'Synastry — two charts, every contact ranked',
-      'Dignities and balance, scored and ranked, with the shape of the chart',
-      'Solar and lunar returns to the minute, plus an event timeline'
+      'Natal charts from 70,000 towns with their time zones, saved in your own iCloud',
+      'Transits, synastry, composite, progressions, solar and lunar returns',
+      'Lunar nodes, Part of Fortune, Vertex, Lilith, Chiron, declination',
+      'Astrocartography map, Moon calendar with eclipses, event timeline'
     ]
   },
   {
@@ -41,12 +41,12 @@ export const apps = [
     promise: 'Pay once. No subscription. No account. Works offline.',
     tagline: 'Measure the room. Trust the number.',
     short: 'Seven live audio meters and 26 exact calculators for audio engineers, musicians and instrument builders.',
-    blurb: 'Overtone Lab measures and calculates sound. Seven live meters run on the microphone: an SPL meter with A, C and Z weighting, Leq and L10 / L50 / L90; a spectrum analyzer with octave and 1/3-octave RTA, FFT and spectrogram; an RT60 meter that reads reverberation time per octave band from a clap or a sweep; a chromatic tuner and a drum tuner; frequency response with THD; and delay and polarity. The Bench shows level, spectrum, EBU R128 short-term loudness with true peak, and the tuner on one screen. Every reading says how far to trust it, and a meter shows no number when it cannot measure. Alongside them are 26 reference-validated calculators, from Sabine reverberation and room modes to crossovers, SMPTE timecode, string tension and Thiele-Small boxes, also on Apple Watch.',
+    blurb: 'Overtone Lab measures and calculates sound. Seven live meters run on the microphone: an SPL meter with A, C and Z weighting, Leq and L10 / L50 / L90; a spectrum analyzer with octave and 1/3-octave RTA, FFT and spectrogram; an RT60 meter that reads reverberation time in octave or 1/3-octave bands from a clap, a sweep or an impulse response file; a chromatic tuner and a drum tuner; frequency response with THD; and delay and polarity. The Bench shows level, spectrum, EBU R128 short-term loudness with true peak, and the tuner on one screen. Load the correction file of your microphone; every reading says how far to trust it, and a meter shows no number when it cannot measure. Alongside them are 26 reference-validated calculators, from Sabine reverberation and room modes to crossovers, SMPTE timecode, string tension and Thiele-Small boxes, in metric or US units, also on Apple Watch.',
     features: [
-      'SPL meter, 1/3-octave RTA and spectrogram, RT60 per octave band',
+      'SPL meter, 1/3-octave RTA and spectrogram, RT60 from a clap, a sweep or a file',
       'EBU R128 loudness (LUFS) with true peak to ITU-R BS.1770',
       'Chromatic and drum tuners, frequency response with THD',
-      '26 reference-validated calculators · also on Apple Watch'
+      '26 reference-validated calculators, metric or US units · also on Apple Watch'
     ]
   },
   {
@@ -260,12 +260,12 @@ export const apps = [
     screenshot: 'eartharound/screenshot.png',
     tagline: 'The Sun and the Earth, live in 3D.',
     short: 'Is there a geomagnetic storm right now, and how far will the aurora reach? The answer in plain words, then every number behind it.',
-    blurb: 'Earth Around shows space weather as it happens. A full-screen 3D scene draws the Sun with its flares at their active regions, sunspots, corona and outgoing clouds of plasma (CMEs), and the Earth with the solar wind at its measured speed and density, the magnetic shield it presses on, the radiation belts and the aurora ovals in both hemispheres, sized for the current Kp. A glass panel answers first, in plain words: the storm level on the NOAA scales, a flare’s class and what it does to radio. Pull it up to its third size for the numbers: GFZ’s Hp30 at 30-minute resolution, planetary Kp with NOAA’s 3-day forecast, GOES X-ray flux, Bz and Bt, density and dynamic pressure. A timeline replays the past week and runs on into the forecast. On iPhone, iPad, Mac and Apple Watch, with widgets and watch complications.',
+    blurb: 'Earth Around shows space weather as it happens. A full-screen 3D scene draws the Sun with its flares at their active regions, sunspots, corona and outgoing clouds of plasma (CMEs), and the Earth with the solar wind at its measured speed and density, the magnetic shield it presses on, the radiation belts and the aurora ovals in both hemispheres, sized for the current Kp. A glass panel answers first, in plain words: the storm level on the NOAA scales, a flare’s class and what it does to radio. Pull it up to its third size for the numbers: GFZ’s Hp30 at 30-minute resolution, planetary Kp with NOAA’s 3-day forecast, GOES X-ray flux, Bz and Bt, density and dynamic pressure. Pick one of 77 cities, type coordinates or tap a place on the globe to see NOAA’s aurora chance there; the app does not ask for your location. A timeline replays the past week and runs on into the forecast. On iPhone, iPad, Mac and Apple Watch, with widgets and watch complications.',
     features: [
       'Storm level now on the NOAA G · R · S scales, in plain words',
       'A live 3D Sun and Earth: flares, CMEs, solar wind, aurora ovals',
-      'Hp30 every 30 minutes, Kp with the 3-day forecast, X-ray flux, Bz',
-      'Replay the past week · widgets, Lock Screen and Apple Watch'
+      'Aurora chance and alert for a place you choose, without your location',
+      'Hp30 every 30 minutes, Kp with the 3-day forecast, X-ray flux, Bz · replay of the past week'
     ]
   },
   {
@@ -369,8 +369,8 @@ export const featuredSlug = 'ephemeris-sky'
 //   updated     — the day this app's page last really changed: its sitemap <lastmod>.
 //   related     — the apps shown under "Related apps", most related first.
 const META = {
-  'ephemeris-sky': { storeName: 'Ephemeris Sky: Astrology Chart', title: 'Ephemeris Sky: Astrology Chart – natal chart, transits and synastry calculator', appCategory: 'LifestyleApplication', updated: '2026-11-29', related: ['earth-around', 'marine-nav', 'golden-ratio-calculator'] },
-  'overtone-lab': { storeName: 'Overtone Lab: Acoustics & RT60', title: 'Overtone Lab: Acoustics & RT60 – SPL meter, RTA and RT60 app for iPhone & Mac', appCategory: 'MultimediaApplication', updated: '2026-12-08', related: ['golden-ratio-calculator', 'aircore', 'kerf-calc'] },
+  'ephemeris-sky': { storeName: 'Ephemeris Sky: Astrology Chart', title: 'Ephemeris Sky: Astrology Chart – natal chart, transits and synastry calculator', appCategory: 'LifestyleApplication', updated: '2027-01-01', related: ['earth-around', 'marine-nav', 'golden-ratio-calculator'] },
+  'overtone-lab': { storeName: 'Overtone Lab: Acoustics & RT60', title: 'Overtone Lab: Acoustics & RT60 – SPL meter, RTA and RT60 app for iPhone & Mac', appCategory: 'MultimediaApplication', updated: '2027-01-01', related: ['golden-ratio-calculator', 'aircore', 'kerf-calc'] },
   'indox-text': { storeName: 'Indox Text', title: 'Indox Text – summarize articles and PDFs on-device, offline, on iPhone, iPad & Mac', appCategory: 'UtilitiesApplication', updated: '2027-01-01', related: ['typing-mill', 'par'] },
   'typing-mill': { storeName: 'Typing Mill: Type Tutor', title: 'Typing Mill: Type Tutor – touch typing game for Mac, iPad and iPhone', appCategory: 'EducationalApplication', updated: '2026-11-29', related: ['indox-text', 'skyscraper-frog', 'monstro-shooter'] },
   'golden-ratio-calculator': { storeName: 'Golden Ratio Tech Calculator', title: 'Golden Ratio Tech Calculator – golden ratio calculator for designers, iPhone, iPad & Mac', appCategory: 'EducationalApplication', updated: '2027-01-01', related: ['golden-ratio-calculator-lite', 'kerf-calc', 'overtone-lab'] },
@@ -380,7 +380,7 @@ const META = {
   'monstro-shooter': { storeName: 'Monstro Shooter', title: 'Monstro Shooter – top-down alien invasion shooter for iPhone, iPad and Mac', appCategory: 'GameApplication', updated: '2026-11-29', related: ['skyscraper-frog', 'big-pink-cat', 'typing-mill'] },
   'kerf-calc': { storeName: 'Kerf Construction Calculator', title: 'Kerf Construction Calculator – offline feet-inch-fraction calculator, iPhone, iPad & Mac', appCategory: 'UtilitiesApplication', updated: '2027-01-01', related: ['storypole', 'aircore', 'par'] },
   'truecourse-e6b': { storeName: 'TrueCourse E6B Flight Computer', title: 'TrueCourse E6B Flight Computer – wind triangle, density altitude and W&B app', appCategory: 'UtilitiesApplication', updated: '2027-01-01', related: ['marine-nav', 'earth-around', 'aircore'] },
-  'earth-around': { storeName: 'Earth Around: Space Weather', title: 'Earth Around: Space Weather – Kp index, aurora oval, solar wind and flares, live', appCategory: 'ReferenceApplication', updated: '2026-11-29', related: ['ephemeris-sky', 'marine-nav', 'truecourse-e6b'] },
+  'earth-around': { storeName: 'Earth Around: Space Weather', title: 'Earth Around: Space Weather – Kp index, aurora oval, solar wind and flares, live', appCategory: 'ReferenceApplication', updated: '2027-01-01', related: ['ephemeris-sky', 'marine-nav', 'truecourse-e6b'] },
   'marine-nav': { storeName: 'Marine Nav: Tides & Currents', title: 'Marine Nav: Tides & Currents – offline tide and current predictions app', appCategory: 'UtilitiesApplication', updated: '2027-01-01', related: ['truecourse-e6b', 'earth-around', 'ephemeris-sky'] },
   par: { storeName: 'Par: Loan Financial Calculator', title: 'Par: Loan Financial Calculator – offline TVM, amortization and bond calculator', appCategory: 'FinanceApplication', updated: '2027-01-01', related: ['kerf-calc', 'aircore', 'storypole'] },
   storypole: { storeName: 'Storypole Feet Inch Calculator', title: 'Storypole Feet Inch Calculator – tape math, stud layout and board feet, offline', appCategory: 'UtilitiesApplication', updated: '2027-01-01', related: ['kerf-calc', 'aircore', 'par'] },
@@ -471,6 +471,8 @@ const QA = {
   'ephemeris-sky': [
     { q: 'Which house systems does Ephemeris Sky support?', a: 'Six: Placidus, Koch, Whole Sign, Equal, Campanus and Regiomontanus. The Ascendant, Midheaven, Descendant and IC are computed with all twelve cusps, drawn on the wheel and listed by sign and degree.' },
     { q: 'How accurate are the planetary positions?', a: 'Positions are geocentric and tropical, referred to the equinox of date. They are computed on your device from NASA/JPL’s DE440 ephemeris and agree with NASA/JPL Horizons within 5 arcseconds for every body (checked 1900–2100).' },
+    { q: 'How does Ephemeris Sky handle time zones and old birth dates?', a: 'You pick the birth place from 70,000 towns stored in the app, each with its time zone, and the clock rules of that place and date are applied, births before 1970 and the war years in Germany and France included. For a town that is not in the list you confirm the zone yourself. You can also enter local mean time or your own offset, and a note appears for births under the old calendar.' },
+    { q: 'Which points does it show besides the planets?', a: 'The lunar nodes, Part of Fortune, Vertex, Lilith and Chiron, plus declination, midpoints and essential dignities. Transits and progressions can use your own orbs and choice of planets.' },
     { q: 'What if the birth time is unknown?', a: 'Positions are calculated for noon at the birth place. Houses and angles are left out, with an explanation, and Moon contacts carry the range the missing time leaves open.' },
     { q: 'Does Ephemeris Sky write horoscopes or predictions?', a: 'No. It computes positions, aspects, houses, dignities, returns and cycle dates and shows the numbers. It does not interpret a chart or predict anything.' },
   ],
@@ -483,7 +485,8 @@ const QA = {
     { q: 'Where does Earth Around get its data?', a: 'From public feeds: NOAA\'s Space Weather Prediction Center for the G, R and S scales, planetary Kp and its 3-day forecast, the solar wind and its magnetic field (Bz, Bt), GOES X-ray flux and flares, sunspot regions and the aurora model; GFZ Potsdam for the Hp30 index; and NASA\'s DONKI catalogue for coronal mass ejections and their arrival estimates.' },
     { q: 'Is the 3D Sun a photograph?', a: 'No. The Sun and the Earth are drawn by the app. Where a feed drives a part of the picture, it follows the data: flare positions and timing, sunspot regions, CMEs along their way, the solar wind\'s speed and density, the Kp that sizes the aurora ovals. Parts that no feed drives at that moment, such as granulation or the corona\'s streamers, are drawn from a general model and labelled as illustrative, and the scene says which distances and sizes are not to scale.' },
     { q: 'What is Hp30, and how is it different from Kp?', a: 'Kp is the planetary geomagnetic index for 3-hour intervals. Hp30 is a Kp-like index from GFZ with a 30-minute cadence and no ceiling at 9, so a short, sharp disturbance shows up sooner. When Kp still shows a storm but Hp30 has dropped below storm level, Earth Around says the storm is easing.' },
-    { q: 'Does a high aurora chance mean I will see the aurora?', a: 'Not by itself. Earth Around shows the aurora for the whole Earth, not for one place: the chance from NOAA\'s aurora model and the magnetic latitude the aurora may be seen down to. Whether you see it also depends on darkness and cloud where you stand.' },
+    { q: 'Does a high aurora chance mean I will see the aurora?', a: 'Not by itself. Earth Around gives the chance from NOAA\'s aurora model for the place you choose, or the highest chance on the map if you choose none, and the magnetic latitude the aurora may be seen down to. Whether you see it also depends on darkness and cloud where you stand.' },
+    { q: 'Can Earth Around show the aurora chance for my town?', a: 'Yes. Choose one of 77 cities or type coordinates, and the screen and the aurora alert use NOAA\'s chance for that place. You can also turn the globe and tap a place, for now or for an hour of the past week. The app never asks for your location. The figure leaves out clouds and daylight.' },
     { q: 'What do the widgets and the Apple Watch app show?', a: 'Home Screen widgets in small, medium and large show the Sun and the Earth side by side; on medium and large, a tap on the Sun side or the Earth side opens that part of the app. Lock Screen widgets and watch complications show Kp now with the 24-hour peak, the latest flare class, or both side by side. The watch app has pages for the storm level, Hp30, X-ray flux and the solar wind.' },
   ],
   'marine-nav': [
@@ -513,8 +516,8 @@ const QA = {
     { q: 'What does “cites its sources” mean?', a: 'Par names the source or the definition behind each answer, such as the US Treasury, CFPB Regulation Z and Regulation DD, the IRS or NIST, so a number can be checked rather than taken on trust.' },
   ],
   'overtone-lab': [
-    { q: 'Which meters does Overtone Lab have?', a: 'Seven, all on the microphone: SPL Meter (A, C and Z weighting, Leq, L10 / L50 / L90), Spectrum Analyzer (octave and 1/3-octave RTA, FFT, spectrogram), RT60 Meter (clap or sweep, per octave band), Chromatic Tuner (strobe and needle, to 0.1 cent), Drum Tuner (pitch, overtones, lug evenness), Frequency Response with THD, and Delay & Polarity.' },
-    { q: 'How accurate is the SPL meter on a phone?', a: 'Until you calibrate an input against a reference, levels are relative to digital full scale and the meter labels them Uncalibrated. A phone or laptop microphone is not a Class 1 sound level meter; calibrate for absolute dB SPL and cross-check critical work against a measurement system.' },
+    { q: 'Which meters does Overtone Lab have?', a: 'Seven, all on the microphone: SPL Meter (A, C and Z weighting, Leq, L10 / L50 / L90), Spectrum Analyzer (octave and 1/3-octave RTA, FFT, spectrogram), RT60 Meter (clap, sweep or an impulse response file, in octave and 1/3-octave bands), Chromatic Tuner (strobe and needle, to 0.1 cent), Drum Tuner (pitch, overtones, lug evenness), Frequency Response with THD, and Delay & Polarity.' },
+    { q: 'How accurate is the SPL meter on a phone?', a: 'Until you calibrate an input against a reference, levels are relative to digital full scale and the meter labels them Uncalibrated. A phone or laptop microphone is not a Class 1 sound level meter; calibrate for absolute dB SPL and cross-check critical work against a measurement system. The SPL Meter, the Spectrum Analyzer and Frequency Response can also load the correction file of your microphone.' },
     { q: 'How does it measure loudness?', a: 'The Bench loudness tile reads EBU R128 short-term loudness (a 3 s window, K-weighted to ITU-R BS.1770) and true peak by 4x oversampling as BS.1770 Annex 2 specifies. The Benchmark calculator gives integrated loudness and common targets, EBU R128 −23 LUFS among them.' },
     { q: 'What runs on Apple Watch?', a: 'All 26 calculators. The live meters run on iPhone, iPad and Mac, where there is a microphone input to measure.' },
   ],

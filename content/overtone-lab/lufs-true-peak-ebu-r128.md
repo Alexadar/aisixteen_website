@@ -2,6 +2,7 @@
 title: What are LUFS and true peak, and what do the EBU R128 targets mean?
 description: How ITU-R BS.1770 measures loudness in LUFS, why momentary, short-term and integrated readings differ, and why true peak sits above sample peak.
 date: 2026-11-28
+updated: 2027-01-01
 answer: LUFS is loudness measured to ITU-R BS.1770, which K-weights the signal, averages its energy and gates out silence. EBU R128 sets broadcast programme loudness at −23 LUFS integrated, with true peak no higher than −1 dBTP. True peak is the level between the samples, found by oversampling, and it can sit up to about 3 dB above the highest sample.
 ---
 
@@ -51,7 +52,7 @@ Other specifications apply the same measurement with different numbers. ATSC A/8
 
 None of these targets says how loud a master should be. They say how loud it will be played back. A master louder than the target is simply turned down, and it keeps whatever dynamic range it lost on the way up.
 
-![Overtone Lab's Bench on iPhone with the live Loudness tile reading −19.4 LUFS short-term and a true peak of −5.4 dBTP](/overtonelab/ios/screenshot_04.webp "The Bench's live loudness tile: short-term LUFS and true peak over the last 3 s")
+![Overtone Lab's Bench on iPhone with the live Loudness tile reading −19.3 LUFS short-term and a true peak of −5.4 dBTP](/overtonelab/ios/screenshot_04.webp "The Bench's live loudness tile: short-term LUFS and true peak over the last 3 s")
 
 ## Where does Overtone Lab fit?
 

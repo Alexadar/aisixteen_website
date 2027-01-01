@@ -2,13 +2,13 @@
 title: What do the Kp index and the NOAA G, R and S scales mean?
 description: Kp runs from 0 to 9 and measures geomagnetic disturbance; NOAA's G1 to G5 storm levels map onto it. The R and S scales, Hp30 and what each level does.
 date: 2026-11-24
-updated: 2026-11-28
+updated: 2027-01-01
 answer: Kp is a 0 to 9 index of how disturbed the Earth's magnetic field is over three hours. NOAA's G scale names the storm level from it: Kp 5 is G1 (minor), 6 is G2, 7 is G3, 8 is G4 and 9 is G5 (extreme). R rates radio blackouts from flares; S rates radiation storms.
 ---
 
 Space weather reports use a handful of numbers that look alike and measure different things. This guide separates them: what each one measures, where it comes from, and what a given level means in practice.
 
-![Earth Around on Mac: the Earth in 3D with its magnetic field lines and aurora ovals, and a glass panel reading Kp 5.3, G1 Minor, with Hp30 at 4.7](/eartharound/screenshot-960.webp "Earth Around: the storm level in plain words first, then the numbers behind it.")
+![Earth Around on Mac: the Sun and the Earth in 3D with the solar wind between them, and a glass panel reading Kp 5.3, G1 Minor, with Hp30 at 4.7](/eartharound/screenshot-960.webp "Earth Around: the storm level in plain words first, then the numbers behind it.")
 
 ## What is the Kp index?
 
