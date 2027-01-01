@@ -107,13 +107,16 @@ export const apps = [
     appStoreId: '1570841203',
     icon: 'goldencalc/icon.png',
     screenshot: 'goldencalc/screenshot.png',
-    tagline: 'Precise golden-ratio math, instantly.',
-    short: 'For designers, architects, and mathematicians who need exact figures.',
-    blurb: 'Calculate any part of the golden ratio instantly. Perfect for designers, architects, and mathematicians who need precise golden ratio calculations. Enter any value to reactively calculate the lesser, greater, and whole parts with professional precision.',
+    // The App Store promise line, shown first on the app page (#247). Only claims verified in the app's code.
+    promise: 'Pay once. No subscription. No account. Works offline.',
+    tagline: 'Golden ratio math, from any part.',
+    short: 'For designers, architects, woodworkers and developers: your unit, your digits, and a rectangle drawn to scale.',
+    blurb: 'Enter the greater part, the lesser part or the whole, and the other two appear as you type. Type 100 as the whole and read 61.8034 and 38.1966; type 16 as the lesser part and the greater part is 25.8885, the next text size up. Work in px, pt, mm, cm or inches, or with no unit at all. In pixels you also see whole numbers that add up, in inches the nearest sixteenth. Choose 4 to 15 significant digits, tap a value to copy it, and see the golden rectangle with its spiral drawn from your lengths.',
     features: [
-      'Reactively calculates lesser, greater & whole parts',
-      'Professional precision',
-      'Built for designers, architects & mathematicians'
+      'Start from the greater part, the lesser part or the whole',
+      'px, pt, mm, cm or inches, and inch fractions such as 28 1/4',
+      'Whole pixels that add up, and the nearest sixteenth of an inch',
+      '4, 6, 8, 10 or 15 significant digits, every one of them right'
     ]
   },
   {
@@ -126,13 +129,16 @@ export const apps = [
     appStoreId: '1570956847',
     icon: 'goldencalclite/icon.png',
     screenshot: 'goldencalclite/screenshot.png',
-    tagline: 'The golden ratio, simplified.',
-    short: 'A quick, streamlined calculator for everyday design work.',
-    blurb: 'A simple, easy-to-use golden ratio calculator. Perfect for quick calculations when you need the golden ratio for your designs. Just enter any value and instantly see the lesser, greater, and whole parts. Streamlined and accessible for everyone.',
+    // The App Store promise line, shown first on the app page (#247). Only claims verified in the app's code.
+    promise: 'Pay once. No subscription. No account. Works offline.',
+    tagline: 'One length in, two golden parts out.',
+    short: 'Type a length and read its two golden-ratio parts. Tap one to copy it.',
+    blurb: 'Type the whole and get its two golden-ratio parts, 61.8% and 38.2%, as you type: 1080 is 667.48 and 412.52. The unit is yours, and inches can be typed as you read them, 28 1/4 or 28.25. Tap either part to copy it. Behind the numbers the whole becomes a golden rectangle, drawn to scale with its squares, its spiral and a ruler. The formula and the rounding are on the screen, and text that is not a number gets a message, never a wrong answer.',
     features: [
-      'Enter a value, instantly see every part',
-      'Streamlined and accessible',
-      'Quick and lightweight'
+      'Type one length, read its greater and lesser part',
+      'Tap a part to copy it',
+      'Golden rectangle and spiral drawn to scale',
+      'Reads 1.5, 1,5 and inch fractions such as 28 1/4'
     ]
   },
   {
@@ -361,8 +367,8 @@ const META = {
   'overtone-lab': { storeName: 'Overtone Lab: Acoustics & RT60', title: 'Overtone Lab: Acoustics & RT60 – SPL meter, RTA and RT60 app for iPhone & Mac', appCategory: 'MultimediaApplication', updated: '2026-12-08', related: ['golden-ratio-calculator', 'aircore', 'kerf-calc'] },
   'indox-text': { storeName: 'Indox Text', title: 'Indox Text – summarize articles and PDFs on-device, offline, on iPhone, iPad & Mac', appCategory: 'UtilitiesApplication', updated: '2026-11-29', related: ['typing-mill', 'par'] },
   'typing-mill': { storeName: 'Typing Mill: Type Tutor', title: 'Typing Mill: Type Tutor – touch typing game for Mac, iPad and iPhone', appCategory: 'EducationalApplication', updated: '2026-11-29', related: ['indox-text', 'skyscraper-frog', 'monstro-shooter'] },
-  'golden-ratio-calculator': { storeName: 'Golden Ratio Tech Calculator', title: 'Golden Ratio Tech Calculator – golden ratio calculator for designers, iPhone, iPad & Mac', appCategory: 'EducationalApplication', updated: '2026-11-29', related: ['golden-ratio-calculator-lite', 'kerf-calc', 'overtone-lab'] },
-  'golden-ratio-calculator-lite': { storeName: 'Golden Ratio Calculator Lite', title: 'Golden Ratio Calculator Lite – quick golden ratio calculator for iPhone, iPad & Mac', appCategory: 'EducationalApplication', updated: '2026-11-29', related: ['golden-ratio-calculator', 'kerf-calc'] },
+  'golden-ratio-calculator': { storeName: 'Golden Ratio Tech Calculator', title: 'Golden Ratio Tech Calculator – golden ratio calculator for designers, iPhone, iPad & Mac', appCategory: 'EducationalApplication', updated: '2027-01-01', related: ['golden-ratio-calculator-lite', 'kerf-calc', 'overtone-lab'] },
+  'golden-ratio-calculator-lite': { storeName: 'Golden Ratio Calculator Lite', title: 'Golden Ratio Calculator Lite – quick golden ratio calculator for iPhone, iPad & Mac', appCategory: 'EducationalApplication', updated: '2027-01-01', related: ['golden-ratio-calculator', 'kerf-calc'] },
   'big-pink-cat': { storeName: 'Big Pink Cat', title: 'Big Pink Cat – interactive choose-your-path space story for iPhone and iPad', appCategory: 'GameApplication', updated: '2026-11-29', related: ['skyscraper-frog', 'monstro-shooter', 'typing-mill'] },
   'skyscraper-frog': { storeName: 'Skyscraper Frog', title: 'Skyscraper Frog – 8-bit rooftop jumping game for iPhone, iPad and Mac', appCategory: 'GameApplication', updated: '2026-11-29', related: ['monstro-shooter', 'big-pink-cat', 'typing-mill'] },
   'monstro-shooter': { storeName: 'Monstro Shooter', title: 'Monstro Shooter – top-down alien invasion shooter for iPhone, iPad and Mac', appCategory: 'GameApplication', updated: '2026-11-29', related: ['skyscraper-frog', 'big-pink-cat', 'typing-mill'] },
@@ -400,12 +406,12 @@ const BUYER = {
     { q: 'Does Typing Mill work offline?', a: 'Yes. Every world, Zen and the whole campaign work with no internet connection. Your progress syncs through your own private iCloud whenever a connection is available, and nothing is sent to us.' },
   ],
   'golden-ratio-calculator': [
-    { q: 'Golden Ratio Tech Calculator or Golden Ratio Calculator Lite: which do I need?', a: 'Golden Ratio Tech Calculator solves from any one of the three values (the lesser part, the greater part or the whole), keeps the golden-ratio coefficients ready to copy into your work, and works with the clipboard and Handoff. Golden Ratio Calculator Lite takes a whole and gives its golden parts, and nothing more.', href: '/golden-ratio-calculator-lite/', link: 'Golden Ratio Calculator Lite' },
-    once('Golden Ratio Tech Calculator'),
+    { q: 'Golden Ratio Tech Calculator or Golden Ratio Calculator Lite: which do I need?', a: 'Golden Ratio Tech Calculator solves from any one of the three values (the lesser part, the greater part or the whole), works in px, pt, mm, cm or inches with 4 to 15 significant digits, and keeps the golden-ratio constants ready to copy. Golden Ratio Calculator Lite takes a whole and gives its two golden parts with up to 2 decimals, and nothing more.', href: '/golden-ratio-calculator-lite/', link: 'Golden Ratio Calculator Lite' },
+    once('Golden Ratio Tech Calculator', '. One purchase covers iPhone, iPad and Mac'),
   ],
   'golden-ratio-calculator-lite': [
-    { q: 'Golden Ratio Calculator Lite or Golden Ratio Tech Calculator: which do I need?', a: 'Lite takes a whole and gives its golden parts, the quickest way to split one length. Golden Ratio Tech Calculator also solves from the lesser or the greater part, keeps the coefficients ready to copy, and works with the clipboard and Handoff.', href: '/golden-ratio-calculator/', link: 'Golden Ratio Tech Calculator' },
-    once('Golden Ratio Calculator Lite'),
+    { q: 'Golden Ratio Calculator Lite or Golden Ratio Tech Calculator: which do I need?', a: 'Lite takes a whole and gives its golden parts, the quickest way to split one length. Golden Ratio Tech Calculator also solves from the lesser or the greater part, has units and a choice of digits, and keeps the constants ready to copy.', href: '/golden-ratio-calculator/', link: 'Golden Ratio Tech Calculator' },
+    once('Golden Ratio Calculator Lite', '. One purchase covers iPhone, iPad and Mac'),
   ],
   'big-pink-cat': [
     { q: 'What kind of game is Big Pink Cat?', a: 'An interactive story: you meet the Pink Cat and choose your path through a cosmic adventure, and your choices shape where the story goes.' },
@@ -512,6 +518,8 @@ const QA = {
   ],
   'golden-ratio-calculator': [
     { q: 'How are the three values related?', a: 'The whole is the greater part plus the lesser part. The greater part is the whole × 0.618, the lesser part is the whole × 0.382, and the whole is the greater part × 1.618. Enter any one and the other two follow.' },
+    { q: 'Which units can I use?', a: 'Pixels, points, millimeters, centimeters, inches, or none. In pixels the app also shows whole numbers that add up: 1440 is 890 + 550. In inches it also shows the nearest sixteenth: 35 is 21 5/8 and 13 3/8. A copied length carries its unit, and pasting it while you work in another unit converts it.' },
+    { q: 'How precise are the results?', a: 'You choose 4, 6, 8, 10 or 15 significant digits, and every digit shown is right.' },
   ],
 }
 apps.forEach((a) => { a.qa = QA[a.slug] || [] })
