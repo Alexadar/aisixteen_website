@@ -193,13 +193,23 @@ export const apps = [
     appStoreId: '6752858611',
     icon: 'monstro_shooter/icon.png',
     screenshot: 'monstro_shooter/screenshot.png',
-    tagline: 'Survive the alien invasion.',
-    short: 'An intense top-down shooter across Mars deserts and asteroid fields.',
-    blurb: 'Survive the alien invasion in this intense top-down shooter. Battle waves of deadly creatures across Mars deserts and asteroid fields. Control your exosuit, unleash firepower, and fight to stay alive against bugs, birds, walkers, and berserkers.',
+    tagline: 'Clear Mars, one map at a time.',
+    short: 'A top-down arcade shooter on Mars: 57 maps, 16 kinds of monsters, seven weapons. Free.',
+    blurb: 'Drop onto Mars and clear 57 maps of alien monsters: bugs, walkers and flyers. Earn credits, level up and buy better weapons and armor in the market. Play with touch, a keyboard and mouse, or a game controller.',
+    playerCard: true,    // a player card in the PUBLIC iCloud database: never claim "no data collection" or "fully offline"
+    privacy: {
+      line: 'No account of ours, no tracking, no ads. If you are signed in to Game Center, the game publishes a player card that your friends can see; the privacy section on the home page says what it holds.',
+      points: ['Rounds need no connection', 'No ads, no tracking', 'No subscription'],
+      claim: 'Free, no ads, rounds need no connection.',
+    },
     features: [
-      'Top-down wave survival',
-      'Mars deserts & asteroid fields',
-      'Battle bugs, birds, walkers & berserkers'
+      '57 maps at five drop points on Mars',
+      '16 kinds of monsters: bugs, walkers and flyers',
+      'Seven weapons, six suits of armor, eight boosters and six masks',
+      'Touch, keyboard and mouse, or a game controller',
+      '39 achievements that pay crystals and boosters',
+      'Game Center friends in the lobby, progress in your own iCloud',
+      '18 languages'
     ]
   },
   {
@@ -378,7 +388,7 @@ const META = {
   'golden-ratio-calculator-lite': { storeName: 'Golden Ratio Calculator Lite', title: 'Golden Ratio Calculator Lite – quick golden ratio calculator for iPhone, iPad & Mac', appCategory: 'EducationalApplication', updated: '2027-01-01', related: ['golden-ratio-calculator', 'kerf-calc'] },
   'big-pink-cat': { storeName: 'Big Pink Cat', title: 'Big Pink Cat – interactive choose-your-path space story for iPhone and iPad', appCategory: 'GameApplication', updated: '2026-11-29', related: ['skyscraper-frog', 'monstro-shooter', 'typing-mill'] },
   'skyscraper-frog': { storeName: 'Skyscraper Frog', title: 'Skyscraper Frog – 8-bit rooftop jumping game for iPhone, iPad and Mac', appCategory: 'GameApplication', updated: '2027-01-01', related: ['monstro-shooter', 'big-pink-cat', 'typing-mill'] },
-  'monstro-shooter': { storeName: 'Monstro Shooter', title: 'Monstro Shooter – top-down alien invasion shooter for iPhone, iPad and Mac', appCategory: 'GameApplication', updated: '2026-11-29', related: ['skyscraper-frog', 'big-pink-cat', 'typing-mill'] },
+  'monstro-shooter': { storeName: 'Monstro Shooter', title: 'Monstro Shooter – top-down arcade shooter on Mars for iPhone, iPad and Mac', appCategory: 'GameApplication', updated: '2027-01-01', related: ['skyscraper-frog', 'big-pink-cat', 'typing-mill'] },
   'kerf-calc': { storeName: 'Kerf Construction Calculator', title: 'Kerf Construction Calculator – offline feet-inch-fraction calculator, iPhone, iPad & Mac', appCategory: 'UtilitiesApplication', updated: '2027-01-01', related: ['storypole', 'aircore', 'par'] },
   'truecourse-e6b': { storeName: 'TrueCourse E6B Flight Computer', title: 'TrueCourse E6B Flight Computer – wind triangle, density altitude and W&B app', appCategory: 'UtilitiesApplication', updated: '2027-01-01', related: ['marine-nav', 'earth-around', 'aircore'] },
   'earth-around': { storeName: 'Earth Around: Space Weather', title: 'Earth Around: Space Weather – Kp index, aurora oval, solar wind and flares, live', appCategory: 'ReferenceApplication', updated: '2027-01-01', related: ['ephemeris-sky', 'marine-nav', 'truecourse-e6b'] },
@@ -390,7 +400,7 @@ const META = {
 apps.forEach((a) => Object.assign(a, META[a.slug]))
 
 // Buyer questions, shown first in each app page's FAQ. Every answer restates the app's App Store
-// listing (2026-11-29) or its source: no app on the site has a subscription or ads; only Skyscraper Frog has an in-app purchase (1 January 2027).
+// listing (2026-11-29) or its source: no app on the site has a subscription or ads; only Skyscraper Frog and Monstro Shooter have an in-app purchase (1 January 2027).
 const once = (name, also = '') => ({ q: `Is ${name} a one-time purchase?`, a: `Yes. You buy ${name} once on the App Store and keep it: there is no subscription, no in-app purchase and no advertising${also}.` })
 const KERF_VS_STORYPOLE = 'Both are offline feet-inch-fraction calculators for iPhone, iPad, Mac and Apple Watch, and they overlap on tape math, roof pitch, board feet and concrete. Kerf Construction Calculator (Kerf Calc) is the wider field calculator: rafters including hip, valley and jack, stairs checked against IRC/IBC limits, concrete in yards, bags and trucks, rebar, pipe offsets and drainage grade, roofing, drywall and masonry, each showing its formula and the code it cites. Storypole Feet Inch Calculator is built around a tape blade you can drag, with exact-fraction math and layout: the full list of marks for equal spacing and 16", 19.2" or 24" on center, plus dressed lumber sizes and wire gauge. Framing to code and estimating materials: Kerf. Pulling marks and doing tape math at the wall: Storypole.'
 const BUYER = {
@@ -430,8 +440,12 @@ const BUYER = {
     { q: 'Can I play Skyscraper Frog with the keyboard?', a: 'Yes, on a Mac: the arrow keys aim, Space jumps and Esc pauses. The mouse and the trackpad work too.' },
   ],
   'monstro-shooter': [
-    { q: 'What kind of game is Monstro Shooter?', a: 'A top-down wave-survival shooter: you control an exosuit across Mars deserts and asteroid fields against waves of bugs, birds, walkers and berserkers.' },
-    { q: 'Does Monstro Shooter have in-app purchases or ads?', a: 'No. There are no in-app purchases and no ads, and no account to create.' },
+    { q: 'What kind of game is Monstro Shooter?', a: 'A top-down arcade shooter. You land on one of 57 maps at five drop points on Mars, fight until the timer runs out, and clear the monsters that are left. A cleared map pays credits and experience and opens the next one.' },
+    { q: 'Does Monstro Shooter have in-app purchases or ads?', a: 'There is one in-app purchase, a pack of 10 crystals. Crystals also come from achievements. They pay for masks, two of the boosters, credits, a landing without waiting for energy, and one revive per round. There are no ads and no subscription.' },
+    { q: 'Does it work without an internet connection?', a: 'Rounds run on your device and need no connection. Friends, iCloud sync and the purchase need one.' },
+    { q: 'Which controls can I use?', a: 'Touch on iPhone and iPad, a keyboard and mouse on Mac, or a game controller. The keys and buttons can be changed.' },
+    { q: 'What do other players see of me?', a: 'If you are signed in to Game Center, the game publishes a player card under your Game Center player ID so that your friends can see it: level, experience, progress, gear, energy, crystals and credits. The card is public. Without Game Center no card is made.' },
+    { q: 'How do I get help?', a: 'Use Report a problem in the game, or the e-mail button on this page.' },
   ],
   'kerf-calc': [
     once('Kerf Calc', '. One purchase covers iPhone, iPad, Mac and Apple Watch'),

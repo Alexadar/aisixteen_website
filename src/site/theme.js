@@ -57,11 +57,11 @@ export const trustPointsOf = (app) => app.privacy?.points || (app.live
 // Short claim used in meta descriptions and CTAs. Google's generative-AI content guidance
 // (updated 2026-10-01) holds titles, meta descriptions and structured data to the same
 // accuracy bar as the page — so a live-data app must never be described as offline.
-export const claimOf = (app) => app.live
+export const claimOf = (app) => app.privacy?.claim || (app.live
   ? `No account, no tracking — live ${app.liveSource || 'public'} data.`
-  : 'On-device, no account, works offline.'
+  : 'On-device, no account, works offline.')
 
-// `app.privacy` ({ line, offline, data, points }) overrides the generated privacy copy for an app whose
+// `app.privacy` ({ line, offline, data, points, claim }) overrides the generated privacy copy for an app whose
 // own words are more precise (e.g. what exactly syncs through the user's iCloud).
 export const privacyLineOf = (app) => app.privacy?.line || (app.live
   ? `No account, no tracking, no data collection. ${app.name} only fetches public ${app.liveSource || 'data'} feeds — nothing about you is sent anywhere.`
