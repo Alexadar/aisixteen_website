@@ -174,13 +174,13 @@ export const apps = [
     icon: 'froggo/icon.png',
     screenshot: 'froggo/screenshot.png',
     tagline: '8-bit leaping across the rooftops.',
-    short: 'Pull back, let go and land on the next roof. A free 8-bit arcade game.',
-    blurb: 'Pull back, aim and let go: Freddy the frog leaps from rooftop to rooftop, high above the city. A short pull is a hop, a long pull is a leap. Catch a fly in mid-air and the next jump is half as strong again. After 30 roofs the gaps grow wider and the roofs narrower. Your best score unlocks five costumes: bee, dart frog, ninja, movie star and king. The game is free, without ads; five special looks — pirate, wizard, skeleton, astronaut and robot — can be tried on and bought together. On a Mac, play with the mouse, the trackpad or the arrow keys and Space.',
+    short: 'Pull back, let go and land on the next roof. An 8-bit arcade game, free from version 1.18.',
+    blurb: 'Pull back, aim and let go: Freddy the frog leaps from rooftop to rooftop, high above the city. A short pull is a hop, a long pull is a leap. Catch a fly in mid-air and the next jump is half as strong again. After 30 roofs the gaps grow wider and the roofs narrower. Your best score unlocks five costumes: bee, dart frog, ninja, movie star and king. From version 1.18 the game is free, without ads; five special looks — pirate, wizard, skeleton, astronaut and robot — can be tried on and bought together. On a Mac, play with the mouse, the trackpad or the arrow keys and Space.',
     features: [
       'One gesture: pull back, aim, let go',
       'Catch a fly for a stronger jump; the city gets harder after 30 roofs',
       'Five costumes to unlock with your best score, five special looks to buy together',
-      'Free, no ads, no account, works offline · keyboard play on Mac'
+      'Free from version 1.18, no ads, no account, works offline · keyboard play on Mac'
     ]
   },
   {
@@ -426,7 +426,7 @@ const BUYER = {
   ],
   'skyscraper-frog': [
     { q: 'What kind of game is Skyscraper Frog?', a: 'An 8-bit arcade game: you pull back, aim and let go, and Freddy the frog leaps to the next roof. Your score is the number of roofs behind you. A fly caught in mid-air makes the next jump stronger, and after 30 roofs the city gets harder.' },
-    { q: 'Is Skyscraper Frog free?', a: 'Yes, on iPhone, iPad and Mac, with no advertising, no subscription and no account. One purchase is optional: five special looks for the frog, sold together. They change only how the frog looks. Whoever had the game while it was paid has them already.' },
+    { q: 'Is Skyscraper Frog free?', a: 'From version 1.18, yes: on iPhone, iPad and Mac, with no advertising, no subscription and no account. One purchase is optional: five special looks for the frog, sold together. They change only how the frog looks. Whoever had the game while it was paid has them already.' },
     { q: 'Can I play Skyscraper Frog with the keyboard?', a: 'Yes, on a Mac: the arrow keys aim, Space jumps and Esc pauses. The mouse and the trackpad work too.' },
   ],
   'monstro-shooter': [
